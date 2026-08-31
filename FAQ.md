@@ -10,7 +10,7 @@ General questions about CyberClock features, configuration, and troubleshooting.
 CyberClock is a premium cyber-neon styled desktop clock application that combines a clock, calendar, timer, stopwatch, and relaxation module into a single lightweight app.
 
 ### Is CyberClock free?
-Yes. CyberClock is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberClock#-donate).
+Yes. CyberClock is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
 
 ### Does CyberClock work offline?
 Yes. CyberClock works fully offline. Only auto-update checks require internet.
@@ -147,4 +147,4 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberClock/issues)
 UI strings are in `src/shared/i18n.js`. Submit a PR with your translation.
 
 ### How can I donate?
-See the [Donate section](https://github.com/CyberGems/CyberClock#-donate) on the main README.
+See the [Donate section](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) on the main README.
