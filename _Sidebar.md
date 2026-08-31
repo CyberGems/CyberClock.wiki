@@ -17,4 +17,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberClock/releases) · [Donate](https://github.com/CyberGems/CyberClock#-donate) · [GitHub](https://github.com/CyberGems/CyberClock)
+[Changelog](https://github.com/CyberGems/CyberClock/releases) · [Donate](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberClock)
