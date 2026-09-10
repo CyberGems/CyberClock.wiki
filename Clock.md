@@ -1,6 +1,6 @@
 # Clock
 
-CyberClock provides both analog and digital time display with smooth animations and neon cyberpunk styling.
+CyberClock provides both analog and digital time display with smooth animations and neon styling.
 
 ---
 

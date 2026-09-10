@@ -1,6 +1,6 @@
 # Themes
 
-CyberClock offers 5 neon cyberpunk themes with dynamic styling.
+CyberClock offers 5 neon themes with dynamic styling.
 
 ---
 
@@ -10,7 +10,7 @@ CyberClock offers 5 neon cyberpunk themes with dynamic styling.
 | Theme | Primary | Secondary | Description |
 |---|---|---|---|
 | **Arctic Ice** | Cyan | White | Cool arctic tones |
-| **Cyber Blue** | Blue | Cyan | Classic cyberpunk blue |
+| **Cyber Blue** | Blue | Cyan | Classic neon blue |
 | **Neon Green** | Green | Lime | Matrix-inspired green |
 | **Plasma Purple** | Purple | Pink | Vibrant purple-pink |
 | **Solar Orange** | Orange | Yellow | Warm orange glow |

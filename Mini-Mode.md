@@ -40,7 +40,7 @@ Mini Mode offers 12 unique skins:
 | **Stealth** | Minimal, near-invisible |
 | **Hologram** | Translucent with scanlines |
 | **Retro CRT** | CRT monitor aesthetic |
-| **Cyberpunk** | Full cyberpunk styling |
+| **Neon Noir** | Full neon styling |
 | **Minimal** | Clean, no effects |
 | **Terminal** | Terminal/hacker style |
 | **Glass** | Frosted glass effect |
