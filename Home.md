@@ -38,7 +38,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 - [Timer](Timer) — Countdown, presets, progress
 - [Stopwatch](Stopwatch) — Lap tracking, statistics
 - [Relaxation](Relaxation) — Ambient sounds, breathing, tips
-- [Alarms & Chimes](Alarms-&-Chimes) — Chimes, custom alarms
+- [Alarms & Chimes](Alarms-and-Chimes) — Chimes, custom alarms
 
 ### Modes & Customization
 - [Mini Mode](Mini-Mode) — Compact clock bar, skins
@@ -47,7 +47,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 ### Configuration
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-&-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

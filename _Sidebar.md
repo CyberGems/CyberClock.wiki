@@ -7,12 +7,12 @@
 - [Timer](Timer)
 - [Stopwatch](Stopwatch)
 - [Relaxation](Relaxation)
-- [Alarms & Chimes](Alarms-&-Chimes)
+- [Alarms & Chimes](Alarms-and-Chimes)
 - [Mini Mode](Mini-Mode)
 - [Themes](Themes)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---
