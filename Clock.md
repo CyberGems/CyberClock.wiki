@@ -1,6 +1,6 @@
 # Clock
 
-CyberClock provides both analog and digital time display with smooth animations and neon styling.
+CyberClock provides both analog and digital time display with smooth animations, plus a customizable clock name.
 
 ---
 
@@ -8,9 +8,8 @@ CyberClock provides both analog and digital time display with smooth animations 
 
 ### Rendering
 - Canvas-rendered for smooth animation
-- Neon accent colors for hands and markers
+- Neon accent colors for hands and markers, following the active theme
 - Smooth second hand movement (not tick-based)
-- Customizable colors via themes
 
 ### Clock Elements
 | Element | Description |
@@ -22,6 +21,9 @@ CyberClock provides both analog and digital time display with smooth animations 
 | **Minute markers** | 60 minor markers |
 | **Center dot** | Decorative center cap |
 
+### Hiding the Analog Clock
+The analog clock can be hidden in full mode (**Settings → Appearance**): the calendar dashboard then takes the full width of the Home view. This affects the full-mode Home view only.
+
 ---
 
 ## Digital Display
@@ -29,7 +31,6 @@ CyberClock provides both analog and digital time display with smooth animations 
 ### Features
 - **Font:** Orbitron (monospace-style tech font)
 - **Fixed-width digits:** No layout shift when time changes
-- **Colon separators:** Blinking colons between hours/minutes/seconds
 
 ### Time Formats
 | Format | Example |
@@ -37,25 +38,25 @@ CyberClock provides both analog and digital time display with smooth animations 
 | **12-hour** | `11:45:30 PM` |
 | **24-hour** | `23:45:30` |
 
-### Display Options
-| Option | Description |
-|---|---|
-| **Show seconds** | Toggle seconds display |
-| **Leading zero** | Show/hide leading zero on hours |
+---
+
+## Clock Name
+
+A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
+- Edit it in **Settings → Appearance → Clock Name**
+- An inline **reset icon** restores the default wordmark without moving the text box
+- Shown in full mode and in the mini mode skins that display it
 
 ---
 
 ## Display Settings
 
-### Configuration
-| Setting | Description |
-|---|---|
-| **Time format** | 12H / 24H |
-| **Show seconds** | Enable/disable seconds |
-| **CRT scanlines** | Retro CRT overlay effect |
+| Setting | Where | Description |
+|---|---|---|
+| **Time format** | Settings → Appearance | 12H / 24H |
+| **Show seconds** | Settings → Appearance | Toggle seconds display |
+| **Clock name** | Settings → Appearance | Custom wordmark with inline reset |
+| **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
+| **CRT scanlines** | Settings → Display | Retro CRT overlay effect (mini mode) |
 
-### CRT Scanlines
-Optional retro effect:
-- Horizontal lines overlay
-- Simulates old CRT monitor aesthetic
-- Adjustable intensity
+> 💡 Esc or Enter closes the Settings overlay from anywhere.

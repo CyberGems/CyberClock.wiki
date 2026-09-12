@@ -1,6 +1,6 @@
 # Timer
 
-CyberClock includes a countdown timer with large display, presets, and progress visualization.
+CyberClock includes a countdown timer with a large display, presets, and progress visualization.
 
 ---
 
@@ -12,37 +12,34 @@ CyberClock includes a countdown timer with large display, presets, and progress 
 | **Large display** | Easy-to-read countdown |
 | **Milliseconds** | Precision timing |
 | **Progress bar** | Visual time remaining |
-| **Warning state** | Visual alert when low on time |
+| **Warning state** | Display turns amber as time runs low |
+| **Resting digits** | Untouched all-zero digits rest dimmed (no glow) until a time is armed or the count starts — they read as placeholder, not information |
 
 ### Display Format
 ```
 HH:MM:SS.mmm
 ```
-- Hours:Minutes:Seconds.Milliseconds
-- Large font for visibility
-- Color changes in warning state
 
 ---
 
 ## Timer Presets
 
-### Built-in Presets
+One-tap preset buttons:
+
 | Preset | Duration |
 |---|---|
-| **1 minute** | 1:00 |
-| **3 minutes** | 3:00 |
-| **5 minutes** | 5:00 |
-| **10 minutes** | 10:00 |
-| **15 minutes** | 15:00 |
-| **25 minutes** | Pomodoro |
-| **30 minutes** | 30:00 |
-| **60 minutes** | 1:00:00 |
+| **1m** | 1 minute |
+| **5m** | 5 minutes |
+| **10m** | 10 minutes |
+| **15m** | 15 minutes |
+| **25m** | Pomodoro |
+| **30m** | 30 minutes |
+| **45m** | 45 minutes |
+| **1h** | 1 hour |
+| **2h** | 2 hours |
 
 ### Custom Timer
-Set any duration:
-- Hours
-- Minutes
-- Seconds
+Set any duration manually with the hours/minutes/seconds inputs below the presets.
 
 ---
 
@@ -51,29 +48,14 @@ Set any duration:
 | Control | Action |
 |---|---|
 | **Start** | Begin countdown |
-| **Pause** | Pause countdown |
-| **Resume** | Continue from pause |
-| **Reset** | Reset to original duration |
-| **Stop** | Stop and clear |
-
----
-
-## Warning State
-
-### Configuration
-When time remaining reaches threshold:
-- Display color changes
-- Optional sound alert
-| Setting | Description |
-|---|---|
-| **Warning threshold** | Time remaining for warning |
-| **Warning color** | Color change on warning |
+| **Pause** | Pause countdown (same button resumes) |
+| **Reset** | Reset to the armed duration |
 
 ---
 
 ## Completion
 
-### When Timer Reaches Zero
-- Audible alert (if enabled)
-- Visual notification
-- Option to restart automatically
+When the timer reaches zero:
+- The **Time's up** overlay appears
+- An audible alert plays
+- **Dismiss** closes the overlay

@@ -20,15 +20,18 @@ This guide covers installing CyberClock, building from source, and keeping it up
 
 ### Installer (Recommended)
 1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberClock/releases/latest)
-2. Run the `.exe` installer
+2. Run `CyberClock_<version>_x64-setup.exe`
 3. Follow the setup wizard
 4. Launch CyberClock
 
 ### What the Installer Does
-- Installs the application
+- Installs the application (the executable is `CyberClock.exe`)
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Offers to start with Windows
+- Offers a **Start with Windows** option (pre-checked) — it writes the same registry entry the app's own Settings toggle uses, so both manage a single startup entry
+- The uninstaller always removes the startup entry, leaving nothing behind
+
+Silent and passive installs skip the startup option page and register startup by default (the app default).
 
 ### Windows SmartScreen
 
@@ -47,8 +50,8 @@ To continue:
 | Tool | Version |
 |---|---|
 | **Node.js** | Latest LTS |
-| **Rust** | 1.77+ |
-| **Tauri CLI** | Latest |
+| **Rust** | 1.77.2+ |
+| **Tauri CLI** | Latest (via `npm install`) |
 
 ### Setup
 
@@ -71,7 +74,7 @@ npm run dev
 npm run build
 ```
 
-The built installer will be in:
+The built executable is `CyberClock.exe` and the NSIS installer lands in:
 ```
 src-tauri/target/release/bundle/nsis/
 ```
@@ -83,60 +86,60 @@ src-tauri/target/release/bundle/nsis/
 CyberClock can launch automatically when you sign in:
 
 ### Enable/Disable
-- **Settings** → General → **Auto-start with Windows**
+- **Settings** → General → **Start with Windows**
+- Or: the installer's startup option
 - Or: Windows Settings → Apps → Startup → Toggle CyberClock
 
-### Start Minimized
-- **Settings** → General → **Start Minimized**
-- App starts in system tray
+All three manage the **same** registry entry (`HKCU\...\Run\CyberClock`), and the app reconciles the saved preference with the real registry state at every boot, so the toggle always reflects reality.
+
+### Start in Mini Mode
+- **Settings** → General → **Start in Mini Mode**
+- Launches straight into the compact clock bar
 
 ---
 
 ## Auto-Update
 
 ### How It Works
-1. CyberClock checks GitHub Releases on startup
+1. CyberClock checks GitHub Releases on startup (can be disabled)
 2. When an update is available, a notification appears
 3. Download with progress indicator
-4. Installer launches when complete
+4. The installer launches when complete (passive mode)
 
 ### Manual Update
-1. Go to Settings → About → **Check for Updates**
-2. Or: Download the latest installer from releases
+1. Open the About window (tray menu → **About**) → **Check for Update**
+2. Or: download the latest installer from releases
 
 ---
 
 ## System Tray
 
-### Tray Features
-- Minimize to tray
-- Custom HTML popup menu
-- Quick access to all modules
+Left-click the tray icon for the popup menu:
 
-### Tray Menu
-Right-click the tray icon for:
 | Action | Description |
 |---|---|
-| **Show/Hide** | Toggle main window |
-| **Clock** | Open clock view |
-| **Calendar** | Open calendar view |
-| **Timer** | Open timer view |
-| **Stopwatch** | Open stopwatch view |
-| **Relaxation** | Open relaxation module |
-| **Mini Mode** | Toggle mini mode |
-| **Settings** | Open settings |
-| **About** | Show about dialog |
+| **Show/Hide clock** | Toggle the clock windows |
+| **Switch to Full/Mini Mode** | Change window mode |
+| **Timer / Stopwatch / Relax** | Jump to a module |
+| **Pause relax** | Pause/resume a playing relax session (contextual) |
+| **Settings...** | Open the settings overlay |
+| **Zoom** | Scale the mini clock |
+| **Click-through** | Toggle mouse pass-through on the mini clock |
+| **Sound** | Master audio mute toggle with live feedback |
+| **Help** (expandable) | Pin icon to taskbar, FAQ, Changelog, Website, Donate, About, Check for Update |
 | **Exit** | Close CyberClock |
+
+The menu anchors flush to the tray icon, supports vertical (left-edge) taskbars and stays fully inside the work area on every screen — like native menus.
 
 ---
 
 ## Data Location
 
-### Default Locations
 | Data | Location |
 |---|---|
-| **Settings** | `%APPDATA%\CyberClock\` |
-| **Sounds** | `assets/sounds/` (bundled) |
+| **Settings** | `%APPDATA%\com.cybergems.cyberclock\cyberclock-settings.json` |
+| **Custom alarm sounds** | `%APPDATA%\com.cybergems.cyberclock\alarm-sounds\` |
+| **Bundled sounds** | Inside the app install directory |
 
 ---
 
@@ -149,9 +152,9 @@ Right-click the tray icon for:
 ### What Gets Removed
 - Program files
 - Start Menu shortcuts
-- Auto-start entry
+- The auto-start registry entry (always)
 
 ### What Is Kept
-- Settings (in `%APPDATA%\CyberClock`)
+- Settings (in `%APPDATA%\com.cybergems.cyberclock`)
 
-> ⚠️ To remove all data, manually delete `%APPDATA%\CyberClock` after uninstalling.
+> ⚠️ To remove all data, manually delete `%APPDATA%\com.cybergems.cyberclock` after uninstalling.

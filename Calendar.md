@@ -1,41 +1,17 @@
 # Calendar
 
-CyberClock includes a full-featured calendar with month view, agenda, day notes, and statistics.
+CyberClock includes a full-featured calendar with month view, day notes, statistics, and moon phase.
 
 ---
 
 ## Month View
 
-### Layout
 - Traditional month grid layout
 - Current day highlighted
 - Weekend days styled differently
-- Today indicator
+- Navigation between months (previous / next / today)
 
-### Navigation
-| Action | Description |
-|---|---|
-| **Previous month** | Navigate to prior month |
-| **Next month** | Navigate to next month |
-| **Today** | Jump to current month |
-
----
-
-## Agenda
-
-### What It Shows
-The agenda panel displays:
-- Upcoming events
-- Scheduled items
-- Notes for specific days
-- Alarms and reminders
-
-### Agenda Features
-| Feature | Description |
-|---|---|
-| **Day events** | Events for selected day |
-| **Upcoming** | Future events list |
-| **Past events** | Recent event history |
+When the analog clock is hidden (**Settings → Appearance**), the calendar dashboard takes the full width of the Home view.
 
 ---
 
@@ -43,47 +19,42 @@ The agenda panel displays:
 
 ### Creating Notes
 1. Select a day in the calendar
-2. Click to add a note
-3. Enter note content
-4. Note saves automatically
+2. Open the note editor modal
+3. Enter the note content
+4. Save — Ctrl+Enter saves, Esc closes the modal
 
 ### Note Features
 | Feature | Description |
 |---|---|
-| **Text notes** | Plain text annotations |
-| **Per day** | One or more notes per day |
-| **Persistent** | Notes saved between sessions |
+| **Per day** | One note per date (ISO `YYYY-MM-DD` keys) |
+| **Persistent** | Saved between sessions |
+| **Automatic** | Day notes also appear in the day's agenda |
 
 ---
 
 ## Statistics
 
-### What's Tracked
-Calendar statistics show:
+The calendar tracks activity statistics:
+
 | Statistic | Description |
 |---|---|
-| **Events count** | Total events per period |
-| **Notes count** | Notes created |
+| **Notes count** | Notes created over the period |
 | **Streaks** | Consecutive days with activity |
 
 ---
 
 ## Moon Phase
 
-### Display
-The calendar shows moon phase for each day:
-| Phase | Icon |
-|---|---|
-| **New Moon** | 🌑 |
-| **Waxing Crescent** | 🌒 |
-| **First Quarter** | 🌓 |
-| **Waxing Gibbous** | 🌔 |
-| **Full Moon** | 🌕 |
-| **Waning Gibbous** | 🌖 |
-| **Last Quarter** | 🌗 |
-| **Waning Crescent** | 🌘 |
+Moon phase icons are displayed per day (new moon through full moon, all 8 phases) — useful for planning outdoor activities or just for the aesthetics.
 
-### Use Case
-- Planning outdoor activities
-- Astronomy enthusiasts
-- Aesthetic calendar display
+---
+
+## Date Intelligence
+
+Alongside the calendar, the app shows:
+
+| Datum | Description |
+|---|---|
+| **Day of year** | Which day of the year it is |
+| **ISO week** | ISO-8601 week number |
+| **Days remaining** | Days left in the year |

@@ -2,17 +2,24 @@
 
 ### [Home](Home)
 
+**Core Features**
 - [Clock](Clock)
 - [Calendar](Calendar)
 - [Timer](Timer)
 - [Stopwatch](Stopwatch)
 - [Relaxation](Relaxation)
 - [Alarms & Chimes](Alarms-and-Chimes)
+
+**Modes & Customization**
 - [Mini Mode](Mini-Mode)
 - [Themes](Themes)
+
+**Configuration**
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
+
+**Reference**
 - [FAQ](FAQ)
 
 ---

@@ -1,76 +1,57 @@
 # Alarms & Chimes
 
-CyberClock includes hourly chimes and customizable alarms.
+CyberClock includes hourly chimes, a schedule window, and up to 3 custom alarms with day-of-week repetition.
 
 ---
 
 ## Chimes
 
 ### Chime Intervals
-| Interval | Description |
+Each interval is independent and has its own enabled flag, sound and volume:
+
+| Interval | Fires at |
 |---|---|
-| **Quarter-hour** | Chime at :15, :30, :45 |
-| **Half-hour** | Chime at :30 |
-| **Full-hour** | Chime at :00 |
+| **Full-hour** | :00 |
+| **Half-hour** | :00, :30 |
+| **Quarter-hour** | :00, :15, :30, :45 |
 
 ### Built-in Sounds
 | Sound | Description |
 |---|---|
-| **Bell** | Traditional bell chime |
-| **Chime** | Gentle wind chime |
-| **Gong** | Deep gong sound |
-| **Cuckoo** | Cuckoo clock |
-| **Digital** | Electronic beep |
-| **Melody** | Short melody |
+| **Crystal Bell** | Traditional bell chime |
+| **Soft Chime** | Gentle digital chime (default for full-hour) |
+| **Neon Arp** | Electronic arpeggio |
+| **Zen Gong** | Deep gong |
+| **Aurora** | Soft ambient tone |
+| **Music Box** | Short music-box melody |
+
+A chime never fires twice for the same minute (deduplicated), and custom audio files are supported per interval.
 
 ### Schedule Window
-Configure when chimes play:
+Limit when chimes play (**Settings → Alarms**):
+
 | Setting | Description |
 |---|---|
-| **Start time** | Hour to begin chimes |
-| **End time** | Hour to end chimes |
-| **Days** | Which days to chime |
+| **Schedule enabled** | Restrict chimes to a time window |
+| **Start / End time** | Chimes only play inside this window |
 
-> 💡 Useful for silencing chimes at night
+> 💡 Useful for silencing chimes at night. The window applies to chimes and alarms.
 
 ---
 
 ## Custom Alarms
 
-### Creating Alarms
-Up to 3 custom alarms:
-1. Click **Add Alarm**
-2. Set time
-3. Choose sound
-4. Set repeat days
-5. Enable/disable
+Up to **3 custom alarms**:
 
-### Alarm Properties
 | Property | Description |
 |---|---|
 | **Time** | Alarm time (HH:MM) |
-| **Sound** | Built-in or custom audio |
-| **Repeat** | Day-of-week bitmask |
+| **Sound** | Built-in or custom audio file |
+| **Repeat days** | Day-of-week selection (one-time alarms supported) |
 | **Enabled** | Active/inactive |
-| **Label** | Optional alarm name |
-
-### Repeat Days
-Select which days the alarm repeats:
-- Sunday through Saturday
-- Multiple days per alarm
-- One-time alarms supported
 
 ### Custom Audio
-Use your own sound files:
-1. Go to Settings → Alarms
-2. Select **Custom sound**
-3. Choose audio file (MP3, WAV)
-
----
-
-## Alarm Trigger
-
-### When Alarm Fires
-- Sound playback
-- Visual notification
-- Dismiss or snooze option
+Use your own sound file:
+1. Go to **Settings → Alarms**
+2. Select a custom alarm and pick **Custom sound**
+3. Choose an audio file — it is copied into the app data folder so it survives reinstallations

@@ -10,21 +10,21 @@ Here you can learn about the functions and detailed usage of CyberClock.
 
 | Feature | Description |
 |---|---|
-| **Analog Clock** | Canvas-rendered with smooth animations and neon accents |
+| **Analog Clock** | Canvas-rendered with smooth animations; hideable in full mode |
 | **Digital Display** | Orbitron font, fixed-width digits, 12H/24H toggle |
 | **Calendar** | Month view with agenda, day notes, statistics, moon phase |
-| **Timer** | Countdown with milliseconds, presets, progress bar |
-| **Stopwatch** | Precision timing, lap tracking, delta vs average |
-| **Relaxation** | 6 ambient soundscapes with breathing patterns |
-| **Mini Mode** | Compact always-on-top clock bar with 12 skins |
-| **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms |
+| **Timer** | Countdown with milliseconds, 9 presets, progress bar |
+| **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export |
+| **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns |
+| **Mini Mode** | Compact always-on-top clock bar with 12 skins and zoom |
+| **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms with day repetition |
 
 ---
 
 ## Getting Started
 
 1. Download from [Releases](https://github.com/CyberGems/CyberClock/releases/latest)
-2. Run the installer
+2. Run the installer — it offers to start CyberClock with Windows
 3. View the clock, explore modules via the sidebar
 4. Customize appearance in Settings
 
@@ -33,26 +33,25 @@ Here you can learn about the functions and detailed usage of CyberClock.
 ## Document Index
 
 ### Core Features
-- [Clock](Clock) — Analog, digital, display options
-- [Calendar](Calendar) — Month view, agenda, notes, moon phase
-- [Timer](Timer) — Countdown, presets, progress
-- [Stopwatch](Stopwatch) — Lap tracking, statistics
-- [Relaxation](Relaxation) — Ambient sounds, breathing, tips
-- [Alarms & Chimes](Alarms-and-Chimes) — Chimes, custom alarms
+- [Clock](Clock) — Analog, digital, clock name, display options
+- [Calendar](Calendar) — Month view, day notes, statistics, moon phase
+- [Timer](Timer) — Countdown, presets, warning state
+- [Stopwatch](Stopwatch) — Lap tracking, statistics, clipboard export
+- [Relaxation](Relaxation) — Ambient sounds, blending, breathing, scheduler
+- [Alarms & Chimes](Alarms-and-Chimes) — Chimes, schedule window, custom alarms
 
 ### Modes & Customization
-- [Mini Mode](Mini-Mode) — Compact clock bar, skins
-- [Themes](Themes) — 5 neon skins, customization
+- [Mini Mode](Mini-Mode) — Compact clock bar, 12 skins, zoom, click-through
+- [Themes](Themes) — 5 redesigned skins, customization
 
 ### Configuration
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start, auto-update
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions
 - [Changelog](https://github.com/CyberGems/CyberClock/releases) — Release history
-
 
 ---
 
