@@ -30,7 +30,6 @@ The analog clock can be hidden in full mode (**Settings → Appearance**): the c
 
 ### Features
 - **Font:** Orbitron (monospace-style tech font)
-- **Fixed-width digits:** No layout shift when time changes
 
 ### Time Formats
 | Format | Example |
@@ -44,7 +43,7 @@ The analog clock can be hidden in full mode (**Settings → Appearance**): the c
 
 A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 - Edit it in **Settings → Appearance → Clock Name**
-- An inline **reset icon** restores the default wordmark without moving the text box
+- An inline **reset icon** restores the default wordmark 
 - Shown in full mode and in the mini mode skins that display it
 
 ---
