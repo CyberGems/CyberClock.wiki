@@ -1,92 +1,99 @@
 # Mini Mode
 
-CyberClock includes a compact Mini Mode — an always-on-top clock bar with 12 unique skins, per-skin dimensions and a discrete zoom.
+CyberClock includes a compact Mini Mode, an always-on-top clock bar with 12 unique skins.
 
 ---
 
 ## Overview
 
 Mini Mode provides:
-- A compact always-on-top clock bar (dimensions vary per skin, e.g. 260×48)
-- 12 unique visual skins, each with its own dimensions
-- Discrete zoom (0.5×, 1×, 2×, 4×)
-- Background and content transparency controls
-- Position lock with multi-monitor support
+- Compact clock bar (260×48)
+- Always-on-top visibility
+- 12 unique visual skins
+- Transparency controls
+- Position lock
 
 ---
 
 ## Activating Mini Mode
 
+### Methods
 | Method | Description |
 |---|---|
-| **Tray menu** | Left-click the tray icon → **Switch to Full Mode / Mini Mode** toggle |
-| **Mini context menu** | Right-click the mini clock → Back to Main |
-| **Settings → General** | **Start in Mini Mode** on launch |
+| **Menu** | View → Mini Mode |
+| **Tray icon** | Right-click → Mini Mode |
+| **Settings** | Enable Mini Mode on startup |
 
 ---
 
 ## Skins
 
-The 12 skins, selectable from the mini context menu (Design Mode) or Settings:
-
-| # | Skin | Notes |
-|---|---|---|
-| **1** | Cyber Bar Pro | Cyan glow on dark |
-| **2** | Holo Display | Hologram halo behind digits |
-| **3** | Digital Matrix | Matrix-style digits |
-| **4** | Glass Orb | Frosted glass effect |
-| **5** | Neon Circuit | Circuit-board neon |
-| **6** | Zen Minimal | Clean, no effects |
-| **7** | Sunset Pulse | Follows the real sun position with **Real Sun Cycle** |
-| **8** | Frost Crystal | Icy crystals |
-| **9** | Neo Tokyo | Neon city aesthetic |
-| **10** | Obsidian | Dark, minimal |
-| **11** | Synthwave | Retro synth gradient |
-| **12** | Quantum | Quantum-styled digits |
-
-### Zoom
-Scale the mini clock at 0.5×, 1×, 2× or 4× from the mini context menu or the tray menu (**Zoom** slider) — the window resizes to match.
+### Available Skins
+Mini Mode offers 12 unique skins:
+| Skin | Style |
+|---|---|
+| **Neon Cyan** | Cyan glow on dark |
+| **Neon Pink** | Pink glow on dark |
+| **Neon Green** | Green glow on dark |
+| **Neon Orange** | Orange glow on dark |
+| **Neon Purple** | Purple glow on dark |
+| **Stealth** | Minimal, near-invisible |
+| **Hologram** | Translucent with scanlines |
+| **Retro CRT** | CRT monitor aesthetic |
+| **Cyberpunk** | Full cyberpunk styling |
+| **Minimal** | Clean, no effects |
+| **Terminal** | Terminal/hacker style |
+| **Glass** | Frosted glass effect |
 
 ---
 
 ## Transparency Controls
 
+### Background Opacity
 | Setting | Range | Description |
 |---|---|---|
-| **Background opacity** | 0–100% | Clock bar / panel opacity |
-| **Content opacity** | 0–100% | Clock text opacity |
+| **Background** | 0–100% | Background panel opacity |
+
+### Content Opacity
+| Setting | Range | Description |
+|---|---|---|
+| **Content** | 0–100% | Clock text opacity |
 
 ---
 
-## Position & Display
+## Position Lock
 
-| Option | Description |
-|---|---|
-| **Position lock** | Prevent accidental dragging |
-| **Collapse date** | Show the date only on hover |
-| **Multi-monitor** | Choose which display the mini clock appears on |
+### Locking
+- Lock position to prevent accidental moves
+- Unlock to reposition
+- Remembers position across sessions
+
+### Multi-Monitor
+- Choose target monitor
+- Snap to screen edges
+- Position persistence per monitor
 
 ---
 
 ## Context Menu
 
-Right-click the mini clock for the context menu:
-
+### Mini Mode Menu
+Right-click the mini clock for:
 | Action | Description |
 |---|---|
-| **Design Mode** | Pick any of the 12 skins |
-| **Zoom** | Scale the mini clock |
-| **Real Sun Cycle** | (skin 7 only) Sunset Pulse follows your local sun |
-| **Back to Main** | Return to the full window |
+| **Back to Main** | Return to full window |
+| **Settings** | Open settings |
+| **Change skin** | Switch skins |
+| **Lock position** | Toggle position lock |
+| **Exit** | Close CyberClock |
 
 ---
 
-## Extra Toggles
+## CRT Scanlines
 
-| Toggle | Description |
-|---|---|
-| **Click-through** | Mouse events pass through the mini clock (also in the tray menu and Settings → Display) |
-| **Disable animations** | Zeroes all mini-mode motion: animations and transitions (Settings → Display) |
-| **CRT scanlines** | Retro CRT overlay (per skin, on by default) |
-
-> 💡 The click-through toggle lives outside the mini window (tray menu and Settings) because the window stops responding to clicks while it is on.
+### Effect
+Optional retro CRT overlay:
+- Horizontal scanlines
+- Slight screen curvature effect
+- Adjustable intensity
+- Per-skin toggle

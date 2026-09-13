@@ -20,26 +20,23 @@ Yes. CyberClock works fully offline. Only auto-update checks require internet.
 ## Clock
 
 ### Can I switch between 12H and 24H format?
-Yes. Go to Settings → Appearance → Time format.
+Yes. Go to Settings → General → Time format.
 
 ### Can I hide the seconds display?
-Yes. Toggle "Show seconds" in Settings → Appearance.
-
-### Can I rename the clock?
-Yes. Set a custom **Clock Name** in Settings → Appearance. An inline reset icon restores the default wordmark.
-
-### Can I hide the analog clock?
-Yes. In Settings → Appearance, hide the analog clock and the calendar takes the full width of the full-mode Home view.
+Yes. Toggle "Show seconds" in Settings → General.
 
 ### What is the CRT scanlines effect?
-A retro CRT monitor overlay. Toggle it in Settings → Display (mini mode).
+A retro CRT monitor overlay that simulates the look of old cathode ray tube displays. Toggle in Settings → Display.
 
 ---
 
 ## Calendar
 
 ### Can I add notes to specific days?
-Yes. Select a day in the calendar and open the note editor — Ctrl+Enter saves, Esc closes.
+Yes. Select a day in the calendar and click to add a note.
+
+### What is shown in the agenda?
+The agenda displays upcoming events, scheduled items, and notes for specific days.
 
 ### Does the calendar show moon phases?
 Yes. Moon phase icons are displayed for each day.
@@ -49,20 +46,20 @@ Yes. Moon phase icons are displayed for each day.
 ## Timer
 
 ### Can I set custom timer durations?
-Yes. Use the 9 preset buttons (1m to 2h, including 25m Pomodoro) or set a custom duration.
+Yes. Use the preset buttons or set a custom duration.
 
 ### What happens when the timer reaches zero?
-The "Time's up" overlay appears with an audible alert; press Esc or Dismiss to close it.
+An audible alert plays (if enabled) and a visual notification appears.
 
 ---
 
 ## Stopwatch
 
 ### How do I record laps?
-Press the Lap button while the stopwatch runs.
+Press the Lap button or use the L key while the stopwatch is running.
 
 ### Can I export lap data?
-Yes. Click **Copy** to copy the lap table for pasting into other apps.
+Yes. Click "Copy to clipboard" to copy the lap table for pasting into other apps.
 
 ### What statistics are shown?
 Best lap, worst lap, average lap, and delta vs average.
@@ -74,26 +71,11 @@ Best lap, worst lap, average lap, and delta vs average.
 ### What soundscapes are available?
 Night, Forest, Outer Space, Ocean, Rain, and Fireplace.
 
-### Can I play two sounds at once?
-Yes. **Ctrl+Click** any track card to blend it as a layer over the playing one (e.g. Rain + Fireplace). Layers fade in and out independently.
-
-### What does Pause do?
-A true pause: audio, session timer, breathing pacer and tips freeze in place and resume exactly where they left off. Space toggles play/pause in the Relax view.
-
-### What is Zen Flow?
-A one-click shuffle that plays all 6 tracks in random order.
-
-### There is no sound — what's wrong?
-If global audio is muted, the Relax view shows a banner with a one-click **Enable** button. Also check the Relax volume in Settings → General and your system volume.
-
 ### What breathing patterns are supported?
 Box Breathing (4-4-4-4) and 4-7-8 Breathing.
 
 ### Are the sounds pre-recorded?
-The primary source is procedural synthesis via the Web Audio API — no loops, infinite variation. Bundled audio files act as fallback.
-
-### Can I schedule relax sessions?
-Yes. Settings → Alarms → Relax Scheduler: pick a start time, repeat interval, track and duration.
+No. Sounds are procedurally synthesized using the Web Audio API, no loops, infinite variation.
 
 ---
 
@@ -103,70 +85,48 @@ Yes. Settings → Alarms → Relax Scheduler: pick a start time, repeat interval
 Yes. Up to 3 custom alarms with day-of-week repetition.
 
 ### Can I use my own sound files?
-Yes. Select "Custom sound" — the file is copied into the app data folder so it survives reinstallations.
+Yes. Select "Custom sound" in alarm settings.
 
 ### How do I silence chimes at night?
-Enable the schedule window in Settings → Alarms and set start/end times.
-
-### What chime sounds are available?
-Crystal Bell, Soft Chime, Neon Arp, Zen Gong, Aurora, and Music Box.
+Set a schedule window in Settings → Alarms with start/end times.
 
 ---
 
 ## Mini Mode
 
 ### What is Mini Mode?
-A compact always-on-top clock bar that stays visible over other windows. Each of the 12 skins has its own dimensions.
+A compact always-on-top clock bar (260×48) that stays visible over other windows.
 
 ### How many skins are available?
-12: Cyber Bar Pro, Holo Display, Digital Matrix, Glass Orb, Neon Circuit, Zen Minimal, Sunset Pulse, Frost Crystal, Neo Tokyo, Obsidian, Synthwave and Quantum.
-
-### What is Real Sun Cycle?
-A Sunset Pulse (skin 7) option that follows your local sun position.
+12 unique skins including Neon Cyan, Stealth, Hologram, and more.
 
 ### Can I lock the position?
-Yes. Settings → Mini Mode → Lock position.
-
-### The mini clock blocks my clicks — can it pass them through?
-Yes. Enable **Click-through** from the tray menu or Settings → Display. (The toggle lives outside the mini window because it stops responding to clicks while on.)
-
-### Can I make the mini clock bigger or smaller?
-Yes. Use the Zoom control (tray menu or mini context menu): 0.5×, 1×, 2× or 4×.
-
----
-
-## Startup & Updates
-
-### How do I start CyberClock with Windows?
-The installer offers it (pre-checked), or toggle Settings → General → Start with Windows. Both manage the same registry entry, and the app reconciles the setting with the real registry at every boot.
-
-### How do updates work?
-The app checks GitHub Releases on startup (configurable in the About window) and can install updates automatically. Manual check: About window → Check for Update.
+Yes. Right-click Mini Mode → Lock position.
 
 ---
 
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### CyberClock doesn't start
-- Reinstall with the latest release
+- Ensure Tauri dependencies are installed
+- Try running as Administrator
 - Check Windows Event Viewer for errors
-- Report it on [GitHub Issues](https://github.com/CyberGems/CyberClock/issues)
 
 ### No sound from relaxation module
-- Check the mute banner in the Relax view
-- Check system volume and the Relax volume in Settings → General
+- Check system volume
+- Verify volume slider in relaxation module
 - Ensure audio drivers are working
 
 ### Chimes not playing
-- Check if the chime interval is enabled
-- Verify the schedule window settings
+- Check if chimes are enabled
+- Verify schedule window settings
 - Check volume settings
 
 ### Mini Mode not staying on top
-- Enable "Always on top" in Settings → Display
+- Enable "Always on top" in settings
 - Check if another app is forcing topmost
 
 ---
@@ -187,7 +147,7 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberClock/issues)
 4. Describe your changes in the PR description
 
 ### How can I help with translations?
-UI strings are in `src/shared/i18n.js`. Submit a PR with your translation (all UI strings must exist in both English and Spanish).
+UI strings are in `src/shared/i18n.js`. Submit a PR with your translation.
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) on the main README.
