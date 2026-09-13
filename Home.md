@@ -42,7 +42,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 
 ### Modes & Customization
 - [Mini Mode](Mini-Mode) — Compact clock bar, 12 skins, zoom, click-through
-- [Themes](Themes) — 5 redesigned skins, customization
+- [Themes](Themes) — 8 accent tints, customization
 
 ### Configuration
 - [Settings](Settings) — All configurable options
