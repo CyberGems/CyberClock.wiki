@@ -1,45 +1,28 @@
 # Themes
 
-CyberClock offers 5 themes with dynamic styling, redesigned in the recent versions with sober, modern palettes.
+CyberClock uses a single sober structural palette (deep navy surfaces, neutral text) with color entering only through a configurable **accent tint**: glows, borders, highlights and a subtle ambient kiss on the panels.
 
 ---
 
-## Available Themes
+## Available Accent Tints
 
-| Theme | Palette | Description |
-|---|---|---|
-| **Arctic Ice** | Ice blue | Cool blue over deep navy |
-| **Cyber Blue** | Electric blue | Classic neon blue over dark navy |
-| **Forest Mist** | Sage green | Muted green over dark green-brown |
-| **Twilight Haze** | Soft lilac | Gentle violet over dark violet |
-| **Warm Ember** | Warm amber | Cozy amber over dark umber |
+8 presets, all normalized to a shared luminance/saturation band so no accent can wash out the interface:
 
-> 💡 Theme selection lives in **Settings → Appearance** — click a tile to switch instantly.
-
----
-
-## Theme Features
-
-### Dynamic Styling
-| Element | Themed |
+| Tint | Description |
 |---|---|
-| **Clock hands** | Accent color |
-| **Digital text** | Accent color |
-| **Glow effects** | Accent-tinted glows |
-| **Borders & accents** | Secondary accent |
-| **Background** | Dark base layers |
-
-### CSS Custom Properties
-Themes are CSS custom-property sets:
-- Instant switching, no page reload
-- Applied across all windows (main, mini, tray, About)
+| **Ice** *(default)* | Pale ice over deep navy |
+| **Cyan** | Quiet tropical cyan |
+| **Azure** | Muted cornflower blue |
+| **Mint** | Soft spearmint green |
+| **Sage** | Gentle sage green |
+| **Amber** | Warm sandy amber |
+| **Rose** | Dusty pink |
+| **Violet** | Powdery lavender |
 
 ---
 
-## Related Display Options
+## How It Works
 
-| Option | Where | Description |
-|---|---|---|
-| **CRT scanlines** | Settings → Display | Retro overlay (mini mode) |
-| **Background opacity** | Settings → Mini Mode | Clock bar transparency |
-| **Content opacity** | Settings → Mini Mode | Text transparency |
+- Tints are derived from a single seed color by the accent tint engine (`src/shared/tint.js`), then applied through CSS custom properties: every surface, border, glow and toggle follows the accent automatically.
+- Settings saved with the old 5-skin theme system migrate automatically to their heir tint.
+- Pick your tint in **Settings › Appearance › Accent Tint**; the change applies live across every window (clock, mini, menus, About).

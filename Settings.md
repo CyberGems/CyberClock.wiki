@@ -1,18 +1,6 @@
 # Settings
 
-CyberClock provides extensive configuration options, organized into six tabs: **Appearance, Alarms, General, Display, Mini Mode and About**.
-
----
-
-## Appearance
-
-| Setting | Description |
-|---|---|
-| **Theme** | Arctic Ice, Cyber Blue, Forest Mist, Twilight Haze, Warm Ember |
-| **Time format** | 12H / 24H |
-| **Show seconds** | Toggle seconds display |
-| **Clock name** | Custom wordmark (with inline reset icon) |
-| **Clock display** | Hide the analog clock in full mode |
+CyberClock's settings live in a modal organized into five tabs: **General**, **Appearance**, **Alarms**, **Display** and **Mini Mode**. Changes save automatically.
 
 ---
 
@@ -20,13 +8,36 @@ CyberClock provides extensive configuration options, organized into six tabs: **
 
 | Setting | Description |
 |---|---|
-| **Language** | English / Spanish (auto-detect by default) |
-| **Start with Windows** | Register/unregister the HKCU Run startup entry |
-| **Start in Mini Mode** | Launch compact instead of the full window |
-| **Launch compact / behavior** | Window behavior on launch |
-| **Relax volume** | Default relaxation volume |
+| **Language** | English, Spanish or system default |
+| **Start with Windows** | Launch at sign-in (kept in sync with the real registry entry) |
+| **Start in Mini Mode** | Launch straight into the compact clock |
+| **Show / Hide Clock** | Global hotkey that toggles the clock (default Alt+Shift+C); click the field to record your own, clear it to disable |
+| **Mute all sounds** | Silence alarms, chimes and relax audio |
 
-> 💡 The Start-with-Windows toggle reconciles with the real registry entry at every boot: if the installer, msconfig or any system tool changed the actual startup state, the toggle updates to match it.
+### Windows Integration
+| Setting | Description |
+|---|---|
+| **Date and Time** | Opens the classic Windows date and time dialog |
+| **Clock accuracy** | Compares the system clock against NTP time servers and warns if it drifts by more than a minute; the drift readout has a "Check now" button |
+
+### Other sections
+| Setting | Description |
+|---|---|
+| **Relaxation Volume** | Default volume for relax playback |
+| **Auto Scheduler** | Schedule automatic relax sessions (time, repeat, track, duration) |
+| **Factory Reset** | Restore all settings to defaults |
+
+---
+
+## Appearance
+
+| Setting | Description |
+|---|---|
+| **Accent Tint** | 8 presets (Ice, Cyan, Azure, Mint, Sage, Amber, Rose, Violet) applied live across every window |
+| **Time Format** | 12H / 24H |
+| **Show Seconds** | Toggle seconds display |
+| **Clock Name** | Brand wordmark on the analog face |
+| **Hide Analog Clock** | Full mode shows the calendar dashboard only |
 
 ---
 
@@ -34,10 +45,10 @@ CyberClock provides extensive configuration options, organized into six tabs: **
 
 | Setting | Description |
 |---|---|
-| **Full / Half / Quarter-hour chimes** | Independent enable, sound, custom audio and volume per interval |
-| **Schedule window** | Restrict chimes to a start/end time window |
-| **Custom alarms 1-3** | Time, sound, day-of-week repeat, enable |
-| **Relax scheduler** | Schedule automatic relax playback (time, repeat, track, duration) |
+| **Alarm Volume** | Chime volume with live slider |
+| **Half / Full / Quarter-Hour Chimes** | :30 / :00 / :15-:45, with 6 built-in sounds or a custom audio file |
+| **Schedule Window** | Play chimes only between the configured hours |
+| **Custom Alarms 1-3** | Specific times with day-of-week repetition |
 
 ---
 
@@ -45,11 +56,10 @@ CyberClock provides extensive configuration options, organized into six tabs: **
 
 | Setting | Description |
 |---|---|
-| **Multi-monitor** | Choose which display CyberClock appears on |
-| **Always on top** | Keep windows above others |
-| **Scanlines** | CRT retro overlay (mini mode) |
-| **Click-through** | Mouse events pass through the mini clock |
-| **Disable animations** | Zero all mini-mode motion |
+| **Automatic Monitor** | Full mode opens on the monitor where the mouse is (CyberLauncher style) |
+| **Display Cards** | With automatic mode off, click any display card to move the full clock there; the active one is highlighted |
+
+Full mode fills the selected display's work area and stays locked there: taskbars docked on any edge are respected, and dragging or double-click maximize/restore are disabled (only minimize is allowed).
 
 ---
 
@@ -57,47 +67,13 @@ CyberClock provides extensive configuration options, organized into six tabs: **
 
 | Setting | Description |
 |---|---|
-| **Design Mode** | Pick any of the 12 skins |
-| **Zoom** | 0.5× / 1× / 2× / 4× |
-| **Background opacity** | Clock bar transparency |
-| **Content opacity** | Text transparency |
-| **Lock position** | Prevent accidental dragging |
-| **Position behavior** | Position persistence |
-
----
-
-## About
-
-| Action | Description |
-|---|---|
-| **Check for updates** | Manual update check (also automatic on launch) |
-| **Auto-update** | Toggle automatic update checks |
-| **Links** | Website, FAQ, changelog, donate |
-
-The About window is a dedicated, accessible window (redesigned to the suite standard) with version info, update controls and maintenance actions.
-
----
-
-## Configuration File
-
-Settings are stored as JSON with atomic writes (temp file + rename) and a `.bak` copy of the last known good state, so a crash mid-write can never destroy user data.
-
-### Location
-```
-%APPDATA%\com.cybergems.cyberclock\cyberclock-settings.json
-```
-(That is `C:\Users\<user>\AppData\Roaming\com.cybergems.cyberclock\`.)
-
----
-
-## Multi-Window Architecture
-
-CyberClock uses 5 independent Tauri windows:
-
-| Window | Purpose | Size |
-|---|---|---|
-| **main** | Clock, calendar, timer, stopwatch, relax | 1024×768 |
-| **mini** | Compact clock bar | per skin (e.g. 260×48) |
-| **menu** | Mini mode context menu | 270×560 |
-| **tray_menu** | System tray popup | 290×510 |
-| **about** | About window | 740×590 |
+| **Design Mode** | 12 unique skins |
+| **Zoom** | 0.5x to 4x |
+| **Transparency** | Background and content opacity |
+| **Always on Top** | Float above other windows |
+| **Lock Position** | Prevent dragging |
+| **Collapse Date** | Show the date only on hover |
+| **Real Sun Cycle** | Sunset Pulse skin follows your local sun |
+| **Click-through** | Mouse events pass through the mini clock |
+| **Disable Animations** | Stop all mini-mode motion |
+| **CRT Scanlines** | Retro overlay effect |

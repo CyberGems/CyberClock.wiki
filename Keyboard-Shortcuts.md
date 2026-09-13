@@ -4,41 +4,32 @@ Complete reference for all CyberClock keyboard shortcuts.
 
 ---
 
-## Global (Main Window)
+## Global Shortcut
 
 | Shortcut | Action |
 |---|---|
-| **Esc / Enter** | Close the Settings overlay (when open) |
+| **Alt+Shift+C** *(default)* | Show / hide the clock in its current mode (full or mini) |
+
+- Works system-wide, even when the clock is hidden to the tray.
+- Change it in **Settings › General › Show / Hide Clock**: click the field and press your own combination (bare keys are ignored so typing is never hijacked).
+- Clear the field with Backspace, the **X** button, or leave it empty to disable the hotkey entirely.
+- If the combination is invalid or already taken by another app, CyberClock rejects it and keeps the previous one.
 
 ---
 
-## Relaxation
+## In the Main Window
 
 | Shortcut | Action |
 |---|---|
-| **Space** | Toggle play/pause (while the Relax view is active; skips editable fields so typing never triggers it) |
-| **Ctrl+Click** | Blend a soundscape card as a layer over the playing one |
+| **Space** (Relax view) | Play / pause the soundscape |
+| **Enter** or **Space** | Open the focused calendar day |
+| **Ctrl+Enter** (note editor) | Save the open day note |
+| **Escape** | Close the settings panel, dialogs and editors |
 
 ---
 
-## Calendar Notes
+## Mini Mode
 
-| Shortcut | Action |
-|---|---|
-| **Ctrl+Enter** | Save the note in the day-note editor |
-| **Esc** | Close the note editor without saving |
+The mini clock has no fixed keyboard shortcuts: everything is available from its right-click menu and the tray menu.
 
 ---
-
-## Timer
-
-| Shortcut | Action |
-|---|---|
-| **Esc** | Dismiss the "Time's up" overlay |
-
----
-
-## Notes
-
-- Shortcuts are context-aware: Space only acts inside the Relax view and never while typing in an input, select or textarea.
-- View navigation is done with the sidebar buttons (Clock, Timer, Stopwatch, Relax) — there are no single-letter view shortcuts.
