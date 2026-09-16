@@ -20,6 +20,14 @@ HH:MM:SS.mmm
 
 ---
 
+## Floating Stopwatch
+
+Choose **New Stopwatch** from the system tray menu or the Mini Mode context menu to open an independent stopwatch window. It runs its own clock, so it can remain visible while the main CyberClock window is minimized or another app has focus.
+
+The floating stopwatch inherits the active Mini Mode skin, accent tint, language, and zoom. It provides start, pause, reset, minimize, and close controls.
+
+---
+
 ## Controls
 
 | Control | Action |

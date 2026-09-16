@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberClock Wiki!</h1>
 
-**CyberClock** is a premium cyber-neon styled desktop clock application for Windows. It goes far beyond simple timekeeping — it combines a clock, calendar, timer, stopwatch, and a relaxation module with procedural ambient sound synthesis into a single lightweight, native-performance app.
+**CyberClock** is a premium cyber-neon styled desktop clock application for Windows. It goes far beyond simple timekeeping: it combines a clock, calendar, timer, stopwatch, relaxation module, and independent floating time tools into a single lightweight, native-performance app.
 
 Here you can learn about the functions and detailed usage of CyberClock.
 
@@ -15,10 +15,11 @@ Here you can learn about the functions and detailed usage of CyberClock.
 | Feature | Description |
 |---|---|
 | **Analog Clock** | Canvas-rendered with smooth animations; hideable in full mode |
-| **Digital Display** | Orbitron font, fixed-width digits, 12H/24H toggle |
+| **Digital Display** | Space Grotesk font, fixed-width digits, 12H/24H toggle |
 | **Calendar** | Month view with agenda, day notes, statistics, moon phase |
-| **Timer** | Countdown with milliseconds, 9 presets, progress bar |
+| **Timer** | Full-mode countdown with 9 presets, plus a floating timer with 5 quick-add presets |
 | **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export |
+| **Floating Tools** | Independent timer and stopwatch windows from the tray or Mini Mode menu |
 | **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns |
 | **Mini Mode** | Compact always-on-top clock bar with 12 skins and zoom |
 | **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms with day repetition |
@@ -39,13 +40,13 @@ Here you can learn about the functions and detailed usage of CyberClock.
 ### Core Features
 - [Clock](Clock) — Analog, digital, clock name, display options
 - [Calendar](Calendar) — Month view, day notes, statistics, moon phase
-- [Timer](Timer) — Countdown, presets, warning state
-- [Stopwatch](Stopwatch) — Lap tracking, statistics, clipboard export
+- [Timer](Timer) — Full-mode countdown, floating timer, presets, warning state
+- [Stopwatch](Stopwatch) — Full-mode and floating stopwatch, laps, statistics, clipboard export
 - [Relaxation](Relaxation) — Ambient sounds, blending, breathing, scheduler
 - [Alarms & Chimes](Alarms-and-Chimes) — Chimes, schedule window, custom alarms
 
 ### Modes & Customization
-- [Mini Mode](Mini-Mode) — Compact clock bar, 12 skins, zoom, click-through
+- [Mini Mode](Mini-Mode) — Compact clock bar, 12 skins, zoom, click-through, floating tools
 - [Themes](Themes) — 8 accent tints, customization
 
 ### Configuration

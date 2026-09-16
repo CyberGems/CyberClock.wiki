@@ -7,7 +7,7 @@ CyberClock includes a compact Mini Mode, an always-on-top clock bar with 12 uniq
 ## Overview
 
 Mini Mode provides:
-- Compact clock bar (260×48)
+- Compact clock bar with skin-specific dimensions
 - Always-on-top visibility
 - 12 unique visual skins
 - Transparency controls
@@ -32,18 +32,30 @@ Mini Mode provides:
 Mini Mode offers 12 unique skins:
 | Skin | Style |
 |---|---|
-| **Neon Cyan** | Cyan glow on dark |
-| **Neon Pink** | Pink glow on dark |
-| **Neon Green** | Green glow on dark |
-| **Neon Orange** | Orange glow on dark |
-| **Neon Purple** | Purple glow on dark |
-| **Stealth** | Minimal, near-invisible |
-| **Hologram** | Translucent with scanlines |
-| **Retro CRT** | CRT monitor aesthetic |
-| **Cyberpunk** | Full cyberpunk styling |
-| **Minimal** | Clean, no effects |
-| **Terminal** | Terminal/hacker style |
-| **Glass** | Frosted glass effect |
+| **Cyber Bar Pro** | Compact neon utility bar |
+| **Holo Display** | Holographic cyan and violet display |
+| **Digital Matrix** | Matrix-inspired digital treatment |
+| **Glass Orb** | Light frosted-glass panel with orb accents |
+| **Neon Circuit** | Dark panel with circuit details |
+| **Zen Minimal** | Quiet, reduced visual treatment |
+| **Sunset Pulse** | Sun-cycle-aware warm gradient |
+| **Frost Crystal** | Cool crystalline glass treatment |
+| **Neo Tokyo** | Neon city-inspired contrast |
+| **Obsidian** | Deep monochrome finish |
+| **Synthwave** | Retro-futuristic synthwave styling |
+| **Quantum** | High-tech luminous treatment |
+
+---
+
+## Floating Timer and Stopwatch
+
+Mini Mode also provides independent floating tools from its context menu:
+
+- **New Timer** opens a standalone countdown window.
+- **New Stopwatch** opens a standalone stopwatch window.
+- Each window inherits the selected skin, tint, language, and zoom.
+- A floating timer offers **30s, 1m, 5m, 10m, and 15m** quick-add presets. Choosing one adds time without starting the countdown.
+- The floating windows resize their layout to make room for controls and timer presets.
 
 ---
 

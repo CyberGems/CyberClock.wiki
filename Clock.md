@@ -29,13 +29,19 @@ The analog clock can be hidden in full mode (**Settings → Appearance**): the c
 ## Digital Display
 
 ### Features
-- **Font:** Orbitron (monospace-style tech font)
+- **Font:** Space Grotesk with fixed-width digit cells for stable alignment
 
 ### Time Formats
 | Format | Example |
 |---|---|
 | **12-hour** | `11:45:30 PM` |
 | **24-hour** | `23:45:30` |
+
+---
+
+## Welcome Greeting
+
+Full Mode can show a time-aware welcome message beside the CyberClock brand when it opens. Add an optional name under **Settings → General → Welcome** to personalize it, for example **Good morning, Carlos** or its Spanish equivalent.
 
 ---
 

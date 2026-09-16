@@ -7,7 +7,7 @@ General questions about CyberClock features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberClock?
-CyberClock is a premium cyber-neon styled desktop clock application that combines a clock, calendar, timer, stopwatch, and relaxation module into a single lightweight app.
+CyberClock is a premium cyber-neon styled desktop clock application that combines a clock, calendar, timer, stopwatch, relaxation module, and independent floating time tools into a single lightweight app.
 
 ### Is CyberClock free?
 Yes. CyberClock is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
@@ -50,6 +50,12 @@ Yes. Use the preset buttons or set a custom duration.
 
 ### What happens when the timer reaches zero?
 An audible alert plays (if enabled) and a visual notification appears.
+
+### Can I open a timer or stopwatch without opening the full window?
+Yes. Choose **New Timer** or **New Stopwatch** from the system tray menu or Mini Mode context menu. Each floating window keeps its own state.
+
+### Do floating timer presets start the countdown?
+No. The 30s, 1m, 5m, 10m, and 15m presets add time to the armed total. Press Start when you are ready.
 
 ---
 
@@ -95,10 +101,13 @@ Set a schedule window in Settings → Alarms with start/end times.
 ## Mini Mode
 
 ### What is Mini Mode?
-A compact always-on-top clock bar (260×48) that stays visible over other windows.
+A compact always-on-top clock bar whose dimensions vary by skin and zoom, staying visible over other windows.
 
 ### How many skins are available?
-12 unique skins including Neon Cyan, Stealth, Hologram, and more.
+12 unique skins including Cyber Bar Pro, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
+
+### Can I personalize the welcome greeting?
+Yes. Enter your name under Settings → General → Welcome. CyberClock uses it in the time-aware greeting shown beside the brand when Full Mode opens.
 
 ### Can I lock the position?
 Yes. Right-click Mini Mode → Lock position.

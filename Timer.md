@@ -1,6 +1,6 @@
 # Timer
 
-CyberClock includes a countdown timer with a large display, presets, and progress visualization.
+CyberClock includes a full-mode countdown timer with a large display, presets, and progress visualization. You can also open an independent floating timer from the tray or Mini Mode menu.
 
 ---
 
@@ -40,6 +40,30 @@ One-tap preset buttons:
 
 ### Custom Timer
 Set any duration manually with the hours/minutes/seconds inputs below the presets.
+
+---
+
+## Floating Timer
+
+The floating timer is a compact, independent window for keeping a countdown visible while working in another app.
+
+### Opening It
+
+Choose **New Timer** from the system tray menu or the Mini Mode context menu. The window inherits the active Mini Mode skin, accent tint, language, and zoom.
+
+### Quick-Add Presets
+
+Selecting a preset adds that amount to the current armed total. It does not start the countdown automatically.
+
+| Preset | Added time |
+|---|---|
+| **30s** | 30 seconds |
+| **1m** | 1 minute |
+| **5m** | 5 minutes |
+| **10m** | 10 minutes |
+| **15m** | 15 minutes |
+
+The floating timer has its own start, pause, reset, minimize, and close controls. Its progress bar and completion alert stay local to that window.
 
 ---
 

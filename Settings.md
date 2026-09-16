@@ -9,6 +9,7 @@ CyberClock's settings live in a modal organized into five tabs: **General**, **A
 | Setting | Description |
 |---|---|
 | **Language** | English, Spanish or system default |
+| **Your name** | Optional name used in the time-aware welcome greeting beside the CyberClock brand in Full Mode |
 | **Start with Windows** | Launch at sign-in (kept in sync with the real registry entry) |
 | **Start in Mini Mode** | Launch straight into the compact clock |
 | **Show / Hide Clock** | Global hotkey that toggles the clock (default Alt+Shift+C); click the field to record your own, clear it to disable |
@@ -68,6 +69,7 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | Setting | Description |
 |---|---|
 | **Design Mode** | 12 unique skins |
+| **Floating Tools** | New Timer and New Stopwatch windows inherit the selected skin, tint, language, and zoom |
 | **Zoom** | 0.5x to 4x |
 | **Transparency** | Background and content opacity |
 | **Always on Top** | Float above other windows |
