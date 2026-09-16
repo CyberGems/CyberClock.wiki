@@ -1,4 +1,8 @@
-# Welcome to the CyberClock Wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberClock/master/src-tauri/icons/Square310x310Logo.png" width="120" alt="CyberClock logo" />
+</p>
+
+<h1 align="center">Welcome to the CyberClock Wiki!</h1>
 
 **CyberClock** is a premium cyber-neon styled desktop clock application for Windows. It goes far beyond simple timekeeping — it combines a clock, calendar, timer, stopwatch, and a relaxation module with procedural ambient sound synthesis into a single lightweight, native-performance app.
 
