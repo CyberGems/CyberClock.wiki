@@ -30,6 +30,12 @@ This guide covers installing CyberClock, building from source, and keeping it up
 - Creates Desktop shortcut (optional)
 - Offers to start with Windows
 
+### Portable Package
+- Download the portable ZIP from the [latest release](https://github.com/CyberGems/CyberClock/releases/latest)
+- Extract it to any folder and run `CyberClock.exe`
+- Settings and imported alarm sounds are stored in the `data/` folder beside the executable
+- Portable copies do not create shortcuts or auto-start entries; update them by downloading the next portable ZIP
+
 ### Windows SmartScreen
 
 Windows may show a SmartScreen warning the first time you run the CyberClock installer; this is expected until Windows builds enough reputation for the file.
