@@ -14,7 +14,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 
 | Feature | Description |
 |---|---|
-| **Analog Clock** | Canvas-rendered with smooth animations; hideable in full mode |
+| **Analog Clock** | Canvas-rendered with smooth animations, 8 selectable designs including Gem Crown, and hideable in full mode |
 | **Digital Display** | Space Grotesk font, fixed-width digits, 12H/24H toggle |
 | **Calendar** | Month view with agenda, day notes, statistics, moon phase |
 | **Timer** | Full-mode countdown with 9 presets, plus a floating timer with 5 quick-add presets |
