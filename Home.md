@@ -8,6 +8,8 @@
 
 Here you can learn about the functions and detailed usage of CyberClock.
 
+> New here? Start with [How do you use CyberClock?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -36,6 +38,9 @@ Here you can learn about the functions and detailed usage of CyberClock.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberClock?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Clock](Clock) — Analog, digital, clock name, display options

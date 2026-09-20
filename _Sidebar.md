@@ -2,6 +2,9 @@
 
 ### [Home](Home)
 
+**Start Here**
+- [How Do You Use CyberClock?](How-Do-You-Use)
+
 **Core Features**
 - [Clock](Clock)
 - [Calendar](Calendar)
