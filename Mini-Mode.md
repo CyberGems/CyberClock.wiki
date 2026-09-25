@@ -1,6 +1,6 @@
 # Mini Mode
 
-CyberClock includes a compact Mini Mode, an always-on-top clock bar with 12 unique skins.
+CyberClock includes a compact Mini Mode, an always-on-top clock bar with 15 unique skins.
 
 ---
 
@@ -9,9 +9,10 @@ CyberClock includes a compact Mini Mode, an always-on-top clock bar with 12 uniq
 Mini Mode provides:
 - Compact clock bar with skin-specific dimensions
 - Always-on-top visibility
-- 12 unique visual skins
+- 15 unique visual skins
+- Visual skin gallery picker with signature styling
 - Transparency controls
-- Position lock
+- Position lock and multi-monitor edge clamping
 
 ---
 
@@ -29,7 +30,7 @@ Mini Mode provides:
 ## Skins
 
 ### Available Skins
-Mini Mode offers 12 unique skins:
+Mini Mode offers 15 unique skins:
 | Skin | Style |
 |---|---|
 | **Cyber Bar Pro** | Compact neon utility bar |
@@ -44,18 +45,22 @@ Mini Mode offers 12 unique skins:
 | **Obsidian** | Deep monochrome finish |
 | **Synthwave** | Retro-futuristic synthwave styling |
 | **Quantum** | High-tech luminous treatment |
+| **Cyber Deck** | High-contrast industrial amber telemetry |
+| **Apex Aero** | Modern aerodynamic cyan and graphite |
+| **Abyssal Bio** | Deep teal bioluminescent cyber interface |
 
 ---
 
-## Floating Timer and Stopwatch
+## Floating Desktop Widgets Suite
 
-Mini Mode also provides independent floating tools from its context menu:
+Mini Mode also provides access to standalone desktop widgets from its context menu:
 
-- **New Timer** opens a standalone countdown window.
-- **New Stopwatch** opens a standalone stopwatch window.
-- Each window inherits the selected skin, tint, language, and zoom.
-- A floating timer offers **30s, 1m, 5m, 10m, and 15m** quick-add presets. Choosing one adds time without starting the countdown.
-- The floating windows resize their layout to make room for controls and timer presets.
+- **New Timer**: Opens an independent countdown window with 5 quick-add presets (30s, 1m, 5m, 10m, 15m), custom title renaming, and sound controls.
+- **New Stopwatch**: Opens a standalone stopwatch window with precision timing and independent skin support.
+- **Floating Calendar**: Opens a standalone desktop calendar with notes peek, multi-month navigation, and context menu.
+- **Floating Analog Clock**: Opens a desktop analog clock with selectable dial designs.
+- **Persistence Across Restarts**: Open floating widgets are remembered and accurately restored to their exact screen positions across reboots.
+- **Cross-Widget Launching**: Any active widget's right-click context menu lets you launch other widgets on demand.
 
 ---
 
@@ -73,16 +78,16 @@ Mini Mode also provides independent floating tools from its context menu:
 
 ---
 
-## Position Lock
+## Position Lock & Clamping
 
 ### Locking
 - Lock position to prevent accidental moves
 - Unlock to reposition
 - Remembers position across sessions
 
-### Multi-Monitor
-- Choose target monitor
-- Snap to screen edges
+### Multi-Monitor & Clamping
+- Real-time screen boundary clamping prevents windows from being dragged off-screen
+- Accurate physical-to-logical coordinate restoration across multi-display DPI scales
 - Position persistence per monitor
 
 ---
@@ -95,7 +100,8 @@ Right-click the mini clock for:
 |---|---|
 | **Back to Main** | Return to full window |
 | **Settings** | Open settings |
-| **Change skin** | Switch skins |
+| **Skin Gallery** | Browse and select from 15 visual skins |
+| **Floating Widgets** | Launch Timer, Stopwatch, Calendar, or Analog Clock |
 | **Lock position** | Toggle position lock |
 | **Exit** | Close CyberClock |
 

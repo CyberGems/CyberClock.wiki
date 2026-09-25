@@ -16,14 +16,14 @@ Here you can learn about the functions and detailed usage of CyberClock.
 
 | Feature | Description |
 |---|---|
-| **Analog Clock** | Canvas-rendered with smooth animations, 8 selectable designs including Gem Crown, and hideable in full mode |
+| **Analog Clock** | Canvas-rendered with smooth animations, 10 selectable designs including Gem Crown, and hideable in full mode |
 | **Digital Display** | Space Grotesk font, fixed-width digits, 12H/24H toggle |
-| **Calendar** | Month view with agenda, day notes, statistics, moon phase |
-| **Timer** | Full-mode countdown with 9 presets, plus a floating timer with 5 quick-add presets |
-| **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export |
-| **Floating Tools** | Independent timer and stopwatch windows from the tray or Mini Mode menu |
+| **Calendar** | Month view with agenda, day notes, statistics, moon phase, and standalone floating calendar |
+| **Timer** | Full-mode countdown with 9 presets, plus persistent multi-slot floating timers with independent skins |
+| **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export, and persistent floating stopwatches |
+| **Floating Tools** | Independent timer, stopwatch, calendar, and analog clock widgets remembered across restarts |
 | **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns |
-| **Mini Mode** | Compact always-on-top clock bar with 12 skins and zoom |
+| **Mini Mode** | Compact always-on-top clock bar with 15 skins, visual skin gallery, and zoom |
 | **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms with day repetition |
 
 ---
