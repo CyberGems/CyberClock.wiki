@@ -55,3 +55,22 @@ Use your own sound file:
 1. Go to **Settings → Alarms**
 2. Select a custom alarm and pick **Custom sound**
 3. Choose an audio file — it is copied into the app data folder so it survives reinstallations
+
+---
+
+## Voice Time Announcer (Talking Clock)
+
+CyberClock can verbally announce the current time through your speakers or headphones using Windows speech synthesis voices (**Settings → Alarms → Voice Announcer**).
+
+### Features & Options
+| Setting | Description |
+|---|---|
+| **Enable Announcer** | Turns on speech time announcements (intelligently deconflicts with standard hourly chimes) |
+| **Interval** | Every hour (:00), Every 30 minutes (:00, :30), or Every 15 minutes (:00, :15, :30, :45) |
+| **Voice Selection** | Choose System Default, Female Voice, Male Voice, or pick any specific installed Windows voice |
+| **Install Voices** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
+| **Refresh List** | Re-scans and updates the voices dropdown immediately without restarting the app |
+| **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Cyber / Tactical** (*"Current time: 10:15"* / *"Hora actual: 10:15"*), or **Concise** (*"10:15"*) |
+| **Soft Pre-Chime** | Plays a gentle chime right before speaking for a pleasant station or sci-fi broadcast cue |
+| **Quiet Hours** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |
+| **Volume & Test** | Adjust voice volume independently and test the configured announcer in real time |

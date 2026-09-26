@@ -55,10 +55,10 @@ Mini Mode offers 15 unique skins:
 
 Mini Mode also provides access to standalone desktop widgets from its context menu:
 
-- **New Timer**: Opens an independent countdown window with 5 quick-add presets (30s, 1m, 5m, 10m, 15m), custom title renaming, and sound controls.
-- **New Stopwatch**: Opens a standalone stopwatch window with precision timing and independent skin support.
-- **Floating Calendar**: Opens a standalone desktop calendar with notes peek, multi-month navigation, and context menu.
+- **Floating Calendar**: Opens a standalone desktop calendar with 10 visual skins, daily rotation, date picker popover, and context menu.
 - **Floating Analog Clock**: Opens a desktop analog clock with selectable dial designs.
+- **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels.
+- **Independent Position Locking**: Lock or unlock positions individually for any open widget without locking others.
 - **Persistence Across Restarts**: Open floating widgets are remembered and accurately restored to their exact screen positions across reboots.
 - **Cross-Widget Launching**: Any active widget's right-click context menu lets you launch other widgets on demand.
 
@@ -80,10 +80,15 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 
 ## Position Lock & Clamping
 
-### Locking
-- Lock position to prevent accidental moves
-- Unlock to reposition
-- Remembers position across sessions
+### Independent Locking
+- Contextual position lock per widget: toggle it for the Mini Clock, Timers, Stopwatches, Analog Clock, or Calendar independently
+- Unlock anytime from the widget's context menu to reposition
+- Remembers position and locked state across sessions
+
+### Auto-Fade (Inactivity Dimming)
+- Optional idle dimming after a few seconds of inactivity
+- Preset fading targets: **70%**, **50%**, **30%**, or **15%** opacity
+- Restores full 100% brightness instantly when hovering over the widget
 
 ### Multi-Monitor & Clamping
 - Real-time screen boundary clamping prevents windows from being dragged off-screen
