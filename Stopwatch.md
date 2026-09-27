@@ -1,3 +1,5 @@
+**English** · [Español](Stopwatch-es)
+
 # Stopwatch
 
 CyberClock includes a precision stopwatch with lap tracking, statistics, and clipboard export.

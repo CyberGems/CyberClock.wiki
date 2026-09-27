@@ -1,3 +1,5 @@
+**English** · [Español](Mini-Mode-es)
+
 # Mini Mode
 
 CyberClock includes a compact Mini Mode, an always-on-top clock bar with 15 unique skins.

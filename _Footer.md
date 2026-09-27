@@ -1,1 +1,1 @@
-CyberClock is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberClock/blob/master/LICENSE). Made by [CyberGems](https://cybergems.org/).
+CyberClock is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberClock/blob/master/LICENSE), made by [CyberGems](https://cybergems.org/). · CyberClock es software libre y de código abierto con licencia [GPLv3](https://github.com/CyberGems/CyberClock/blob/master/LICENSE), creado por [CyberGems](https://cybergems.org/).

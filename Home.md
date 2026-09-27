@@ -1,3 +1,5 @@
+**English** · [Español](Home-es)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/CyberGems/CyberClock/master/src-tauri/icons/Square310x310Logo.png" width="120" alt="CyberClock logo" />
 </p>

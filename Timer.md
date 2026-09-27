@@ -1,3 +1,5 @@
+**English** · [Español](Timer-es)
+
 # Timer
 
 CyberClock includes a full-mode countdown timer with a large display, presets, and progress visualization. You can also open an independent floating timer from the tray or Mini Mode menu.

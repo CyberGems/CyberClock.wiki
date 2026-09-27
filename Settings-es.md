@@ -1,0 +1,100 @@
+[English](Settings) · **Español**
+
+# Configuración
+
+La configuración de CyberClock vive en una ventana organizada en seis pestañas: **General**, **Hora**, **Alarmas**, **Apariencia**, **Modo Full** y **Modo Mini**. Los cambios se guardan automáticamente.
+
+---
+
+## General
+
+| Opción | Descripción |
+|---|---|
+| **Idioma** | English, Español o predeterminado del sistema |
+| **Tu nombre** | Nombre opcional usado en el saludo de bienvenida según la hora junto a la marca CyberClock en el modo completo |
+| **Al cerrar la ventana** | Qué ocurre al cerrar: Minimizar a la bandeja, Pasar a Modo Mini, Salir de CyberClock o Preguntar siempre |
+| **Iniciar con Windows** | Se inicia al iniciar sesión (sincronizado con la entrada real del registro) |
+| **Iniciar en Modo Mini** | Arranca directamente en el reloj compacto |
+| **Mostrar u ocultar el reloj** | Atajo global que alterna el reloj (predeterminado Alt+Shift+C); haz clic en el campo para grabar el tuyo, bórralo para desactivarlo |
+| **Silenciar todos los sonidos** | Silencia alarmas, campanadas y audio de relajación |
+
+### Otras secciones
+| Opción | Descripción |
+|---|---|
+| **Volumen de Relajación** | Volumen predeterminado para la reproducción de relajación |
+| **Programador automático** | Programa sesiones de relajación automáticas (hora, repetición, pista, duración) |
+| **Ajustes de Fábrica** | Restaura toda la configuración a los valores predeterminados |
+
+---
+
+## Hora
+
+### Sincronización del reloj
+| Opción | Descripción |
+|---|---|
+| **Fecha y hora** | Abre el diálogo clásico de fecha y hora de Windows |
+| **Precisión del reloj** | Compara el reloj del sistema con servidores NTP y avisa si se desvía más de un minuto; incluye un botón «Comprobar ahora» |
+
+### Campanadas horarias
+| Opción | Descripción |
+|---|---|
+| **Volumen de campanadas** | Deslizador de volumen dedicado para las campanadas horarias con vista previa de prueba en vivo |
+| **Horario de silencio** | Define una ventana de horario tranquila donde las campanadas se silencian |
+| **Intervalos de campanada** | Interruptores de activación individuales, sonidos integrados o personalizados y botones de prueba instantánea para :00, :30 y :15 |
+
+### Locutor de hora por voz (Reloj Parlante)
+| Opción | Descripción |
+|---|---|
+| **Locución de hora** | Pronuncia la hora en :00, :30 o :15 usando las voces de síntesis de Windows |
+| **Voz y estilo** | Elige las voces instaladas, el estilo de locución (Natural, Militar, Conciso), el timbre previo y la ventana de silencio |
+
+---
+
+## Apariencia
+
+| Opción | Descripción |
+|---|---|
+| **Tinte de Acento** | 8 presets (Hielo, Cian, Azul, Menta, Salvia, Ámbar, Rosa, Violeta) aplicados en vivo en todas las ventanas |
+| **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
+| **Formato de hora** | 12H / 24H |
+| **Mostrar segundos** | Activa o desactiva la visualización de segundos |
+| **Texto de la marca** | Marca personalizada en la esfera analógica |
+| **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
+
+---
+
+## Alarmas
+
+| Opción | Descripción |
+|---|---|
+| **Volumen de Alarma** | Deslizador de volumen principal para las alarmas programadas |
+| **Alarmas personalizadas 1-3** | Hasta 3 alarmas configurables con sonidos personalizados y repetición por día de la semana |
+
+---
+
+## Modo Full
+
+| Opción | Descripción |
+|---|---|
+| **Monitor automático** | El modo completo se abre en el monitor donde está el ratón (estilo CyberLauncher) |
+| **Tarjetas de pantalla** | Con el modo automático desactivado, haz clic en cualquier tarjeta de pantalla para mover el reloj completo allí; la activa queda resaltada |
+
+El modo completo llena el área de trabajo de la pantalla seleccionada y queda fijado allí: se respetan barras de tareas ancladas en cualquier borde, y el arrastre y el doble clic de maximizar/restaurar están desactivados (solo se permite minimizar).
+
+---
+
+## Modo Mini
+
+| Opción | Descripción |
+|---|---|
+| **Modo de Diseño** | 15 skins únicas |
+| **Herramientas flotantes** | Las ventanas Nuevo Temporizador y Nuevo Cronómetro heredan la skin, el tinte, el idioma y el zoom seleccionados |
+| **Zoom** | De 0.5x a 4x |
+| **Transparencia** | Opacidad del fondo y del contenido |
+| **Siempre Visible** | Flota sobre otras ventanas |
+| **Bloquear Posición** | Evita el arrastre |
+| **Colapsar Fecha** | Muestra la fecha solo al pasar el cursor |
+| **Ciclo Solar Real** | La skin Pulso Solar sigue tu sol local |
+| **Click-through** | Los eventos del ratón atraviesan el reloj mini |
+| **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
+| **Líneas de exploración CRT** | Efecto retro de superposición |

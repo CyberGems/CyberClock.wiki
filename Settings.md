@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 CyberClock's settings live in a modal organized into six tabs: **General**, **Time**, **Alarms**, **Appearance**, **Display** and **Mini Mode**. Changes save automatically.

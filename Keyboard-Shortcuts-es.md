@@ -1,0 +1,37 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+Referencia completa de todos los atajos de teclado de CyberClock.
+
+---
+
+## Atajo global
+
+| Atajo | Acción |
+|---|---|
+| **Alt+Shift+C** *(predeterminado)* | Muestra u oculta el reloj en su modo actual (completo o mini) |
+
+- Funciona en todo el sistema, incluso cuando el reloj está oculto en la bandeja.
+- Cámbialo en **Configuración › General › Mostrar u ocultar el reloj**: haz clic en el campo y presiona tu propia combinación (las teclas solas se ignoran para que la escritura nunca sea secuestrada).
+- Borra el campo con Retroceso, el botón **X**, o déjalo vacío para desactivar el atajo por completo.
+- Si la combinación no es válida o ya está ocupada por otra app, CyberClock la rechaza y conserva la anterior.
+
+---
+
+## En la ventana principal
+
+| Atajo | Acción |
+|---|---|
+| **Espacio** (vista Relajación) | Reproduce o pausa el paisaje sonoro |
+| **Intro** o **Espacio** | Abre el día del calendario enfocado |
+| **Ctrl+Intro** (editor de notas) | Guarda la nota del día abierta |
+| **Escape** | Cierra el panel de Configuración, los diálogos y los editores |
+
+---
+
+## Modo Mini
+
+El reloj mini no tiene atajos de teclado fijos: todo está disponible desde su menú contextual y desde el menú de la bandeja.
+
+---

@@ -1,3 +1,5 @@
+**English** · [Español](Clock-es)
+
 # Clock
 
 CyberClock provides both analog and digital time display with smooth animations, plus a customizable clock name.

@@ -1,3 +1,5 @@
+**English** · [Español](Themes-es)
+
 # Themes
 
 CyberClock uses a single sober structural palette (deep navy surfaces, neutral text) with color entering only through a configurable **accent tint**: glows, borders, highlights and a subtle ambient kiss on the panels.

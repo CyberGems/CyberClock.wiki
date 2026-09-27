@@ -1,3 +1,5 @@
+**English** · [Español](Relaxation-es)
+
 # Relaxation
 
 CyberClock includes a relaxation module with procedural ambient sound synthesis, layer blending, breathing patterns, and mindfulness features. Since v1.3.0, the view follows a sober, modern design: calm flat surfaces and readable typography.

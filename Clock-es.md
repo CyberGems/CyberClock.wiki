@@ -1,0 +1,73 @@
+[English](Clock) · **Español**
+
+# Reloj
+
+CyberClock ofrece visualización de hora analógica y digital con animaciones suaves, además de un nombre de reloj personalizable.
+
+---
+
+## Reloj analógico
+
+### Diseños de esfera
+- Elige entre 8 diseños de esfera analógica: Clásica, Minimalista, Segmentos, HUD, Cuántica, Cronógrafo, Matriz Hex y Corona de Gemas.
+- **Corona de Gemas** añade un bisel facetado multicolor, índices de gema, acentos prismáticos y un barrido de brillos animado.
+
+### Renderizado
+- Renderizado en canvas para una animación suave
+- Colores de acento neón para las manecillas e índices, siguiendo el tema activo
+- Movimiento suave del segundero (no basado en tics)
+
+### Elementos del reloj
+| Elemento | Descripción |
+|---|---|
+| **Manecilla de horas** | Manecilla corta y gruesa |
+| **Manecilla de minutos** | Manecilla larga de grosor medio |
+| **Segundero** | Manecilla larga y fina con resplandor neón |
+| **Índices de hora** | 12 índices principales |
+| **Índices de minutos** | 60 índices secundarios |
+| **Punto central** | Tapa decorativa del centro |
+
+### Ocultar el reloj analógico
+El reloj analógico puede ocultarse en el modo completo (**Configuración → Apariencia**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Esto afecta solo a la vista Inicio del modo completo.
+
+---
+
+## Pantalla digital
+
+### Funciones
+- **Fuente:** Space Grotesk con celdas de dígitos de ancho fijo para una alineación estable
+
+### Formatos de hora
+| Formato | Ejemplo |
+|---|---|
+| **12 horas** | `11:45:30 PM` |
+| **24 horas** | `23:45:30` |
+
+---
+
+## Saludo de bienvenida
+
+El modo completo puede mostrar un mensaje de bienvenida según la hora junto a la marca CyberClock al abrirse. Añade un nombre opcional en **Configuración → General → Toque personal** para personalizarlo, por ejemplo **Buenos días, Carlos**.
+
+---
+
+## Nombre del reloj
+
+Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al reloj:
+- Edítalo en **Configuración → Apariencia → Texto de la marca**
+- Un **icono de restaurar** en línea devuelve la marca predeterminada
+- Se muestra en el modo completo y en las skins del Modo Mini que lo muestran
+
+---
+
+## Opciones de pantalla
+
+| Opción | Dónde | Descripción |
+|---|---|---|
+| **Formato de hora** | Configuración → Apariencia | 12H / 24H |
+| **Mostrar segundos** | Configuración → Apariencia | Activa o desactiva los segundos |
+| **Texto de la marca** | Configuración → Apariencia | Marca personalizada con restauración en línea |
+| **Ocultar reloj analógico** | Configuración → Apariencia | Da al calendario todo el ancho (modo completo) |
+| **Líneas de exploración CRT** | Configuración → Modo Full | Efecto retro de superposición CRT (Modo Mini) |
+
+> 💡 Escape o Intro cierra el panel de Configuración desde cualquier lugar.

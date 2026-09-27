@@ -1,3 +1,5 @@
+**English** · [Español](Alarms-and-Chimes-es)
+
 # Alarms & Chimes
 
 CyberClock includes hourly chimes, a schedule window, and up to 3 custom alarms with day-of-week repetition.
