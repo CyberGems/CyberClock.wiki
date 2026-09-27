@@ -28,14 +28,14 @@ Each interval is independent and has its own enabled flag, sound and volume:
 A chime never fires twice for the same minute (deduplicated), and custom audio files are supported per interval.
 
 ### Schedule Window
-Limit when chimes play (**Settings → Alarms**):
+Limit when chimes play (**Settings → Time**):
 
 | Setting | Description |
 |---|---|
 | **Schedule enabled** | Restrict chimes to a time window |
 | **Start / End time** | Chimes only play inside this window |
 
-> 💡 Useful for silencing chimes at night. The window applies to chimes and alarms.
+> 💡 Useful for silencing chimes at night.
 
 ---
 
@@ -60,7 +60,7 @@ Use your own sound file:
 
 ## Voice Time Announcer (Talking Clock)
 
-CyberClock can verbally announce the current time through your speakers or headphones using Windows speech synthesis voices (**Settings → Alarms → Voice Announcer**).
+CyberClock can verbally announce the current time through your speakers or headphones using Windows speech synthesis voices (**Settings → Time → Voice Time Announcer**).
 
 ### Features & Options
 | Setting | Description |
