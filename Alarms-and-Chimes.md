@@ -7,7 +7,7 @@ CyberClock includes hourly chimes, a schedule window, and up to 3 custom alarms 
 ## Chimes
 
 ### Chime Intervals
-Each interval is independent and has its own enabled flag, sound and volume:
+Each interval is independent and has its own enabled flag, sound selector, and instant test button. Overall chime loudness is controlled by a dedicated Chimes Volume slider (**Settings → Time**), preserving your alarm volume:
 
 | Interval | Fires at |
 |---|---|
