@@ -24,7 +24,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 | **Temporizador** | Cuenta regresiva en el modo completo con 9 preajustes, más temporizadores flotantes persistentes de varias ranuras con skins independientes |
 | **Cronómetro** | Medición de precisión, registro de vueltas, delta frente al promedio, exportación al portapapeles y cronómetros flotantes persistentes |
 | **Herramientas flotantes** | Widgets de temporizador, cronómetro, calendario, reloj analógico y relajación independientes que se recuerdan entre reinicios |
-| **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración y un widget de sesión flotante |
+| **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración y un widget de sesión flotante con 10 diseños |
 | **Modo Mini** | Barra de reloj compacta siempre visible con 15 skins, galería visual de skins y zoom |
 | **Alarmas** | Campanadas de cuarto, media y hora en punto + 3 alarmas personalizadas con repetición por día |
 | **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
