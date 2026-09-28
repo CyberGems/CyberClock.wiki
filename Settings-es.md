@@ -53,7 +53,7 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 
 | Opción | Descripción |
 |---|---|
-| **Tinte de Acento** | 8 presets (Hielo, Cian, Azul, Menta, Salvia, Ámbar, Rosa, Violeta) aplicados en vivo en todas las ventanas |
+| **Tinte de Acento** | 10 presets (Hielo, Cian, Azul, Menta, Salvia, Oro, Ámbar, Coral, Rosa, Violeta) aplicados en vivo en todas las ventanas |
 | **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Formato de hora** | 12H / 24H |
 | **Mostrar segundos** | Activa o desactiva la visualización de segundos |

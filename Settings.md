@@ -53,7 +53,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Accent Tint** | 8 presets (Ice, Cyan, Azure, Mint, Sage, Amber, Rose, Violet) applied live across every window |
+| **Accent Tint** | 10 presets (Ice, Cyan, Azure, Mint, Sage, Gold, Amber, Coral, Rose, Violet) applied live across every window |
 | **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Time Format** | 12H / 24H |
 | **Show Seconds** | Toggle seconds display |

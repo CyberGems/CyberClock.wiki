@@ -55,7 +55,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 
 ### Modos y personalización
 - [Modo Mini](Mini-Mode): barra de reloj compacta, 15 skins, zoom, click-through, herramientas flotantes
-- [Temas](Themes): 8 tintes de acento, personalización
+- [Temas](Themes): 10 tintes de acento, personalización
 
 ### Configuración
 - [Configuración](Settings): todas las opciones configurables

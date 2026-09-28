@@ -8,7 +8,7 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 
 ## Available Accent Tints
 
-8 presets, all normalized to a shared luminance/saturation band so no accent can wash out the interface:
+10 presets, all normalized to a shared luminance/saturation band so no accent can wash out the interface:
 
 | Tint | Description |
 |---|---|
@@ -17,7 +17,9 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 | **Azure** | Muted cornflower blue |
 | **Mint** | Soft spearmint green |
 | **Sage** | Gentle sage green |
+| **Gold** | Soft candlelight gold |
 | **Amber** | Warm sandy amber |
+| **Coral** | Muted coral |
 | **Rose** | Dusty pink |
 | **Violet** | Powdery lavender |
 

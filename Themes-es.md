@@ -8,7 +8,7 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 
 ## Tintes de acento disponibles
 
-8 presets, todos normalizados a una banda compartida de luminosidad/saturación para que ningún acento pueda lavar la interfaz:
+10 presets, todos normalizados a una banda compartida de luminosidad/saturación para que ningún acento pueda lavar la interfaz:
 
 | Tinte | Descripción |
 |---|---|
@@ -17,7 +17,9 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 | **Azul** | Azul aciano apagado |
 | **Menta** | Verde hierbabuena suave |
 | **Salvia** | Verde salvia suave |
+| **Oro** | Oro suave a la luz de una vela |
 | **Ámbar** | Ámbar cálido y arenoso |
+| **Coral** | Coral apagado |
 | **Rosa** | Rosa empolvado |
 | **Violeta** | Lavanda empolvada |
 
