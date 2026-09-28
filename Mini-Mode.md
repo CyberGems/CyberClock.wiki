@@ -59,7 +59,7 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 
 - **Floating Calendar**: Opens a standalone desktop calendar with 10 visual skins, daily rotation, date picker popover, and context menu.
 - **Floating Analog Clock**: Opens a desktop analog clock with selectable dial designs.
-- **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels.
+- **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels. The ticker can be turned off in Settings → General → Behavior.
 - **Independent Position Locking**: Lock or unlock positions individually for any open widget without locking others.
 - **Persistence Across Restarts**: Open floating widgets are remembered and accurately restored to their exact screen positions across reboots.
 - **Cross-Widget Launching**: Any active widget's right-click context menu lets you launch other widgets on demand.

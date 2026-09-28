@@ -59,7 +59,7 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 
 - **Calendario flotante**: abre un calendario de escritorio independiente con 10 skins visuales, rotación diaria, ventana emergente de selección de fecha y menú contextual.
 - **Reloj analógico flotante**: abre un reloj analógico de escritorio con diseños de esfera seleccionables.
-- **Controles flotantes**: botón rápido ⋮ Más con sugerencias en un ticker en pantalla y paneles de acción contextuales.
+- **Controles flotantes**: botón rápido ⋮ Más con avisos en pantalla y paneles de acción contextuales. Los avisos se pueden apagar en Configuración → General → Comportamiento.
 - **Bloqueo de posición independiente**: bloquea o desbloquea las posiciones de cada widget abierto de forma individual sin bloquear los demás.
 - **Persistencia entre reinicios**: los widgets flotantes abiertos se recuerdan y se restauran con precisión en sus posiciones exactas de pantalla tras los reinicios.
 - **Lanzamiento entre widgets**: el menú contextual de cualquier widget activo te permite lanzar otros widgets bajo demanda.
