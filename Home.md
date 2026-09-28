@@ -53,7 +53,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 - [Alarms & Chimes](Alarms-and-Chimes) — Chimes, schedule window, custom alarms
 
 ### Modes & Customization
-- [Mini Mode](Mini-Mode) — Compact clock bar, 12 skins, zoom, click-through, floating tools
+- [Mini Mode](Mini-Mode) — Compact clock bar, 15 skins, zoom, click-through, floating tools
 - [Themes](Themes) — 8 accent tints, customization
 
 ### Configuration

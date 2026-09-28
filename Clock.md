@@ -9,7 +9,7 @@ CyberClock provides both analog and digital time display with smooth animations,
 ## Analog Clock
 
 ### Dial Designs
-- Choose from 8 analog dial designs: Classic, Minimal, Segments, HUD, Quantum, Chrono, Hex Matrix, and Gem Crown.
+- Choose from 10 analog dial designs: Classic, Minimal, Segments, HUD, Quantum, Chrono, Hex Matrix, Reactor Core, Circuit PCB, and Gem Crown.
 - **Gem Crown** adds a multicolor faceted bezel, gemstone hour markers, prismatic accents, and an animated sparkle sweep.
 
 ### Rendering
@@ -68,6 +68,6 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 | **Show seconds** | Settings → Appearance | Toggle seconds display |
 | **Clock name** | Settings → Appearance | Custom wordmark with inline reset |
 | **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
-| **CRT scanlines** | Settings → Display | Retro CRT overlay effect (mini mode) |
+| **CRT scanlines** | Settings → Mini Mode | Retro CRT overlay effect (mini mode) |
 
 > 💡 Esc or Enter closes the Settings overlay from anywhere.

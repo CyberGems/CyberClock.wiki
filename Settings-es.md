@@ -2,7 +2,7 @@
 
 # Configuración
 
-La configuración de CyberClock vive en una ventana organizada en seis pestañas: **General**, **Hora**, **Alarmas**, **Apariencia**, **Modo Full** y **Modo Mini**. Los cambios se guardan automáticamente.
+La configuración de CyberClock vive en una ventana organizada en siete pestañas: **General**, **Hora**, **Alarmas**, **Apariencia**, **Modo Full**, **Modo Mini** y **Respaldo y Datos**. Los cambios se guardan automáticamente.
 
 ---
 
@@ -23,7 +23,6 @@ La configuración de CyberClock vive en una ventana organizada en seis pestañas
 |---|---|
 | **Volumen de Relajación** | Volumen predeterminado para la reproducción de relajación |
 | **Programador automático** | Programa sesiones de relajación automáticas (hora, repetición, pista, duración) |
-| **Ajustes de Fábrica** | Restaura toda la configuración a los valores predeterminados |
 
 ---
 
@@ -98,3 +97,16 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Click-through** | Los eventos del ratón atraviesan el reloj mini |
 | **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
 | **Líneas de exploración CRT** | Efecto retro de superposición |
+
+---
+
+## Respaldo y Datos
+
+| Opción | Descripción |
+|---|---|
+| **Copias de Seguridad** | Exporta o restaura todas tus alarmas, notas, temporizadores y preferencias en formato JSON estándar |
+| **Exportar copia de seguridad** | Genera un archivo JSON descargable con toda la configuración y notas actuales |
+| **Importar copia de seguridad** | Restaura ajustes y notas desde un archivo de copia JSON previo (reemplaza tu configuración actual) |
+| **Almacenamiento Local** | CyberClock almacena toda la configuración y los sonidos personalizados localmente en tu equipo, sin sincronización en la nube |
+| **Carpeta de datos de la aplicación** | Acceso directo (botón **Abrir carpeta**) a los archivos de configuración local, copias y sonidos personalizados |
+| **Restablecer Ajustes** | Restaura toda la aplicación, el tema y las preferencias a sus valores de fábrica (botón **Restablecer a valores de fábrica**) |

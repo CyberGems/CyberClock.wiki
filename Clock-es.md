@@ -9,7 +9,7 @@ CyberClock ofrece visualización de hora analógica y digital con animaciones su
 ## Reloj analógico
 
 ### Diseños de esfera
-- Elige entre 8 diseños de esfera analógica: Clásica, Minimalista, Segmentos, HUD, Cuántica, Cronógrafo, Matriz Hex y Corona de Gemas.
+- Elige entre 10 diseños de esfera analógica: Clásica, Minimalista, Segmentos, HUD, Cuántica, Cronógrafo, Matriz Hex, Núcleo Reactor, Circuito PCB y Corona de Gemas.
 - **Corona de Gemas** añade un bisel facetado multicolor, índices de gema, acentos prismáticos y un barrido de brillos animado.
 
 ### Renderizado
@@ -68,6 +68,6 @@ Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al
 | **Mostrar segundos** | Configuración → Apariencia | Activa o desactiva los segundos |
 | **Texto de la marca** | Configuración → Apariencia | Marca personalizada con restauración en línea |
 | **Ocultar reloj analógico** | Configuración → Apariencia | Da al calendario todo el ancho (modo completo) |
-| **Líneas de exploración CRT** | Configuración → Modo Full | Efecto retro de superposición CRT (Modo Mini) |
+| **Líneas de exploración CRT** | Configuración → Modo Mini | Efecto retro de superposición CRT (Modo Mini) |
 
 > 💡 Escape o Intro cierra el panel de Configuración desde cualquier lugar.

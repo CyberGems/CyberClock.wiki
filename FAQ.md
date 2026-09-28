@@ -22,13 +22,13 @@ Yes. CyberClock works fully offline. Only auto-update checks require internet.
 ## Clock
 
 ### Can I switch between 12H and 24H format?
-Yes. Go to Settings → General → Time format.
+Yes. Go to Settings → Appearance → Time format.
 
 ### Can I hide the seconds display?
-Yes. Toggle "Show seconds" in Settings → General.
+Yes. Toggle "Show seconds" in Settings → Appearance.
 
 ### What is the CRT scanlines effect?
-A retro CRT monitor overlay that simulates the look of old cathode ray tube displays. Toggle in Settings → Display.
+A retro CRT monitor overlay that simulates the look of old cathode ray tube displays. Toggle in Settings → Mini Mode.
 
 ---
 
@@ -96,7 +96,7 @@ Yes. Up to 3 custom alarms with day-of-week repetition.
 Yes. Select "Custom sound" in alarm settings.
 
 ### How do I silence chimes at night?
-Set a schedule window in Settings → Alarms with start/end times.
+Set a schedule window in Settings → Time with start/end times.
 
 ---
 
@@ -106,7 +106,7 @@ Set a schedule window in Settings → Alarms with start/end times.
 A compact always-on-top clock bar whose dimensions vary by skin and zoom, staying visible over other windows.
 
 ### How many skins are available?
-12 unique skins including Cyber Bar Pro, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
+15 unique skins including Cyber Bar Pro, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
 
 ### Can I personalize the welcome greeting?
 Yes. Enter your name under Settings → General → Welcome. CyberClock uses it in the time-aware greeting shown beside the brand when Full Mode opens.

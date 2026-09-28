@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberClock's settings live in a modal organized into six tabs: **General**, **Time**, **Alarms**, **Appearance**, **Display** and **Mini Mode**. Changes save automatically.
+CyberClock's settings live in a modal organized into seven tabs: **General**, **Time**, **Alarms**, **Appearance**, **Full Mode**, **Mini Mode** and **Backup & Data**. Changes save automatically.
 
 ---
 
@@ -23,7 +23,6 @@ CyberClock's settings live in a modal organized into six tabs: **General**, **Ti
 |---|---|
 | **Relaxation Volume** | Default volume for relax playback |
 | **Auto Scheduler** | Schedule automatic relax sessions (time, repeat, track, duration) |
-| **Factory Reset** | Restore all settings to defaults |
 
 ---
 
@@ -72,7 +71,7 @@ CyberClock's settings live in a modal organized into six tabs: **General**, **Ti
 
 ---
 
-## Display
+## Full Mode
 
 | Setting | Description |
 |---|---|
@@ -87,7 +86,7 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 
 | Setting | Description |
 |---|---|
-| **Design Mode** | 12 unique skins |
+| **Design Mode** | 15 unique skins |
 | **Floating Tools** | New Timer and New Stopwatch windows inherit the selected skin, tint, language, and zoom |
 | **Zoom** | 0.5x to 4x |
 | **Transparency** | Background and content opacity |
@@ -98,3 +97,16 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Click-through** | Mouse events pass through the mini clock |
 | **Disable Animations** | Stop all mini-mode motion |
 | **CRT Scanlines** | Retro overlay effect |
+
+---
+
+## Backup & Data
+
+| Setting | Description |
+|---|---|
+| **Backups** | Export or restore all alarms, notes, timers and preferences in standard JSON format |
+| **Export backup** | Create a downloadable JSON file with all current configuration and notes |
+| **Import backup** | Restore settings and notes from a previous JSON backup file (replaces your current settings) |
+| **Local Storage** | CyberClock stores all settings and custom sounds locally on your computer with no cloud syncing |
+| **Application data folder** | Open folder shortcut to local settings files, backups, and custom sound assets |
+| **Factory Reset** | Restore all application settings, theme and preferences to default factory values |
