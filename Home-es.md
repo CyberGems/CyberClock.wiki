@@ -45,7 +45,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 - [¿Cómo se usa CyberClock?](How-Do-You-Use): ejemplos sencillos del día a día para usuarios nuevos
 
 ### Funciones principales
-- [Reloj](Clock): analógico, digital, nombre del reloj, opciones de pantalla
+- [Reloj](Clock): analógico, digital, texto de la marca, opciones de pantalla
 - [Calendario](Calendar): vista mensual, notas por día, estadísticas, fase lunar
 - [Temporizador](Timer): cuenta regresiva en el modo completo, temporizador flotante, preajustes, estado de advertencia
 - [Cronómetro](Stopwatch): cronómetro en el modo completo y flotante, vueltas, estadísticas, exportación al portapapeles

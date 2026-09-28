@@ -94,9 +94,9 @@ CyberClock can launch automatically when you sign in:
 - **Settings** → General → **Auto-start with Windows**
 - Or: Windows Settings → Apps → Startup → Toggle CyberClock
 
-### Start Minimized
-- **Settings** → General → **Start Minimized**
-- App starts in system tray
+### Start in Mini Mode
+- **Settings** → General → **Start in Mini Mode**
+- App starts straight into the compact clock instead of the full window
 
 ---
 

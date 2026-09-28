@@ -51,7 +51,7 @@ El modo completo puede mostrar un mensaje de bienvenida según la hora junto a l
 
 ---
 
-## Nombre del reloj
+## Texto de la marca
 
 Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al reloj:
 - Edítalo en **Configuración → Apariencia → Texto de la marca**

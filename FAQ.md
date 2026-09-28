@@ -93,7 +93,7 @@ No. Sounds are procedurally synthesized using the Web Audio API, no loops, infin
 Yes. Up to 3 custom alarms with day-of-week repetition.
 
 ### Can I use my own sound files?
-Yes. Select "Custom sound" in alarm settings.
+Yes. Select "Custom…" in alarm settings.
 
 ### How do I silence chimes at night?
 Set a schedule window in Settings → Time with start/end times.

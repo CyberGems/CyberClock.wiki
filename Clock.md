@@ -51,10 +51,10 @@ Full Mode can show a time-aware welcome message beside the CyberClock brand when
 
 ---
 
-## Clock Name
+## Brand Text
 
 A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
-- Edit it in **Settings → Appearance → Clock Name**
+- Edit it in **Settings → Appearance → Brand Text**
 - An inline **reset icon** restores the default wordmark 
 - Shown in full mode and in the mini mode skins that display it
 
@@ -66,7 +66,7 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 |---|---|---|
 | **Time format** | Settings → Appearance | 12H / 24H |
 | **Show seconds** | Settings → Appearance | Toggle seconds display |
-| **Clock name** | Settings → Appearance | Custom wordmark with inline reset |
+| **Brand text** | Settings → Appearance | Custom wordmark with inline reset |
 | **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
 | **CRT scanlines** | Settings → Mini Mode | Retro CRT overlay effect (mini mode) |
 

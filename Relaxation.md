@@ -72,7 +72,7 @@ If the system audio is muted, the Relax view shows a quiet banner with a one-cli
 
 ## Scheduler
 
-Schedule automatic playback in **Settings → Alarms → Relax Scheduler**:
+Schedule automatic playback in **Settings → General → Auto Scheduler**:
 
 | Setting | Description |
 |---|---|

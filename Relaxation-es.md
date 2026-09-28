@@ -72,7 +72,7 @@ Si el audio del sistema está silenciado, la vista de Relajación muestra un ban
 
 ## Programador automático
 
-Programa la reproducción automática en **Configuración → Alarmas → Programador automático**:
+Programa la reproducción automática en **Configuración → General → Programador automático**:
 
 | Opción | Descripción |
 |---|---|

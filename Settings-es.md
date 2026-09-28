@@ -38,14 +38,14 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | Opción | Descripción |
 |---|---|
 | **Volumen de campanadas** | Deslizador de volumen dedicado para las campanadas horarias con vista previa de prueba en vivo |
-| **Horario de silencio** | Define una ventana de horario tranquila donde las campanadas se silencian |
-| **Intervalos de campanada** | Interruptores de activación individuales, sonidos integrados o personalizados y botones de prueba instantánea para :00, :30 y :15 |
+| **Reproducir sonido de … a … solamente** | Restringe las campanadas a una ventana horaria con hora de inicio y fin (se activa con el interruptor de la fila) |
+| **En punto / Media hora / Cuarto de hora** | Interruptores de activación individuales, sonidos integrados o personalizados, botón Probar y botón Personalizado… para :00, :30 y :15 |
 
 ### Locutor de hora por voz (Reloj Parlante)
 | Opción | Descripción |
 |---|---|
-| **Locución de hora** | Pronuncia la hora en :00, :30 o :15 usando las voces de síntesis de Windows |
-| **Voz y estilo** | Elige las voces instaladas, el estilo de locución (Natural, Militar, Conciso), el timbre previo y la ventana de silencio |
+| **Activar locución de hora** | Pronuncia la hora en :00, :30 o :15 usando las voces de síntesis de Windows |
+| **Voz** y **Estilo de locución** | Elige las voces instaladas, el estilo de locución (Natural, Militar / 24h, Conciso), el timbre previo y la ventana de silencio |
 
 ---
 

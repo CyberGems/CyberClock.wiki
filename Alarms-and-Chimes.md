@@ -13,9 +13,9 @@ Each interval is independent and has its own enabled flag, sound selector, and i
 
 | Interval | Fires at |
 |---|---|
-| **Full-hour** | :00 |
-| **Half-hour** | :00, :30 |
-| **Quarter-hour** | :00, :15, :30, :45 |
+| **Top of the hour** | :00 |
+| **Half hour** | :00, :30 |
+| **Quarter hour** | :00, :15, :30, :45 |
 
 ### Built-in Sounds
 | Sound | Description |
@@ -34,8 +34,7 @@ Limit when chimes play (**Settings → Time**):
 
 | Setting | Description |
 |---|---|
-| **Schedule enabled** | Restrict chimes to a time window |
-| **Start / End time** | Chimes only play inside this window |
+| **Play sound from … to … only** | Chimes only play inside this window; enable the row with its toggle |
 
 > 💡 Useful for silencing chimes at night.
 
@@ -55,7 +54,7 @@ Up to **3 custom alarms**:
 ### Custom Audio
 Use your own sound file:
 1. Go to **Settings → Alarms**
-2. Select a custom alarm and pick **Custom sound**
+2. Select a custom alarm and pick **Custom…**
 3. Choose an audio file — it is copied into the app data folder so it survives reinstallations
 
 ---
@@ -67,12 +66,12 @@ CyberClock can verbally announce the current time through your speakers or headp
 ### Features & Options
 | Setting | Description |
 |---|---|
-| **Enable Announcer** | Turns on speech time announcements (intelligently deconflicts with standard hourly chimes) |
+| **Enable Voice Announcement** | Turns on speech time announcements (intelligently deconflicts with standard hourly chimes) |
 | **Interval** | Every hour (:00), Every 30 minutes (:00, :30), or Every 15 minutes (:00, :15, :30, :45) |
-| **Voice Selection** | Choose System Default, Female Voice, Male Voice, or pick any specific installed Windows voice |
-| **Install Voices** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
+| **Voice** | Choose System Default, Female Voice, Male Voice, or pick any specific installed Windows voice |
+| **Add voices…** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
 | **Refresh List** | Re-scans and updates the voices dropdown immediately without restarting the app |
-| **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Cyber / Tactical** (*"Current time: 10:15"* / *"Hora actual: 10:15"*), or **Concise** (*"10:15"*) |
-| **Soft Pre-Chime** | Plays a gentle chime right before speaking for a pleasant station or sci-fi broadcast cue |
-| **Quiet Hours** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |
-| **Volume & Test** | Adjust voice volume independently and test the configured announcer in real time |
+| **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Military / 24h** (*"Current time: 23 15 hours"* / *"Hora actual: 23 15 horas"*), or **Concise** (*"10:15"*) |
+| **Soft chime before speaking** | Plays a gentle chime right before speaking for a pleasant station or sci-fi broadcast cue |
+| **Silence during this schedule** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |
+| **Voice Volume** and **Test** | Adjust voice volume independently and test the configured announcer in real time |

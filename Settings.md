@@ -12,7 +12,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 |---|---|
 | **Language** | English, Spanish or system default |
 | **Your name** | Optional name used in the time-aware welcome greeting beside the CyberClock brand in Full Mode |
-| **Close Window Behavior** | What happens when closing: Minimize to tray, Switch to Mini Mode, Exit, or Ask every time |
+| **On window close** | What happens when closing: Minimize to tray, Switch to Mini Mode, Exit, or Ask every time |
 | **Start with Windows** | Launch at sign-in (kept in sync with the real registry entry) |
 | **Start in Mini Mode** | Launch straight into the compact clock |
 | **Show / Hide Clock** | Global hotkey that toggles the clock (default Alt+Shift+C); click the field to record your own, clear it to disable |
@@ -38,14 +38,14 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Chimes Volume** | Dedicated volume slider for hourly chimes with live test preview |
-| **Quiet Hours** | Set a quiet schedule window where chimes are silenced |
-| **Chime Intervals** | Individual enable switches, built-in/custom sounds, and instant sound test buttons for :00, :30, and :15 |
+| **Play sound from … to … only** | Restrict chimes to a time window with start and end times (toggle to enable) |
+| **Top of the hour / Half hour / Quarter hour** | Individual enable switches, built-in or custom sounds, Test and Custom… file buttons for :00, :30, and :15 |
 
 ### Voice Time Announcer (Talking Clock)
 | Setting | Description |
 |---|---|
-| **Voice Announcements** | Speaks the time at :00, :30, or :15 using Windows speech synthesis voices |
-| **Voice & Style** | Pick installed voices, announcement style (Natural, Tactical, Concise), pre-chime, and silence window |
+| **Enable Voice Announcement** | Speaks the time at :00, :30, or :15 using Windows speech synthesis voices |
+| **Voice** and **Announcement Style** | Pick installed voices, announcement style (Natural, Military / 24h, Concise), soft pre-chime, and silence window |
 
 ---
 
@@ -54,10 +54,10 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Accent Tint** | 8 presets (Ice, Cyan, Azure, Mint, Sage, Amber, Rose, Violet) applied live across every window |
-| **Dial Design** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
+| **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Time Format** | 12H / 24H |
 | **Show Seconds** | Toggle seconds display |
-| **Clock Name** | Brand wordmark on the analog face |
+| **Brand Text** | Brand wordmark on the analog face |
 | **Hide Analog Clock** | Full mode shows the calendar dashboard only |
 
 ---
@@ -66,7 +66,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Master Alarm Volume** | Main volume slider for scheduled alarms |
+| **Alarm Volume** | Main volume slider for scheduled alarms |
 | **Custom Alarms 1-3** | Up to 3 configurable alarms with custom sounds and day-of-week repetition |
 
 ---

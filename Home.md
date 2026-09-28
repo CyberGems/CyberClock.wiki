@@ -45,7 +45,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 - [How Do You Use CyberClock?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
-- [Clock](Clock) — Analog, digital, clock name, display options
+- [Clock](Clock) — Analog, digital, brand text, display options
 - [Calendar](Calendar) — Month view, day notes, statistics, moon phase
 - [Timer](Timer) — Full-mode countdown, floating timer, presets, warning state
 - [Stopwatch](Stopwatch) — Full-mode and floating stopwatch, laps, statistics, clipboard export

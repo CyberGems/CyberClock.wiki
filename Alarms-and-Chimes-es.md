@@ -34,8 +34,7 @@ Limita cuándo suenan las campanadas (**Configuración → Hora**):
 
 | Opción | Descripción |
 |---|---|
-| **Horario activado** | Restringe las campanadas a una ventana horaria |
-| **Hora de inicio / fin** | Las campanadas solo suenan dentro de esta ventana |
+| **Reproducir sonido de … a … solamente** | Las campanadas solo suenan dentro de esta ventana; actívalo con el interruptor de la fila |
 
 > 💡 Útil para silenciar las campanadas por la noche.
 
@@ -55,7 +54,7 @@ Hasta **3 alarmas personalizadas**:
 ### Audio personalizado
 Usa tu propio archivo de sonido:
 1. Ve a **Configuración → Alarmas**
-2. Selecciona una alarma personalizada y elige un sonido personalizado
+2. Selecciona una alarma personalizada y elige **Personalizado…**
 3. Elige un archivo de audio: se copia a la carpeta de datos de la app para que sobreviva a reinstalaciones
 
 ---

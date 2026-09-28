@@ -93,7 +93,7 @@ No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y
 Sí. Hasta 3 alarmas personalizadas con repetición por día de la semana.
 
 ### ¿Puedo usar mis propios archivos de sonido?
-Sí. Elige el sonido personalizado en la configuración de alarmas.
+Sí. Elige **Personalizado…** en la configuración de alarmas.
 
 ### ¿Cómo silencio las campanadas por la noche?
 Define una ventana de horario en Configuración → Hora con horas de inicio y fin.

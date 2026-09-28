@@ -94,7 +94,7 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 - **Configuración** → General → **Iniciar con Windows**
 - O bien: Configuración de Windows → Aplicaciones → Inicio → activa o desactiva CyberClock
 
-### Inicio reducido
+### Inicio en Modo Mini
 - **Configuración** → General → **Iniciar en Modo Mini**: la app arranca directamente en el reloj compacto
 - La app también puede minimizarse a la bandeja con **Configuración** → General → **Al cerrar la ventana** → **Minimizar a la bandeja**
 
