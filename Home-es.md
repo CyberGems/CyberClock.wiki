@@ -27,6 +27,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 | **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración |
 | **Modo Mini** | Barra de reloj compacta siempre visible con 15 skins, galería visual de skins y zoom |
 | **Alarmas** | Campanadas de cuarto, media y hora en punto + 3 alarmas personalizadas con repetición por día |
+| **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
 
 ---
 

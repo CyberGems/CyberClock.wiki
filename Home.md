@@ -27,6 +27,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 | **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns |
 | **Mini Mode** | Compact always-on-top clock bar with 15 skins, visual skin gallery, and zoom |
 | **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms with day repetition |
+| **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as JSON; open the data folder; factory reset |
 
 ---
 
