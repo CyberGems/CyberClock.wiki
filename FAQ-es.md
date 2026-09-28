@@ -90,7 +90,7 @@ No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y
 ## Alarmas
 
 ### ¿Puedo poner alarmas personalizadas?
-Sí. Hasta 3 alarmas personalizadas con repetición por día de la semana.
+Sí. El tab **Alarma** admite tantas alarmas como quieras: una vez, cada hora, a diario, por días, mensual o anual, con mensaje, sonido, repeticiones y volumen.
 
 ### ¿Puedo usar mis propios archivos de sonido?
 Sí. Elige **Personalizado…** en la configuración de alarmas.

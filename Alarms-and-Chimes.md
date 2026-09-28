@@ -2,14 +2,14 @@
 
 # Alarms & Chimes
 
-CyberClock includes hourly chimes, a schedule window, and up to 3 custom alarms with day-of-week repetition.
+CyberClock includes hourly chimes and an Alarm tab for as many alarms as you need: once, hourly, daily, weekdays, monthly, or yearly.
 
 ---
 
 ## Chimes
 
 ### Chime Intervals
-Each interval is independent and has its own enabled flag, sound selector, and instant test button. Overall chime loudness is controlled by a dedicated Chimes Volume slider (**Settings → Time**), preserving your alarm volume:
+Each interval is independent and has its own enabled flag, sound selector, and instant test button. Overall chime loudness is controlled by a dedicated Chimes Volume slider on the **Alarm** tab (Hourly Chimes), preserving your alarm volume:
 
 | Interval | Fires at |
 |---|---|
@@ -30,31 +30,37 @@ Each interval is independent and has its own enabled flag, sound selector, and i
 A chime never fires twice for the same minute (deduplicated), and custom audio files are supported per interval.
 
 ### Schedule Window
-Limit when chimes play (**Settings → Time**):
+Limit when chimes play (Alarm tab, Hourly Chimes):
 
 | Setting | Description |
 |---|---|
-| **Play sound from … to … only** | Chimes only play inside this window; enable the row with its toggle |
+| **Play sound from … to … only** | Chimes only play inside this window; enable the row with its toggle |
 
 > 💡 Useful for silencing chimes at night.
 
 ---
 
-## Custom Alarms
+## Alarms
 
-Up to **3 custom alarms**:
+The **Alarm** tab (full mode) is the list. Each alarm can be:
 
 | Property | Description |
 |---|---|
-| **Time** | Alarm time (HH:MM) |
-| **Sound** | Built-in or custom audio file |
-| **Repeat days** | Day-of-week selection (one-time alarms supported) |
-| **Enabled** | Active/inactive |
+| **Schedule** | Once, hourly, daily, weekdays, monthly, or yearly |
+| **Time / date** | Clock time, plus a date when the schedule needs one |
+| **Message** | Text shown when it rings |
+| **Sound** | Built-in sound or your own audio file |
+| **Repeat** | A set number of times, or until you dismiss the notice |
+| **Pause** | Seconds between repeats |
+| **Volume** | Its own level, or the general alarm volume |
+| **Delete after** | Remove the alarm after it rings |
+
+A one-time alarm turns itself off after it rings.
 
 ### Custom Audio
 Use your own sound file:
-1. Go to **Settings → Alarms**
-2. Select a custom alarm and pick **Custom…**
+1. Open the **Alarm** tab
+2. Select the alarm and pick **Custom…**
 3. Choose an audio file — it is copied into the app data folder so it survives reinstallations
 
 ---

@@ -90,7 +90,7 @@ No. Sounds are procedurally synthesized using the Web Audio API, no loops, infin
 ## Alarms
 
 ### Can I set custom alarms?
-Yes. Up to 3 custom alarms with day-of-week repetition.
+Yes. The **Alarm** tab holds as many alarms as you need: once, hourly, daily, weekdays, monthly, or yearly, with a message, sound, repeat count, and volume.
 
 ### Can I use my own sound files?
 Yes. Select "Custom…" in alarm settings.

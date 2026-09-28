@@ -2,14 +2,14 @@
 
 # Alarmas y campanadas
 
-CyberClock incluye campanadas horarias, una ventana de horario y hasta 3 alarmas personalizadas con repetición por día de la semana.
+CyberClock incluye campanadas horarias y un tab Alarma para tantas alarmas como necesites: una vez, cada hora, a diario, por días, mensual o anual.
 
 ---
 
 ## Campanadas
 
 ### Intervalos de campanada
-Cada intervalo es independiente y tiene su propio indicador de activación, selector de sonido y botón de prueba instantánea. El volumen general de las campanadas se controla con un deslizador dedicado, Volumen de campanadas (**Configuración → Hora**), que conserva tu volumen de alarma:
+Cada intervalo es independiente y tiene su propio indicador de activación, selector de sonido y botón de prueba instantánea. El volumen general de las campanadas se controla con un deslizador dedicado, Volumen de campanadas, en el tab **Alarma** (Campanadas horarias), que conserva tu volumen de alarma:
 
 | Intervalo | Suena en |
 |---|---|
@@ -30,7 +30,7 @@ Cada intervalo es independiente y tiene su propio indicador de activación, sele
 Una campanada nunca suena dos veces en el mismo minuto (se deduplica), y se admiten archivos de audio personalizados por intervalo.
 
 ### Ventana de horario
-Limita cuándo suenan las campanadas (**Configuración → Hora**):
+Limita cuándo suenan las campanadas (tab Alarma, Campanadas horarias):
 
 | Opción | Descripción |
 |---|---|
@@ -40,21 +40,27 @@ Limita cuándo suenan las campanadas (**Configuración → Hora**):
 
 ---
 
-## Alarmas personalizadas
+## Alarmas
 
-Hasta **3 alarmas personalizadas**:
+El tab **Alarma** (modo completo) es la lista. Cada alarma puede tener:
 
 | Propiedad | Descripción |
 |---|---|
-| **Hora** | Hora de la alarma (HH:MM) |
-| **Sonido** | Integrado o archivo de audio personalizado |
-| **Repetir en** | Selección por día de la semana (se admiten alarmas únicas) |
-| **Habilitar** | Activa / inactiva |
+| **Horario** | Una vez, cada hora, a diario, días, mensual o anual |
+| **Hora / fecha** | Hora, y una fecha cuando el horario la necesita |
+| **Mensaje** | Texto que aparece al sonar |
+| **Sonido** | Sonido integrado o tu propio archivo |
+| **Repetición** | Un número de veces, o hasta cerrar el aviso |
+| **Pausa** | Segundos entre repeticiones |
+| **Volumen** | El suyo, o el volumen general de alarma |
+| **Eliminar después** | Quita la alarma después de sonar |
+
+Una alarma de una vez se apaga sola después de sonar.
 
 ### Audio personalizado
 Usa tu propio archivo de sonido:
-1. Ve a **Configuración → Alarmas**
-2. Selecciona una alarma personalizada y elige **Personalizado…**
+1. Abre el tab **Alarma**
+2. Selecciona la alarma y elige **Personalizado…**
 3. Elige un archivo de audio: se copia a la carpeta de datos de la app para que sobreviva a reinstalaciones
 
 ---
