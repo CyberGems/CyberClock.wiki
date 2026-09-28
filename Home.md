@@ -23,8 +23,8 @@ Here you can learn about the functions and detailed usage of CyberClock.
 | **Calendar** | Month view with agenda, day notes, statistics, moon phase, and standalone floating calendar |
 | **Timer** | Full-mode countdown with 9 presets, plus persistent multi-slot floating timers with independent skins |
 | **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export, and persistent floating stopwatches |
-| **Floating Tools** | Independent timer, stopwatch, calendar, and analog clock widgets remembered across restarts |
-| **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns |
+| **Floating Tools** | Independent timer, stopwatch, calendar, analog clock, and relax widgets remembered across restarts |
+| **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns, and a floating session widget |
 | **Mini Mode** | Compact always-on-top clock bar with 15 skins, visual skin gallery, and zoom |
 | **Alarms** | Quarter/half/full-hour chimes + 3 custom alarms with day repetition |
 | **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as JSON; open the data folder; factory reset |
