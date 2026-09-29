@@ -26,7 +26,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 | **Floating Tools** | Independent timer, stopwatch, calendar, analog clock, and relax widgets remembered across restarts |
 | **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns, and a floating session widget with 10 designs |
 | **Mini Mode** | Compact always-on-top clock bar with 15 skins, visual skin gallery, and zoom |
-| **Alarms** | Alarm tab: once, hourly, daily, weekday, monthly, and yearly alarms, plus quarter/half/full-hour chimes |
+| **Alarms** | Alarms view: once, every day, weekdays, weekends, or selected days, with twenty synthesized sounds, plus quarter/half/full-hour chimes |
 | **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as JSON; open the data folder; factory reset |
 
 ---

@@ -90,10 +90,10 @@ No. Sounds are procedurally synthesized using the Web Audio API, no loops, infin
 ## Alarms
 
 ### Can I set custom alarms?
-Yes. The **Alarm** tab holds as many alarms as you need: once, hourly, daily, weekdays, monthly, or yearly, with a message, sound, repeat count, and volume.
+Yes. The **Alarms** view holds as many alarms as you need: once, every day, weekdays, weekends, or selected days, with a message, a sound, and a repeat count.
 
 ### Can I use my own sound files?
-Yes. Select "Custom…" in alarm settings.
+Yes. In the alarm designer, choose **Use your own sound** and pick an MP3 or WAV. Hourly chimes still accept their own file from **Settings → Time → Hourly Chimes**.
 
 ### How do I silence chimes at night?
 Set a schedule window in Settings → Time with start/end times.

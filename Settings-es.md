@@ -67,7 +67,7 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | Opción | Descripción |
 |---|---|
 | **Volumen de Alarma** | Deslizador de volumen principal para las alarmas programadas |
-| **Tab Alarma** | Crea y edita las alarmas en el tab Alarma. Esta página de ajustes solo conserva un acceso directo |
+| **Vista Alarmas** | Crea y edita las alarmas en la vista Alarmas. Esta página de ajustes solo conserva un acceso directo |
 
 ---
 

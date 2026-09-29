@@ -90,10 +90,10 @@ No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y
 ## Alarmas
 
 ### ¿Puedo poner alarmas personalizadas?
-Sí. El tab **Alarma** admite tantas alarmas como quieras: una vez, cada hora, a diario, por días, mensual o anual, con mensaje, sonido, repeticiones y volumen.
+Sí. La vista **Alarmas** admite tantas alarmas como quieras: una vez, todos los días, entre semana, fines de semana o días seleccionados, con mensaje, sonido y repeticiones.
 
 ### ¿Puedo usar mis propios archivos de sonido?
-Sí. Elige **Personalizado…** en la configuración de alarmas.
+Sí. En el diseñador de alarmas, elige **Usar un sonido propio** y selecciona un MP3 o WAV. Las campanadas horarias siguen aceptando su propio archivo en **Configuración → Hora → Campanadas horarias**.
 
 ### ¿Cómo silencio las campanadas por la noche?
 Define una ventana de horario en Configuración → Hora con horas de inicio y fin.

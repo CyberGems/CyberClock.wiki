@@ -26,7 +26,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 | **Herramientas flotantes** | Widgets de temporizador, cronómetro, calendario, reloj analógico y relajación independientes que se recuerdan entre reinicios |
 | **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración y un widget de sesión flotante con 10 diseños |
 | **Modo Mini** | Barra de reloj compacta siempre visible con 15 skins, galería visual de skins y zoom |
-| **Alarmas** | Tab Alarma: una vez, cada hora, a diario, por días, mensual y anual, más campanadas de cuarto, media y hora en punto |
+| **Alarmas** | Vista Alarmas: una vez, todos los días, entre semana, fines de semana o días seleccionados, con veinte sonidos sintetizados, más campanadas de cuarto, media y hora en punto |
 | **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
 
 ---

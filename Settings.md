@@ -67,7 +67,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Alarm Volume** | Main volume slider for scheduled alarms |
-| **Alarm tab** | Create and edit alarms in the Alarm tab. This settings page only keeps a shortcut there |
+| **Alarms view** | Create and edit alarms in the Alarms view. This settings page only keeps a shortcut there |
 
 ---
 
