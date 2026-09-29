@@ -94,7 +94,7 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Bloquear Posición** | Evita el arrastre |
 | **Colapsar Fecha** | Muestra la fecha solo al pasar el cursor |
 | **Ciclo Solar Real** | La skin Pulso Solar sigue tu sol local |
-| **Click-through** | Los eventos del ratón atraviesan el reloj mini |
+| **Click-through** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
 | **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
 | **Líneas de exploración CRT** | Efecto retro de superposición |
 

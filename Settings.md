@@ -94,7 +94,7 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Lock Position** | Prevent dragging |
 | **Collapse Date** | Show the date only on hover |
 | **Real Sun Cycle** | Sunset Pulse skin follows your local sun |
-| **Click-through** | Mouse events pass through the mini clock |
+| **Click-through** | Mouse events pass through the mini clock and floating widgets |
 | **Disable Animations** | Stop all mini-mode motion |
 | **CRT Scanlines** | Retro overlay effect |
 
