@@ -93,7 +93,7 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Transparencia** | Opacidad del fondo y del contenido |
 | **Siempre Visible** | Flota sobre otras ventanas |
 | **Bloquear Posición** | Evita el arrastre |
-| **Mostrar Fecha** | Activado por defecto. Apagado, la fecha aparece solo al pasar el cursor. Compacto (2 Filas) no está disponible mientras esto está apagado |
+| **Mostrar Fecha** | Activado por defecto. Apagado, oculta la fecha y acorta la barra; ambas vuelven al pasar el cursor. Compacto (2 Filas) no está disponible mientras esto está apagado |
 | **Ciclo Solar Real** | Sunset Pulse sigue tu sol local |
 | **Click-through** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
 | **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
