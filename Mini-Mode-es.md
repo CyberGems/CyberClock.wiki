@@ -10,7 +10,7 @@ CyberClock incluye un Modo Mini compacto: una barra de reloj siempre visible con
 
 El Modo Mini ofrece:
 - Barra de reloj compacta que crece para caber la hora y la fecha
-- Slim (1 Fila) o Compacto (2 Filas). Compacto (2 Filas) no está disponible con Colapsar Fecha
+- Slim (1 Fila) o Compacto (2 Filas). Compacto (2 Filas) no está disponible si Mostrar Fecha está apagado
 - Visibilidad siempre visible
 - 15 skins visuales únicas
 - Selector con galería visual de skins y estilo distintivo
@@ -59,6 +59,7 @@ El Modo Mini ofrece 15 skins únicas:
 El Modo Mini también da acceso a widgets de escritorio independientes desde su menú contextual:
 
 - **Nuevo Temporizador**, **Nuevo Cronómetro**, **Nuevo Calendario** y **Nuevo Reloj Análogo**: cada uno abre su propia ventana de escritorio.
+- **Nueva Alarma**: abre el diseñador de alarmas en Modo Completo. El mismo ítem está en el menú de cada widget.
 - **Nueva Relajación**: abre una sesión de relajación flotante. Su menú puede abrir la Relajación completa.
 - **Controles flotantes**: botón rápido ⋮ Más con avisos en pantalla y paneles de acción contextuales. Los avisos se pueden apagar en Configuración → General → Comportamiento.
 - **Bloqueo de posición independiente**: bloquea o desbloquea las posiciones de cada widget abierto de forma individual sin bloquear los demás.
@@ -112,11 +113,12 @@ Haz clic derecho en el reloj mini para ver:
 | **Nuevo Calendario** | Abre un calendario flotante |
 | **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
 | **Nueva Relajación** | Abre una sesión de relajación flotante |
+| **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
 | **Configuración** | Abre la configuración |
 | **Acerca de CyberClock** | Abre la ventana Acerca de |
 | **Salir** | Cierra CyberClock |
 
-La disposición, la galería de diseños, el zoom y Colapsar Fecha están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado con Colapsar Fecha.
+La disposición, la galería de diseños, el zoom y Mostrar Fecha están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado si Mostrar Fecha está apagado.
 
 ---
 

@@ -93,7 +93,7 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Transparency** | Background and content opacity |
 | **Always on Top** | Float above other windows |
 | **Lock Position** | Prevent dragging |
-| **Collapse Date** | Show the date only on hover. Compact (2 Rows) is unavailable while this is on |
+| **Show Date** | On by default. Off shows the date only on hover. Compact (2 Rows) is unavailable while this is off |
 | **Real Sun Cycle** | Sunset Pulse skin follows your local sun |
 | **Click-through** | Mouse events pass through the mini clock and floating widgets |
 | **Disable Animations** | Stop all mini-mode motion |

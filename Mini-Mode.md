@@ -10,7 +10,7 @@ CyberClock includes a compact Mini Mode, an always-on-top clock bar with 15 uniq
 
 Mini Mode provides:
 - Compact clock bar that grows to fit the time and date faces
-- Slim (1 Row) or Compact (2 Rows). Compact (2 Rows) is unavailable while Collapse Date is on
+- Slim (1 Row) or Compact (2 Rows). Compact (2 Rows) is unavailable while Show Date is off
 - Always-on-top visibility
 - 15 unique visual skins
 - Visual skin gallery picker with signature styling
@@ -59,6 +59,7 @@ Mini Mode offers 15 unique skins:
 Mini Mode also provides access to standalone desktop widgets from its context menu:
 
 - **New Timer**, **New Stopwatch**, **New Calendar**, and **New Analog Clock**: each opens its own desktop window.
+- **New Alarm**: opens the alarm designer in Full Mode. The same item is on every widget menu.
 - **New Relax**: opens a floating relaxation session. Its menu can open full Relax.
 - **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels. The ticker can be turned off in Settings → General → Behavior.
 - **Independent Position Locking**: Lock or unlock positions individually for any open widget without locking others.
@@ -112,11 +113,12 @@ Right-click the mini clock for:
 | **New Calendar** | Open a floating calendar |
 | **New Analog Clock** | Open a floating analog clock |
 | **New Relax** | Open a floating relaxation session |
+| **New Alarm** | Open the alarm designer in Full Mode |
 | **Settings** | Open settings |
 | **About CyberClock** | Open the About window |
 | **Exit** | Close CyberClock |
 
-Layout, the skin gallery, zoom, and Collapse Date live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Collapse Date is on.
+Layout, the skin gallery, zoom, and Show Date live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Show Date is off.
 
 ---
 
