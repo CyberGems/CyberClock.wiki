@@ -106,7 +106,7 @@ Set a schedule window in Settings → Time with start/end times.
 A compact always-on-top clock bar whose dimensions vary by skin and zoom, staying visible over other windows.
 
 ### How many skins are available?
-15 unique skins including Cyber Bar Pro, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
+15 unique skins including Titanium Mech, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
 
 ### Can I personalize the welcome greeting?
 Yes. Enter your name under Settings → General → Welcome. CyberClock uses it in the time-aware greeting shown beside the brand when Full Mode opens.

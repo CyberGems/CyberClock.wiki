@@ -106,7 +106,7 @@ Define una ventana de horario en Configuración → Hora con horas de inicio y f
 Una barra de reloj compacta siempre visible cuyas dimensiones varían según la skin y el zoom, que permanece visible sobre otras ventanas.
 
 ### ¿Cuántas skins hay disponibles?
-15 skins únicas, incluidas Barra Cyber Pro, Pantalla Holo, Orbe de Cristal, Pulso Solar y Cuántico.
+15 skins únicas, incluidas Titanium Mech, Holo Display, Glass Orb, Sunset Pulse y Quantum.
 
 ### ¿Puedo personalizar el saludo de bienvenida?
 Sí. Escribe tu nombre en Configuración → General → Toque personal. CyberClock lo usa en el saludo según la hora que se muestra junto a la marca cuando se abre el modo completo.

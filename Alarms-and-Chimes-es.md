@@ -65,7 +65,7 @@ Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo c
 
 ## Locutor de hora por voz (Reloj Parlante)
 
-CyberClock puede anunciar la hora en voz alta por tus altavoces o auriculares usando las voces de síntesis de Windows (**Configuración → Hora → Locutor de Hora**).
+CyberClock dice la hora una sola vez por tus altavoces o auriculares, con la voz de Windows (**Configuración → Hora → Locutor de Hora**).
 
 ### Funciones y opciones
 | Opción | Descripción |

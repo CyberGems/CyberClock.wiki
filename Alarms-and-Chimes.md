@@ -65,7 +65,7 @@ A one-time alarm turns itself off after it rings. While it is ringing, full mode
 
 ## Voice Time Announcer (Talking Clock)
 
-CyberClock can verbally announce the current time through your speakers or headphones using Windows speech synthesis voices (**Settings → Time → Voice Time Announcer**).
+CyberClock speaks the current time once through your speakers or headphones, using Windows speech (**Settings → Time → Voice Time Announcer**).
 
 ### Features & Options
 | Setting | Description |

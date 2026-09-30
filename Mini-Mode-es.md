@@ -9,7 +9,8 @@ CyberClock incluye un Modo Mini compacto: una barra de reloj siempre visible con
 ## Descripción general
 
 El Modo Mini ofrece:
-- Barra de reloj compacta con dimensiones según la skin
+- Barra de reloj compacta que crece para caber la hora y la fecha
+- Slim (1 Fila) o Compacto (2 Filas). Compacto (2 Filas) no está disponible con Colapsar Fecha
 - Visibilidad siempre visible
 - 15 skins visuales únicas
 - Selector con galería visual de skins y estilo distintivo
@@ -35,18 +36,18 @@ El Modo Mini ofrece:
 El Modo Mini ofrece 15 skins únicas:
 | Skin | Estilo |
 |---|---|
-| **Barra Cyber Pro** | Barra de utilidad neón compacta |
-| **Pantalla Holo** | Pantalla holográfica cian y violeta |
-| **Matriz Digital** | Tratamiento digital inspirado en Matrix |
-| **Orbe de Cristal** | Panel de vidrio esmerilado claro con acentos de orbe |
-| **Circuito Neón** | Panel oscuro con detalles de circuito |
-| **Minimalista Zen** | Tratamiento visual tranquilo y reducido |
-| **Pulso Solar** | Degradado cálido consciente del ciclo solar |
-| **Cristal Escarcha** | Tratamiento de vidrio cristalino frío |
-| **Neo Tokio** | Contraste inspirado en la ciudad neón |
-| **Obsidiana** | Acabado monocromo profundo |
+| **Titanium Mech** | Barra de utilidad neón compacta |
+| **Holo Display** | Pantalla holográfica cian y violeta |
+| **Digital Matrix** | Tratamiento digital inspirado en Matrix |
+| **Glass Orb** | Panel de vidrio esmerilado claro con acentos de orbe |
+| **Neon Circuit** | Panel oscuro con detalles de circuito |
+| **Zen Minimal** | Tratamiento visual tranquilo y reducido |
+| **Sunset Pulse** | Degradado cálido consciente del ciclo solar |
+| **Frost Crystal** | Tratamiento de vidrio cristalino frío |
+| **Neo Tokyo** | Contraste inspirado en la ciudad neón |
+| **Obsidian** | Acabado monocromo profundo |
 | **Synthwave** | Estilo synthwave retrofuturista |
-| **Cuántico** | Tratamiento luminoso de alta tecnología |
+| **Quantum** | Tratamiento luminoso de alta tecnología |
 | **Cyber Deck** | Telemetría ámbar industrial de alto contraste |
 | **Apex Aero** | Cian y grafito aerodinámicos modernos |
 | **Abyssal Bio** | Interfaz cyber bioluminiscente verde azulado profundo |
@@ -57,8 +58,8 @@ El Modo Mini ofrece 15 skins únicas:
 
 El Modo Mini también da acceso a widgets de escritorio independientes desde su menú contextual:
 
-- **Calendario flotante**: abre un calendario de escritorio independiente con 10 skins visuales, rotación diaria, ventana emergente de selección de fecha y menú contextual.
-- **Reloj analógico flotante**: abre un reloj analógico de escritorio con diseños de esfera seleccionables.
+- **Nuevo Temporizador**, **Nuevo Cronómetro**, **Nuevo Calendario** y **Nuevo Reloj Análogo**: cada uno abre su propia ventana de escritorio.
+- **Nueva Relajación**: abre una sesión de relajación flotante. Su menú puede abrir la Relajación completa.
 - **Controles flotantes**: botón rápido ⋮ Más con avisos en pantalla y paneles de acción contextuales. Los avisos se pueden apagar en Configuración → General → Comportamiento.
 - **Bloqueo de posición independiente**: bloquea o desbloquea las posiciones de cada widget abierto de forma individual sin bloquear los demás.
 - **Persistencia entre reinicios**: los widgets flotantes abiertos se recuerdan y se restauran con precisión en sus posiciones exactas de pantalla tras los reinicios.
@@ -105,12 +106,17 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 Haz clic derecho en el reloj mini para ver:
 | Acción | Descripción |
 |---|---|
-| **Inicio** | Vuelve a la ventana principal |
+| **Modo Completo** | Vuelve a la ventana completa |
+| **Nuevo Temporizador** | Abre un temporizador flotante |
+| **Nuevo Cronómetro** | Abre un cronómetro flotante |
+| **Nuevo Calendario** | Abre un calendario flotante |
+| **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
+| **Nueva Relajación** | Abre una sesión de relajación flotante |
 | **Configuración** | Abre la configuración |
-| **Galería de skins** | Explora y elige entre 15 skins visuales |
-| **Widgets flotantes** | Lanza Temporizador, Cronómetro, Calendario o Reloj Analógico |
-| **Bloquear posición** | Alterna el bloqueo de posición |
+| **Acerca de CyberClock** | Abre la ventana Acerca de |
 | **Salir** | Cierra CyberClock |
+
+La disposición, la galería de diseños, el zoom y Colapsar Fecha están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado con Colapsar Fecha.
 
 ---
 

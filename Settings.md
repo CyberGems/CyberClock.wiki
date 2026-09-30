@@ -87,12 +87,13 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | Setting | Description |
 |---|---|
 | **Design Mode** | 15 unique skins |
-| **Floating Tools** | New Timer and New Stopwatch windows inherit the selected skin, tint, language, and zoom |
+| **Layout** | Slim (1 Row) or Compact (2 Rows). The bar grows to fit the time and date |
+| **Floating Tools** | New Timer, New Stopwatch, New Calendar, New Analog Clock, and New Relax inherit the selected skin, tint, language, and zoom |
 | **Zoom** | 0.5x to 4x |
 | **Transparency** | Background and content opacity |
 | **Always on Top** | Float above other windows |
 | **Lock Position** | Prevent dragging |
-| **Collapse Date** | Show the date only on hover |
+| **Collapse Date** | Show the date only on hover. Compact (2 Rows) is unavailable while this is on |
 | **Real Sun Cycle** | Sunset Pulse skin follows your local sun |
 | **Click-through** | Mouse events pass through the mini clock and floating widgets |
 | **Disable Animations** | Stop all mini-mode motion |

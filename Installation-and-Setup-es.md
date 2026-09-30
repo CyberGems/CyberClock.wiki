@@ -125,15 +125,16 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 Haz clic derecho en el icono de la bandeja para ver:
 | Acción | Descripción |
 |---|---|
-| **Mostrar Reloj / Ocultar Reloj** | Alterna la ventana principal |
-| **Reloj** | Abre la vista de reloj |
-| **Calendario** | Abre la vista de calendario |
-| **Temporizador** | Abre la vista de temporizador |
-| **Cronómetro** | Abre la vista de cronómetro |
-| **Relajación** | Abre el módulo de relajación |
-| **Modo Mini** | Alterna el Modo Mini |
+| **Mostrar Reloj / Ocultar Reloj** | Muestra u oculta la ventana del reloj |
+| **Modo Completo / Modo Mini** | Alterna entre la ventana completa y el Modo Mini |
+| **Nuevo Temporizador** | Abre un temporizador flotante |
+| **Nuevo Cronómetro** | Abre un cronómetro flotante |
+| **Nuevo Calendario** | Abre un calendario flotante |
+| **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
+| **Nueva Relajación** | Abre una sesión de relajación flotante |
 | **Configuración...** | Abre la configuración |
-| **Acerca de...** | Muestra el diálogo Acerca de |
+| **Zoom** | Zoom del reloj mini, en su propio grupo |
+| **Click-through** | Los clics atraviesan el reloj mini y los widgets flotantes |
 | **Salir** | Cierra CyberClock |
 
 ---

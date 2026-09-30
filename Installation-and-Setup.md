@@ -125,15 +125,16 @@ CyberClock can launch automatically when you sign in:
 Right-click the tray icon for:
 | Action | Description |
 |---|---|
-| **Show/Hide** | Toggle main window |
-| **Clock** | Open clock view |
-| **Calendar** | Open calendar view |
-| **Timer** | Open timer view |
-| **Stopwatch** | Open stopwatch view |
-| **Relaxation** | Open relaxation module |
-| **Mini Mode** | Toggle mini mode |
-| **Settings** | Open settings |
-| **About** | Show about dialog |
+| **Show Clock / Hide Clock** | Show or hide the clock window |
+| **Full Mode / Mini Mode** | Switch between the full window and Mini Mode |
+| **New Timer** | Open a floating timer |
+| **New Stopwatch** | Open a floating stopwatch |
+| **New Calendar** | Open a floating calendar |
+| **New Analog Clock** | Open a floating analog clock |
+| **New Relax** | Open a floating relaxation session |
+| **Settings...** | Open settings |
+| **Zoom** | Mini clock zoom, in its own group |
+| **Click-through** | Mouse clicks pass through the mini clock and floating widgets |
 | **Exit** | Close CyberClock |
 
 ---

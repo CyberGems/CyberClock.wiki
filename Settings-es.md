@@ -87,13 +87,14 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | Opción | Descripción |
 |---|---|
 | **Modo de Diseño** | 15 skins únicas |
-| **Herramientas flotantes** | Las ventanas Nuevo Temporizador y Nuevo Cronómetro heredan la skin, el tinte, el idioma y el zoom seleccionados |
+| **Disposición** | Slim (1 Fila) o Compacto (2 Filas). La barra crece para caber la hora y la fecha |
+| **Herramientas flotantes** | Nuevo Temporizador, Nuevo Cronómetro, Nuevo Calendario, Nuevo Reloj Análogo y Nueva Relajación heredan la skin, el tinte, el idioma y el zoom seleccionados |
 | **Zoom** | De 0.5x a 4x |
 | **Transparencia** | Opacidad del fondo y del contenido |
 | **Siempre Visible** | Flota sobre otras ventanas |
 | **Bloquear Posición** | Evita el arrastre |
-| **Colapsar Fecha** | Muestra la fecha solo al pasar el cursor |
-| **Ciclo Solar Real** | La skin Pulso Solar sigue tu sol local |
+| **Colapsar Fecha** | Muestra la fecha solo al pasar el cursor. Compacto (2 Filas) no está disponible mientras esto está activo |
+| **Ciclo Solar Real** | Sunset Pulse sigue tu sol local |
 | **Click-through** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
 | **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
 | **Líneas de exploración CRT** | Efecto retro de superposición |

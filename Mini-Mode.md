@@ -9,7 +9,8 @@ CyberClock includes a compact Mini Mode, an always-on-top clock bar with 15 uniq
 ## Overview
 
 Mini Mode provides:
-- Compact clock bar with skin-specific dimensions
+- Compact clock bar that grows to fit the time and date faces
+- Slim (1 Row) or Compact (2 Rows). Compact (2 Rows) is unavailable while Collapse Date is on
 - Always-on-top visibility
 - 15 unique visual skins
 - Visual skin gallery picker with signature styling
@@ -35,7 +36,7 @@ Mini Mode provides:
 Mini Mode offers 15 unique skins:
 | Skin | Style |
 |---|---|
-| **Cyber Bar Pro** | Compact neon utility bar |
+| **Titanium Mech** | Compact neon utility bar |
 | **Holo Display** | Holographic cyan and violet display |
 | **Digital Matrix** | Matrix-inspired digital treatment |
 | **Glass Orb** | Light frosted-glass panel with orb accents |
@@ -57,8 +58,8 @@ Mini Mode offers 15 unique skins:
 
 Mini Mode also provides access to standalone desktop widgets from its context menu:
 
-- **Floating Calendar**: Opens a standalone desktop calendar with 10 visual skins, daily rotation, date picker popover, and context menu.
-- **Floating Analog Clock**: Opens a desktop analog clock with selectable dial designs.
+- **New Timer**, **New Stopwatch**, **New Calendar**, and **New Analog Clock**: each opens its own desktop window.
+- **New Relax**: opens a floating relaxation session. Its menu can open full Relax.
 - **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels. The ticker can be turned off in Settings → General → Behavior.
 - **Independent Position Locking**: Lock or unlock positions individually for any open widget without locking others.
 - **Persistence Across Restarts**: Open floating widgets are remembered and accurately restored to their exact screen positions across reboots.
@@ -105,12 +106,17 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 Right-click the mini clock for:
 | Action | Description |
 |---|---|
-| **Back to Main** | Return to full window |
+| **Full Mode** | Return to the full window |
+| **New Timer** | Open a floating timer |
+| **New Stopwatch** | Open a floating stopwatch |
+| **New Calendar** | Open a floating calendar |
+| **New Analog Clock** | Open a floating analog clock |
+| **New Relax** | Open a floating relaxation session |
 | **Settings** | Open settings |
-| **Skin Gallery** | Browse and select from 15 visual skins |
-| **Floating Widgets** | Launch Timer, Stopwatch, Calendar, or Analog Clock |
-| **Lock position** | Toggle position lock |
+| **About CyberClock** | Open the About window |
 | **Exit** | Close CyberClock |
+
+Layout, the skin gallery, zoom, and Collapse Date live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Collapse Date is on.
 
 ---
 
