@@ -57,9 +57,9 @@ La vista **Alarmas** (modo completo) es la lista. Al abrir una alarma, el nombre
 
 Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo completo lo ocupa el aviso, y el Modo Mini muestra el suyo. Posponer mantiene la alarma activa y la tarjeta de la próxima alarma cuenta hasta ese momento. Cerrar el aviso en cualquiera de las dos ventanas lo cierra en ambas.
 
-**Clonar** está en el menú de la tarjeta y en el diseñador mientras editas. La copia se guarda al momento y se abre para que cambies la hora.
+**Clonar** está en el menú de la tarjeta y, en el diseñador, solo mientras editas una alarma que ya existe. La copia se guarda y queda resaltada en la lista.
 
-**Plantillas** guardan una configuración sin programarla. **Guardar plantilla** almacena el formulario actual. El mismo nombre reemplaza la plantilla anterior. En la vista Alarmas, **PLANTILLAS** las lista. Elige una para empezar una alarma nueva, o quítala con la ×.
+**Plantillas** guardan una configuración sin programarla. **Guardar plantilla** lo confirma dentro del diseñador. El mismo nombre reemplaza la plantilla anterior. **PLANTILLAS** aparece en la vista Alarmas solo cuando hay al menos una. Elige una para empezar una alarma nueva, o quítala con la ×.
 
 ### Sonido propio
 1. Abre la alarma en la vista **Alarmas**

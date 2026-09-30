@@ -57,9 +57,9 @@ The **Alarms** view (full mode) is the list. Open an alarm to edit its name in t
 
 A one-time alarm turns itself off after it rings. While it is ringing, full mode is taken over by the notice, and Mini Mode shows its own. Snooze keeps the alarm enabled and the next-alarm card counts down to that time. Dismissing on either window closes the notice on both.
 
-**Clone** is in the alarm card menu and in the designer while you are editing. The copy is saved immediately and opens so you can change the time.
+**Clone** is in the alarm card menu, and in the designer only while you are editing an existing alarm. The copy is saved and highlighted in the list.
 
-**Templates** save a setup without scheduling it. **Save as template** stores the current designer form. The same name replaces the previous template. On the Alarms view, **TEMPLATES** lists them. Choose one to start a new alarm, or remove it with the ×.
+**Templates** save a setup without scheduling it. **Save as template** confirms in the designer. The same name replaces the previous template. **TEMPLATES** appears on the Alarms view only when you have at least one. Choose one to start a new alarm, or remove it with the ×.
 
 ### Your own sound
 1. Open the alarm in the **Alarms** view
