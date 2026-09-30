@@ -105,7 +105,7 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 ## Menú contextual
 
 ### Menú del Modo Mini
-Haz clic derecho en el reloj mini para ver:
+Haz clic derecho en el reloj mini. El menú abre con **Modo Mini · CyberClock**:
 | Acción | Descripción |
 |---|---|
 | **Modo Completo** | Vuelve a la ventana completa |
@@ -116,7 +116,7 @@ Haz clic derecho en el reloj mini para ver:
 | **Nueva Relajación** | Abre una sesión de relajación flotante |
 | **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
 | **Configuración** | Abre la configuración |
-| **Acerca de CyberClock** | Abre la ventana Acerca de |
+| **Acerca de...** | Abre la ventana Acerca de |
 | **Salir** | Cierra CyberClock |
 
 La disposición, la galería de diseños, el zoom y Mostrar Fecha están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado si Mostrar Fecha está apagado. Con Mostrar Fecha apagado, la barra se acorta y la fecha vuelve al pasar el cursor.

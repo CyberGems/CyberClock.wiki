@@ -105,7 +105,7 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 ## Context Menu
 
 ### Mini Mode Menu
-Right-click the mini clock for:
+Right-click the mini clock. The menu opens with **Mini Mode · CyberClock**:
 | Action | Description |
 |---|---|
 | **Full Mode** | Return to the full window |
@@ -116,7 +116,7 @@ Right-click the mini clock for:
 | **New Relax** | Open a floating relaxation session |
 | **New Alarm** | Open the alarm designer in Full Mode |
 | **Settings** | Open settings |
-| **About CyberClock** | Open the About window |
+| **About...** | Open the About window |
 | **Exit** | Close CyberClock |
 
 Layout, the skin gallery, zoom, and Show Date live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Show Date is off. With Show Date off, the bar shortens and the date returns on hover.
