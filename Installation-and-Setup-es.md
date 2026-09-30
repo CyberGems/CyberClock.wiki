@@ -122,11 +122,12 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 - Acceso rápido a todos los módulos
 
 ### Menú de la bandeja
-Haz clic derecho en el icono de la bandeja para ver:
+Un clic izquierdo en el icono de la bandeja trae el reloj delante. No lo oculta. Un Modo Mini sin Bloquear Posición que esté en otro monitor se acerca a ese icono. El clic derecho abre el menú:
 | Acción | Descripción |
 |---|---|
-| **Mostrar Reloj / Ocultar Reloj** | Muestra u oculta la ventana del reloj |
-| **Modo Completo / Modo Mini** | Alterna entre la ventana completa y el Modo Mini |
+| **En pantalla · Modo Completo** (o Modo Mini, u Oculto) | Solo información. Dice si el reloj está en pantalla y en qué modo |
+| **Modo Completo** y **Modo Mini** | Los dos siguen en la lista. El actual queda marcado. Elegir el otro cambia de modo |
+| **Ocultar Reloj / Mostrar Reloj** | Oculta o muestra el reloj. El mismo atajo que Alt+Shift+C |
 | **Nuevo Temporizador** | Abre un temporizador flotante |
 | **Nuevo Cronómetro** | Abre un cronómetro flotante |
 | **Nuevo Calendario** | Abre un calendario flotante |
