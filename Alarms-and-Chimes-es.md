@@ -53,8 +53,13 @@ La vista **Alarmas** (modo completo) es la lista. Al abrir una alarma, el nombre
 | **Repetición** | Un número de veces, o hasta que se cierre el aviso |
 | **Pausa** | Segundos entre repeticiones |
 | **Posponer** | 5, 10, 15 o 30 minutos. El botón muestra la demora |
+| **Eliminar después de la alarma** | Quita la alarma al cerrar el aviso. Posponer la conserva |
 
-Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo completo lo ocupa el aviso, y el Modo Mini muestra el suyo. Posponer mantiene la alarma activa y la tarjeta de la próxima alarma cuenta hasta ese momento.
+Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo completo lo ocupa el aviso, y el Modo Mini muestra el suyo. Posponer mantiene la alarma activa y la tarjeta de la próxima alarma cuenta hasta ese momento. Cerrar el aviso en cualquiera de las dos ventanas lo cierra en ambas.
+
+**Clonar** está en el menú de la tarjeta y en el diseñador mientras editas. La copia se guarda al momento y se abre para que cambies la hora.
+
+**Plantillas** guardan una configuración sin programarla. **Guardar plantilla** almacena el formulario actual. El mismo nombre reemplaza la plantilla anterior. En la vista Alarmas, **PLANTILLAS** las lista. Elige una para empezar una alarma nueva, o quítala con la ×.
 
 ### Sonido propio
 1. Abre la alarma en la vista **Alarmas**
