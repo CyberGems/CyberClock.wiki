@@ -15,6 +15,7 @@ Mini Mode provides:
 - 15 unique visual skins
 - Visual skin gallery picker with signature styling
 - Transparency controls
+- Optional Day Progress line on the bottom edge. Hover shows the percentage of the day that has passed
 - Position lock and multi-monitor edge clamping
 
 ---

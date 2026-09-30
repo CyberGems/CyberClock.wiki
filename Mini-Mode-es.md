@@ -15,6 +15,7 @@ El Modo Mini ofrece:
 - 15 skins visuales únicas
 - Selector con galería visual de skins y estilo distintivo
 - Controles de transparencia
+- Línea opcional Avance del Día en el borde inferior. Al pasar el cursor muestra el porcentaje del día que ha pasado
 - Bloqueo de posición y ajuste a bordes en multi-monitor
 
 ---
