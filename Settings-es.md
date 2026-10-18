@@ -96,7 +96,7 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Mostrar Fecha** | Activado por defecto. Apagado, oculta la fecha y acorta la barra; ambas vuelven al pasar el cursor. Compacto (2 Filas) no está disponible mientras esto está apagado |
 | **Avance del Día** | Línea opcional en el borde inferior de la barra mini. Al pasar el cursor muestra el porcentaje del día que ha pasado |
 | **Ciclo Solar Real** | Sunset Pulse sigue tu sol local |
-| **Click-through** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
+| **Clic a través** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
 | **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
 | **Líneas de exploración CRT** | Efecto retro de superposición |
 

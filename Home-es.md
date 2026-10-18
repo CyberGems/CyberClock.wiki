@@ -54,7 +54,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 - [Alarmas y campanadas](Alarms-and-Chimes): campanadas, ventana de horario, alarmas personalizadas
 
 ### Modos y personalización
-- [Modo Mini](Mini-Mode): barra de reloj compacta, 15 skins, zoom, click-through, herramientas flotantes
+- [Modo Mini](Mini-Mode): barra de reloj compacta, 15 skins, zoom, clic a través, herramientas flotantes
 - [Temas](Themes): 10 tintes de acento, personalización
 
 ### Configuración

@@ -136,7 +136,7 @@ Un clic izquierdo en el icono de la bandeja trae el reloj delante. No lo oculta.
 | **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
 | **Configuración...** | Abre la configuración |
 | **Zoom** | Zoom del reloj mini, en su propio grupo |
-| **Click-through** | Los clics atraviesan el reloj mini y los widgets flotantes |
+| **Clic a través** | Los clics atraviesan el reloj mini y los widgets flotantes |
 | **Salir** | Cierra CyberClock |
 
 ---
