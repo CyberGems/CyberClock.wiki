@@ -25,7 +25,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 | **Cronómetro** | Medición de precisión, registro de vueltas, delta frente al promedio, exportación al portapapeles y cronómetros flotantes persistentes |
 | **Herramientas flotantes** | Widgets de temporizador, cronómetro, calendario, reloj analógico y relajación independientes que se recuerdan entre reinicios |
 | **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración y un widget de sesión flotante con 10 diseños |
-| **Modo Mini** | Barra de reloj compacta siempre visible con 15 skins, galería visual de skins y zoom |
+| **Modo Mini** | Barra de reloj compacta siempre visible con 20 skins, galería visual de skins y zoom |
 | **Alarmas** | Vista Alarmas: una vez, todos los días, entre semana, fines de semana o días seleccionados, con veinte sonidos sintetizados, más campanadas de cuarto, media y hora en punto |
 | **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
 
@@ -54,7 +54,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 - [Alarmas y campanadas](Alarms-and-Chimes): campanadas, ventana de horario, alarmas personalizadas
 
 ### Modos y personalización
-- [Modo Mini](Mini-Mode): barra de reloj compacta, 15 skins, zoom, clic a través, herramientas flotantes
+- [Modo Mini](Mini-Mode): barra de reloj compacta, 20 skins, zoom, clic a través, herramientas flotantes
 - [Temas](Themes): 10 tintes de acento, personalización
 
 ### Configuración

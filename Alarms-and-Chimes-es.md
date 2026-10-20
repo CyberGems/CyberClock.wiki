@@ -46,18 +46,19 @@ La vista **Alarmas** (modo completo) es la lista. Al abrir una alarma, el nombre
 
 | Propiedad | Descripción |
 |---|---|
+| **Icono** | Catálogo de 24 iconos para etiquetar visualmente la alarma en tarjetas, avisos y la nota emergente mini |
 | **Programación** | Una vez, todos los días, entre semana, fines de semana o días seleccionados |
 | **Hora / fecha** | La hora, con la fecha al lado cuando la alarma es de una vez |
 | **Mensaje** | Texto que aparece al sonar |
 | **Sonido** | Sin sonido, uno de veinte tonos sintetizados, o tu propio MP3 o WAV |
-| **Repetición** | Un número de veces, o hasta que se cierre el aviso |
-| **Pausa** | Segundos entre repeticiones |
+| **Repetición** | Fila única con indicadores LED cyber (una vez, contador o continuo) |
+| **Pausa** | Preajustes desplegables de pausa con temática cyber (30s, 1m, 2m…) entre repeticiones |
 | **Posponer** | 5, 10, 15 o 30 minutos. El botón muestra la demora |
 | **Eliminar después de la alarma** | Quita la alarma al cerrar el aviso. Posponer la conserva |
 
 Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo completo lo ocupa el aviso, y el Modo Mini muestra el suyo. Posponer mantiene la alarma activa y la tarjeta de la próxima alarma cuenta hasta ese momento. Cerrar el aviso en cualquiera de las dos ventanas lo cierra en ambas.
 
-**Clonar** está en el menú de la tarjeta y, en el diseñador, solo mientras editas una alarma que ya existe. La copia se guarda y queda resaltada en la lista.
+**Duplicar** está en el menú de la tarjeta y, en el diseñador, solo mientras editas una alarma que ya existe. La copia se guarda y queda resaltada en la lista.
 
 **Plantillas** guardan una configuración sin programarla. **Guardar plantilla** lo confirma dentro del diseñador. El mismo nombre reemplaza la plantilla anterior. **PLANTILLAS** aparece en la vista Alarmas solo cuando hay al menos una. Elige una para empezar una alarma nueva, o quítala con la ×.
 

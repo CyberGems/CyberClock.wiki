@@ -46,18 +46,19 @@ The **Alarms** view (full mode) is the list. Open an alarm to edit its name in t
 
 | Property | Description |
 |---|---|
+| **Icon** | 24-icon catalog picker to visually tag the alarm on cards, notices, and the mini popover tip |
 | **Schedule** | Once, every day, weekdays, weekends, or selected days |
 | **Time / date** | Clock time, with the date beside it when the alarm runs once |
 | **Message** | Text shown when it rings |
 | **Sound** | No sound, one of twenty synthesized tones, or your own MP3 or WAV |
-| **Repeat** | A set number of times, or until you dismiss the notice |
-| **Pause** | Seconds between repeats |
+| **Repeat** | A single row with cyber LED radio indicators (once, count, or continuous) |
+| **Pause** | Themed pause presets dropdown (30s, 1m, 2m…) between repeats |
 | **Snooze** | 5, 10, 15, or 30 minutes. The button shows the delay |
 | **Delete after the alarm** | Removes the alarm when you dismiss the notice. Snooze keeps it |
 
 A one-time alarm turns itself off after it rings. While it is ringing, full mode is taken over by the notice, and Mini Mode shows its own. Snooze keeps the alarm enabled and the next-alarm card counts down to that time. Dismissing on either window closes the notice on both.
 
-**Clone** is in the alarm card menu, and in the designer only while you are editing an existing alarm. The copy is saved and highlighted in the list.
+**Duplicate** is in the alarm card menu, and in the designer only while you are editing an existing alarm. The copy is saved and highlighted in the list.
 
 **Templates** save a setup without scheduling it. **Save as template** confirms in the designer. The same name replaces the previous template. **TEMPLATES** appears on the Alarms view only when you have at least one. Choose one to start a new alarm, or remove it with the ×.
 

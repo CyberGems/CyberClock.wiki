@@ -2,7 +2,7 @@
 
 # Modo Mini
 
-CyberClock incluye un Modo Mini compacto: una barra de reloj siempre visible con 15 skins únicas.
+CyberClock incluye un Modo Mini compacto: una barra de reloj siempre visible con 20 skins únicas.
 
 ---
 
@@ -12,8 +12,12 @@ El Modo Mini ofrece:
 - Barra de reloj compacta que crece para caber la hora y la fecha
 - Slim (1 Fila) o Compacto (2 Filas). Compacto (2 Filas) no está disponible si Mostrar Fecha está apagado
 - Visibilidad siempre visible
-- 15 skins visuales únicas
-- Selector con galería visual de skins y estilo distintivo
+- 20 skins visuales únicas
+- Selector con galería visual de skins, diseño distintivo y modos de vista previa en 1 fila y 2 filas
+- Ventana emergente nativa con visualización de notas del calendario y alarmas activas, con creación, edición y eliminación de notas directamente en el escritorio
+- Interruptor Mostrar Segundos para seguimiento en tiempo real
+- Zoom individual por widget (0.5×–4×) para escalar cada herramienta flotante por separado
+- Ocultación automática en pantalla completa multi-monitor durante juegos o aplicaciones inmersivas
 - Controles de transparencia
 - Línea opcional Avance del Día en el borde inferior. Al pasar el cursor muestra el porcentaje del día que ha pasado
 - Bloqueo de posición y ajuste a bordes en multi-monitor
@@ -34,10 +38,10 @@ El Modo Mini ofrece:
 ## Skins
 
 ### Skins disponibles
-El Modo Mini ofrece 15 skins únicas:
+El Modo Mini ofrece 20 skins únicas:
 | Skin | Estilo |
 |---|---|
-| **Titanium Mech** | Barra de utilidad neón compacta |
+| **Espacio Profundo** | Vidrio cósmico y destellos estelares (Predeterminada) |
 | **Holo Display** | Pantalla holográfica cian y violeta |
 | **Digital Matrix** | Tratamiento digital inspirado en Matrix |
 | **Glass Orb** | Panel de vidrio esmerilado claro con acentos de orbe |
@@ -52,6 +56,11 @@ El Modo Mini ofrece 15 skins únicas:
 | **Cyber Deck** | Telemetría ámbar industrial de alto contraste |
 | **Apex Aero** | Cian y grafito aerodinámicos modernos |
 | **Abyssal Bio** | Interfaz cyber bioluminiscente verde azulado profundo |
+| **Titanium Mech** | Barra de utilidad neón compacta |
+| **Nebulosa Profunda** | Aura galáctica violeta y magenta |
+| **Terminal Esmeralda** | Terminal CRT retro de fósforo verde |
+| **Cyber Rubí** | Interfaz cyber de láser carmesí intenso |
+| **Aurora Solar** | Degradado luminoso ámbar dorado de fulguración solar |
 
 ---
 

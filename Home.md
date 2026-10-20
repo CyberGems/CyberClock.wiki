@@ -25,7 +25,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 | **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export, and persistent floating stopwatches |
 | **Floating Tools** | Independent timer, stopwatch, calendar, analog clock, and relax widgets remembered across restarts |
 | **Relaxation** | 6 ambient soundscapes, layer blending, true pause, breathing patterns, and a floating session widget with 10 designs |
-| **Mini Mode** | Compact always-on-top clock bar with 15 skins, visual skin gallery, and zoom |
+| **Mini Mode** | Compact always-on-top clock bar with 20 skins, visual skin gallery, and zoom |
 | **Alarms** | Alarms view: once, every day, weekdays, weekends, or selected days, with twenty synthesized sounds, plus quarter/half/full-hour chimes |
 | **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as JSON; open the data folder; factory reset |
 
@@ -54,7 +54,7 @@ Here you can learn about the functions and detailed usage of CyberClock.
 - [Alarms & Chimes](Alarms-and-Chimes) — Chimes, schedule window, custom alarms
 
 ### Modes & Customization
-- [Mini Mode](Mini-Mode) — Compact clock bar, 15 skins, zoom, click-through, floating tools
+- [Mini Mode](Mini-Mode) — Compact clock bar, 20 skins, zoom, click-through, floating tools
 - [Themes](Themes) — 10 accent tints, customization
 
 ### Configuration

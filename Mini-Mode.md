@@ -2,7 +2,7 @@
 
 # Mini Mode
 
-CyberClock includes a compact Mini Mode, an always-on-top clock bar with 15 unique skins.
+CyberClock includes a compact Mini Mode, an always-on-top clock bar with 20 unique skins.
 
 ---
 
@@ -12,8 +12,12 @@ Mini Mode provides:
 - Compact clock bar that grows to fit the time and date faces
 - Slim (1 Row) or Compact (2 Rows). Compact (2 Rows) is unavailable while Show Date is off
 - Always-on-top visibility
-- 15 unique visual skins
-- Visual skin gallery picker with signature styling
+- 20 unique visual skins
+- Visual skin gallery picker with signature styling and dual 1-row / 2-row preview modes
+- Native popover window displaying calendar notes and active alarms, with inline note creation, editing, and deletion
+- Show Seconds toggle for real-time second tracking
+- Individual per-widget zoom controls (0.5×–4×)
+- Multi-monitor fullscreen auto-hide during games or immersive apps
 - Transparency controls
 - Optional Day Progress line on the bottom edge. Hover shows the percentage of the day that has passed
 - Position lock and multi-monitor edge clamping
@@ -34,10 +38,10 @@ Mini Mode provides:
 ## Skins
 
 ### Available Skins
-Mini Mode offers 15 unique skins:
+Mini Mode offers 20 unique skins:
 | Skin | Style |
 |---|---|
-| **Titanium Mech** | Compact neon utility bar |
+| **Deep Space** | Cosmic glass and deep starlight (Default) |
 | **Holo Display** | Holographic cyan and violet display |
 | **Digital Matrix** | Matrix-inspired digital treatment |
 | **Glass Orb** | Light frosted-glass panel with orb accents |
@@ -52,6 +56,11 @@ Mini Mode offers 15 unique skins:
 | **Cyber Deck** | High-contrast industrial amber telemetry |
 | **Apex Aero** | Modern aerodynamic cyan and graphite |
 | **Abyssal Bio** | Deep teal bioluminescent cyber interface |
+| **Titanium Mech** | Compact neon utility bar |
+| **Deep Nebula** | Violet and magenta galactic aura |
+| **Emerald Terminal** | Retro phosphorus green CRT terminal |
+| **Cyber Ruby** | Intense crimson laser cyber interface |
+| **Solar Aurora** | Luminous solar-flare golden amber gradient |
 
 ---
 
