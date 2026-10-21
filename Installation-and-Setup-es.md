@@ -30,7 +30,8 @@ Esta guía cubre la instalación de CyberClock, la compilación desde el código
 - Instala la aplicación
 - Crea accesos directos en el Menú Inicio
 - Crea un acceso directo en el escritorio (opcional)
-- Ofrece iniciar con Windows
+- Ofrece iniciar con Windows (última pantalla del asistente, junto a las opciones de acceso directo en el escritorio y de ejecutar)
+- Sigue el idioma del sistema (inglés o español)
 
 ### Paquete portable
 - Descarga el ZIP portable desde el [último release](https://github.com/CyberGems/CyberClock/releases/latest)

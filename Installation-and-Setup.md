@@ -30,7 +30,8 @@ This guide covers installing CyberClock, building from source, and keeping it up
 - Installs the application
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Offers to start with Windows
+- Offers to start with Windows (last screen of the wizard, next to the Desktop shortcut and Run options)
+- Follows the system language (English or Spanish)
 
 ### Portable Package
 - Download the portable ZIP from the [latest release](https://github.com/CyberGems/CyberClock/releases/latest)
