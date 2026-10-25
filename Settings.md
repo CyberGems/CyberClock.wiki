@@ -110,7 +110,6 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Day Progress** | Optional line on the bottom edge of the mini bar. Hover shows the percentage of the day that has passed |
 | **Click-through** | Mouse events pass through the mini clock and floating widgets |
 | **Disable Animations** | Stop all mini-mode motion |
-| **CRT Scanlines** | Retro overlay effect |
 
 ---
 

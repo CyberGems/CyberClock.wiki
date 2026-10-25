@@ -27,9 +27,6 @@ Yes. Full Mode's digital clock is set in Settings → Full Mode → Digital Cloc
 ### Can I hide the seconds display?
 Yes. Toggle "Show seconds" in Settings → Full Mode (digital clock) or Settings → Mini Mode (mini bar). The expanded clock always shows seconds.
 
-### What is the CRT scanlines effect?
-A retro CRT monitor overlay that simulates the look of old cathode ray tube displays. Toggle in Settings → Mini Mode.
-
 ---
 
 ## Calendar

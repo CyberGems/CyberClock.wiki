@@ -27,9 +27,6 @@ Sí. El reloj digital del Modo Full se configura en Configuración → Modo Full
 ### ¿Puedo ocultar los segundos?
 Sí. Activa o desactiva «Mostrar Segundos» en Configuración → Modo Full (reloj digital) o Configuración → Modo Mini (barra mini). El reloj ampliado muestra siempre los segundos.
 
-### ¿Qué es el efecto de líneas de exploración CRT?
-Una superposición retro de monitor CRT que simula el aspecto de las viejas pantallas de tubo de rayos catódicos. Se activa en Configuración → Modo Mini.
-
 ---
 
 ## Calendario
