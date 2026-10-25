@@ -2,7 +2,7 @@
 
 # Configuración
 
-La configuración de CyberClock vive en una ventana organizada en siete pestañas: **General**, **Hora**, **Alarmas**, **Apariencia**, **Modo Full**, **Modo Mini** y **Respaldo y Datos**. Los cambios se guardan automáticamente.
+La configuración de CyberClock vive en una ventana organizada en ocho pestañas: **General**, **Hora**, **Voz**, **Alarmas**, **Apariencia**, **Modo Full**, **Modo Mini** y **Respaldo y Datos**. Los cambios se guardan automáticamente.
 
 ---
 
@@ -41,11 +41,28 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | **Reproducir sonido de … a … solamente** | Restringe las campanadas a una ventana horaria con hora de inicio y fin (se activa con el interruptor de la fila) |
 | **En punto / Media hora / Cuarto de hora** | Interruptores de activación individuales, sonidos integrados o personalizados, botón Probar y botón Personalizado… para :00, :30 y :15 |
 
-### Locutor de hora por voz (Reloj Parlante)
+---
+
+## Voz
+
+### Locución de hora
 | Opción | Descripción |
 |---|---|
 | **Activar locución de hora** | Pronuncia la hora en :00, :30 o :15 usando las voces de síntesis de Windows |
-| **Voz** y **Estilo de locución** | Elige las voces instaladas, el estilo de locución (Natural, Militar / 24h, Conciso), el timbre previo y la ventana de silencio |
+| **Intervalo** | Cada hora (:00), cada 30 minutos o cada 15 minutos |
+| **Timbre previo** | Reproduce una campanada suave justo antes de cada anuncio |
+| **Ventana de silencio** | Suspende los anuncios de voz dentro de un horario personalizado |
+
+### Voz en alarmas
+| Opción | Descripción |
+|---|---|
+| **Leer las alarmas en voz alta** | Dice el nombre y el mensaje de la alarma al sonar (apagado por defecto). Cada alarma puede anularlo desde su editor; **Configuración → Alarmas** conserva un espejo de este interruptor |
+
+### Voz
+| Opción | Descripción |
+|---|---|
+| **Voz**, **Estilo de locución**, **Volumen de la voz** y **Probar** | Elige las voces instaladas, el estilo (Natural, Militar / 24h, Conciso), el volumen y una prueba en vivo; compartido entre la locución de hora y las alarmas |
+| **Agregar voces…** | Acceso directo a la configuración de voces de Windows para descargar paquetes de voz en español, inglés u otros idiomas |
 
 ---
 
@@ -67,6 +84,7 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | Opción | Descripción |
 |---|---|
 | **Volumen de Alarma** | Deslizador de volumen principal para las alarmas programadas |
+| **Leer las alarmas en voz alta** | Espejo del mismo interruptor de **Voz → Voz en alarmas**, aquí para acceso rápido |
 | **Vista Alarmas** | Crea y edita las alarmas en la vista Alarmas. Esta página de ajustes solo conserva un acceso directo |
 
 ---

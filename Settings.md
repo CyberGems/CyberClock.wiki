@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberClock's settings live in a modal organized into seven tabs: **General**, **Time**, **Alarms**, **Appearance**, **Full Mode**, **Mini Mode** and **Backup & Data**. Changes save automatically.
+CyberClock's settings live in a modal organized into eight tabs: **General**, **Time**, **Voice**, **Alarms**, **Appearance**, **Full Mode**, **Mini Mode** and **Backup & Data**. Changes save automatically.
 
 ---
 
@@ -41,11 +41,28 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | **Play sound from … to … only** | Restrict chimes to a time window with start and end times (toggle to enable) |
 | **Top of the hour / Half hour / Quarter hour** | Individual enable switches, built-in or custom sounds, Test and Custom… file buttons for :00, :30, and :15 |
 
-### Voice Time Announcer (Talking Clock)
+---
+
+## Voice
+
+### Hourly announcements
 | Setting | Description |
 |---|---|
 | **Enable Voice Announcement** | Speaks the time at :00, :30, or :15 using Windows speech synthesis voices |
-| **Voice** and **Announcement Style** | Pick installed voices, announcement style (Natural, Military / 24h, Concise), soft pre-chime, and silence window |
+| **Interval** | Every hour (:00), every 30 minutes, or every 15 minutes |
+| **Soft chime before speaking** | Plays a gentle chime right before each announcement |
+| **Silence during this schedule** | Suspend voice announcements inside a custom time window |
+
+### Alarm voices
+| Setting | Description |
+|---|---|
+| **Read alarms aloud** | Speaks the alarm name and message when it rings (off by default). Each alarm can override it from its editor; **Settings → Alarms** keeps a mirror of this switch |
+
+### Voice
+| Setting | Description |
+|---|---|
+| **Voice**, **Announcement Style**, **Voice Volume** and **Test** | Pick installed voices, announcement style (Natural, Military / 24h, Concise), volume and a live test; shared by hourly announcements and alarms |
+| **Add voices…** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
 
 ---
 
@@ -67,6 +84,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Alarm Volume** | Main volume slider for scheduled alarms |
+| **Read alarms aloud** | Mirror of the same switch as **Voice → Alarm voices**, surfaced here for quick access |
 | **Alarms view** | Create and edit alarms in the Alarms view. This settings page only keeps a shortcut there |
 
 ---

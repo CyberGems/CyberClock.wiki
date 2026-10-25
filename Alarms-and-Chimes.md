@@ -71,7 +71,7 @@ A one-time alarm turns itself off after it rings. While it is ringing, full mode
 
 ## Voice Time Announcer (Talking Clock)
 
-CyberClock speaks the current time once through your speakers or headphones, using Windows speech (**Settings → Time → Voice Time Announcer**).
+CyberClock speaks the current time once through your speakers or headphones, using Windows speech (**Settings → Voice → Hourly announcements**).
 
 ### Features & Options
 | Setting | Description |
@@ -84,4 +84,5 @@ CyberClock speaks the current time once through your speakers or headphones, usi
 | **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Military / 24h** (*"Current time: 23 15 hours"* / *"Hora actual: 23 15 horas"*), or **Concise** (*"10:15"*) |
 | **Soft chime before speaking** | Plays a gentle chime right before speaking for a pleasant station or sci-fi broadcast cue |
 | **Silence during this schedule** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |
+| **Read alarms aloud** | Speaks the alarm name and message when it rings (**Settings → Voice → Alarm voices**, off by default); each alarm can override it from its editor |
 | **Voice Volume** and **Test** | Adjust voice volume independently and test the configured announcer in real time |
