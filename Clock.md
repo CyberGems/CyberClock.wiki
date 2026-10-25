@@ -45,6 +45,19 @@ The analog clock can be hidden in full mode (**Settings → Appearance**): the c
 
 ---
 
+## Expanded Clock
+
+Click the titlebar clock or date in full mode to fill the whole screen with the digital clock:
+
+- **Greeting** with the optional name set under **Settings → General → Welcome**
+- **Seconds progress bar** sweeping once per minute
+- **Next alarm line** when an upcoming alarm is configured
+- **Brand text** with the same letter glow sweep as the analog dial
+
+Close it with **Esc**, the corner × button, or a click on the background; clicking the clock itself keeps it open. The expanded clock stays open when you switch to Mini Mode and is still there when you return. It follows the active time format, seconds preference, theme accent, and language.
+
+---
+
 ## Welcome Greeting
 
 Full Mode can show a time-aware welcome message beside the CyberClock brand when it opens. Add an optional name under **Settings → General → Welcome** to personalize it, for example **Good morning, Carlos** or its Spanish equivalent.

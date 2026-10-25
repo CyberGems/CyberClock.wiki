@@ -45,6 +45,19 @@ El reloj analógico puede ocultarse en el modo completo (**Configuración → Ap
 
 ---
 
+## Reloj ampliado
+
+Haz clic en el reloj o la fecha de la barra de título en el modo completo para llenar toda la pantalla con el reloj digital:
+
+- **Saludo** con el nombre opcional definido en **Configuración → General → Toque personal**
+- **Barra de progreso de segundos** que se llena una vez por minuto
+- **Línea de próxima alarma** cuando hay una alarma programada
+- **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica
+
+Se cierra con **Esc**, el botón × de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. El reloj ampliado permanece abierto al cambiar al Modo Mini y sigue ahí al volver. Respeta el formato de hora, la preferencia de segundos, el acento del tema y el idioma activos.
+
+---
+
 ## Saludo de bienvenida
 
 El modo completo puede mostrar un mensaje de bienvenida según la hora junto a la marca CyberClock al abrirse. Añade un nombre opcional en **Configuración → General → Toque personal** para personalizarlo, por ejemplo **Buenos días, Carlos**.
