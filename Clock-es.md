@@ -52,7 +52,7 @@ Haz clic en el reloj o la fecha de la barra de título en el modo completo para 
 - **Saludo** con el nombre opcional definido en **Configuración → General → Toque personal**
 - **Barra de progreso de segundos** que se llena una vez por minuto; aquí los segundos se muestran siempre, de forma independiente al interruptor **Mostrar Segundos**
 - **Línea de próxima alarma** cuando hay una alarma programada
-- **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica; haz clic para editar el nombre en **Configuración → Apariencia**, igual que en el reloj analógico
+- **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica; haz clic para editar el nombre en **Configuración → Modo Full**, igual que en el reloj analógico
 
 Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver. Respeta el formato de hora, el acento del tema y el idioma activos.
 
@@ -67,7 +67,7 @@ El modo completo puede mostrar un mensaje de bienvenida según la hora junto a l
 ## Texto de la marca
 
 Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al reloj:
-- Edítalo en **Configuración → Apariencia → Texto de la marca**
+- Edítalo en **Configuración → Modo Full → Texto de la marca**
 - Un **icono de restaurar** en línea devuelve la marca predeterminada
 - Se muestra en el modo completo y en las skins del Modo Mini que lo muestran
 
@@ -79,7 +79,7 @@ Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al
 |---|---|---|
 | **Formato de hora** | Configuración → Apariencia | 12H / 24H |
 | **Mostrar segundos** | Configuración → Apariencia | Activa o desactiva los segundos |
-| **Texto de la marca** | Configuración → Apariencia | Marca personalizada con restauración en línea |
+| **Texto de la marca** | Configuración → Modo Full | Marca personalizada con restauración en línea |
 | **Ocultar reloj analógico** | Configuración → Apariencia | Da al calendario todo el ancho (modo completo) |
 | **Líneas de exploración CRT** | Configuración → Modo Mini | Efecto retro de superposición CRT (Modo Mini) |
 

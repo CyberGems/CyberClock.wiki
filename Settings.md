@@ -71,10 +71,8 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Time Format** | 12H / 24H |
 | **Show Seconds** | Toggle seconds display |
-| **Brand Text** | Brand wordmark on the analog face |
 | **Hide Analog Clock** | Full mode shows the calendar dashboard only |
 
 ---
@@ -93,6 +91,8 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 | Setting | Description |
 |---|---|
+| **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
+| **Brand Text** | Brand wordmark on the analog face |
 | **Automatic Monitor** | Full mode opens on the monitor where the mouse is (CyberLauncher style) |
 | **Display Cards** | With automatic mode off, click any display card to move the full clock there; the active one is highlighted |
 

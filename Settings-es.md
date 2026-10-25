@@ -71,10 +71,8 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 | Opción | Descripción |
 |---|---|
-| **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Formato de hora** | 12H / 24H |
 | **Mostrar segundos** | Activa o desactiva la visualización de segundos |
-| **Texto de la marca** | Marca personalizada en la esfera analógica |
 | **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
 
 ---
@@ -93,6 +91,8 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 | Opción | Descripción |
 |---|---|
+| **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
+| **Texto de la marca** | Marca personalizada en la esfera analógica |
 | **Monitor automático** | El modo completo se abre en el monitor donde está el ratón (estilo CyberLauncher) |
 | **Tarjetas de pantalla** | Con el modo automático desactivado, haz clic en cualquier tarjeta de pantalla para mover el reloj completo allí; la activa queda resaltada |
 

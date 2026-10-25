@@ -52,7 +52,7 @@ Click the titlebar clock or date in full mode to fill the whole screen with the 
 - **Greeting** with the optional name set under **Settings → General → Welcome**
 - **Seconds progress bar** sweeping once per minute; seconds are always shown here, independent of the **Show Seconds** toggle
 - **Next alarm line** when an upcoming alarm is configured
-- **Brand text** with the same letter glow sweep as the analog dial; click it to edit the name in **Settings → Appearance**, just like the analog clock
+- **Brand text** with the same letter glow sweep as the analog dial; click it to edit the name in **Settings → Full Mode**, just like the analog clock
 
 Return to the panel with **Esc**, the corner back-arrow button, or a click on the background; clicking the clock itself keeps it open. A **Mini Mode button** sits next to it, so you can shrink to mini without leaving the clock, and the expanded clock is still open when you come back. It follows the active time format, theme accent, and language.
 
@@ -67,7 +67,7 @@ Full Mode can show a time-aware welcome message beside the CyberClock brand when
 ## Brand Text
 
 A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
-- Edit it in **Settings → Appearance → Brand Text**
+- Edit it in **Settings → Full Mode → Brand Text**
 - An inline **reset icon** restores the default wordmark 
 - Shown in full mode and in the mini mode skins that display it
 
@@ -79,7 +79,7 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 |---|---|---|
 | **Time format** | Settings → Appearance | 12H / 24H |
 | **Show seconds** | Settings → Appearance | Toggle seconds display |
-| **Brand text** | Settings → Appearance | Custom wordmark with inline reset |
+| **Brand text** | Settings → Full Mode | Custom wordmark with inline reset |
 | **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
 | **CRT scanlines** | Settings → Mini Mode | Retro CRT overlay effect (mini mode) |
 
