@@ -91,7 +91,7 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 | Opción | Descripción |
 |---|---|
-| **Tamaño del Texto** | Escala etiquetas y texto de la ventana completa (Pequeño, Normal, Grande); los dígitos del reloj no cambian |
+| **Tamaño del Texto** | Escala el texto de la interfaz del Modo Full, ajustes incluidos (Pequeño, Normal, Grande); los dígitos del reloj no cambian |
 | **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Texto de la marca** | Marca personalizada en la esfera analógica |
 | **Monitor automático** | El modo completo se abre en el monitor donde está el ratón (estilo CyberLauncher) |
