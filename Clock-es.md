@@ -50,11 +50,11 @@ El reloj analógico puede ocultarse en el modo completo (**Configuración → Ap
 Haz clic en el reloj o la fecha de la barra de título en el modo completo para llenar toda la pantalla con el reloj digital:
 
 - **Saludo** con el nombre opcional definido en **Configuración → General → Toque personal**
-- **Barra de progreso de segundos** que se llena una vez por minuto
+- **Barra de progreso de segundos** que se llena una vez por minuto; aquí los segundos se muestran siempre, de forma independiente al interruptor **Mostrar Segundos**
 - **Línea de próxima alarma** cuando hay una alarma programada
-- **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica
+- **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica; haz clic para editar el nombre en **Configuración → Apariencia**, igual que en el reloj analógico
 
-Se cierra con **Esc**, el botón × de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. El reloj ampliado permanece abierto al cambiar al Modo Mini y sigue ahí al volver. Respeta el formato de hora, la preferencia de segundos, el acento del tema y el idioma activos.
+Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver. Respeta el formato de hora, el acento del tema y el idioma activos.
 
 ---
 

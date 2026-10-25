@@ -50,11 +50,11 @@ The analog clock can be hidden in full mode (**Settings → Appearance**): the c
 Click the titlebar clock or date in full mode to fill the whole screen with the digital clock:
 
 - **Greeting** with the optional name set under **Settings → General → Welcome**
-- **Seconds progress bar** sweeping once per minute
+- **Seconds progress bar** sweeping once per minute; seconds are always shown here, independent of the **Show Seconds** toggle
 - **Next alarm line** when an upcoming alarm is configured
-- **Brand text** with the same letter glow sweep as the analog dial
+- **Brand text** with the same letter glow sweep as the analog dial; click it to edit the name in **Settings → Appearance**, just like the analog clock
 
-Close it with **Esc**, the corner × button, or a click on the background; clicking the clock itself keeps it open. The expanded clock stays open when you switch to Mini Mode and is still there when you return. It follows the active time format, seconds preference, theme accent, and language.
+Return to the panel with **Esc**, the corner back-arrow button, or a click on the background; clicking the clock itself keeps it open. A **Mini Mode button** sits next to it, so you can shrink to mini without leaving the clock, and the expanded clock is still open when you come back. It follows the active time format, theme accent, and language.
 
 ---
 
