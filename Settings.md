@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberClock's settings live in a modal organized into eight tabs: **General**, **Time**, **Voice**, **Alarms**, **Appearance**, **Full Mode**, **Mini Mode** and **Backup & Data**. Changes save automatically.
+CyberClock's settings live in a modal organized into seven tabs: **General**, **Time**, **Voice**, **Alarms**, **Full Mode**, **Mini Mode** and **Backup & Data**. Changes save automatically.
 
 ---
 
@@ -67,14 +67,6 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 ---
 
-## Appearance
-
-| Setting | Description |
-|---|---|
-| **Hide Analog Clock** | Full mode shows the calendar dashboard only |
-
----
-
 ## Alarms
 
 | Setting | Description |
@@ -93,6 +85,8 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 | **Digital Clock Format** | Time format (12H/24H) and seconds for the full window's digital display; the expanded clock always shows seconds |
 | **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Brand Text** | Brand wordmark on the analog face |
+| **Hide Analog Clock** | Full mode shows the calendar dashboard only |
+| **Hide Calendar** | Full mode shows the clock only; both cannot be hidden at once |
 | **Automatic Monitor** | Full mode opens on the monitor where the mouse is (CyberLauncher style) |
 | **Display Cards** | With automatic mode off, click any display card to move the full clock there; the active one is highlighted |
 

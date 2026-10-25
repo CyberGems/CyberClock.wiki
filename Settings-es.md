@@ -2,7 +2,7 @@
 
 # Configuración
 
-La configuración de CyberClock vive en una ventana organizada en ocho pestañas: **General**, **Hora**, **Voz**, **Alarmas**, **Apariencia**, **Modo Full**, **Modo Mini** y **Respaldo y Datos**. Los cambios se guardan automáticamente.
+La configuración de CyberClock vive en una ventana organizada en siete pestañas: **General**, **Hora**, **Voz**, **Alarmas**, **Modo Full**, **Modo Mini** y **Respaldo y Datos**. Los cambios se guardan automáticamente.
 
 ---
 
@@ -67,14 +67,6 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 ---
 
-## Apariencia
-
-| Opción | Descripción |
-|---|---|
-| **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
-
----
-
 ## Alarmas
 
 | Opción | Descripción |
@@ -93,6 +85,8 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 | **Formato de reloj digital** | Formato de hora (12H/24H) y segundos de la pantalla digital de la ventana completa; el reloj ampliado muestra siempre los segundos |
 | **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Texto de la marca** | Marca personalizada en la esfera analógica |
+| **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
+| **Ocultar Calendario** | El modo completo muestra solo el reloj; no pueden ocultarse ambos a la vez |
 | **Monitor automático** | El modo completo se abre en el monitor donde está el ratón (estilo CyberLauncher) |
 | **Tarjetas de pantalla** | Con el modo automático desactivado, haz clic en cualquier tarjeta de pantalla para mover el reloj completo allí; la activa queda resaltada |
 

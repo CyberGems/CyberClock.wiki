@@ -28,7 +28,7 @@ CyberClock provides both analog and digital time display with smooth animations,
 | **Center dot** | Decorative center cap |
 
 ### Hiding the Analog Clock
-The analog clock can be hidden in full mode (**Settings → Appearance**): the calendar dashboard then takes the full width of the Home view. The same toggles live in the titlebar **More menu** under *Expand digital clock / Hide analog clock / Hide calendar*, next to the side grips on the Home view edges. The analog clock and the calendar cannot be hidden at the same time: hiding one while the other is hidden brings it back. This affects the full-mode Home view only.
+The analog clock can be hidden in full mode (**Settings → Full Mode**): the calendar dashboard then takes the full width of the Home view. The same toggles live in the titlebar **More menu** under *Expand digital clock / Hide analog clock / Hide calendar*, next to the side grips on the Home view edges. The analog clock and the calendar cannot be hidden at the same time: hiding one while the other is hidden brings it back. This affects the full-mode Home view only.
 
 ---
 
@@ -80,7 +80,7 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 | **Time format** | Settings → Full Mode | 12H / 24H for the digital display |
 | **Show seconds** | Settings → Full Mode | Toggle seconds on the digital display (the expanded clock always shows seconds) |
 | **Brand text** | Settings → Full Mode | Custom wordmark with inline reset |
-| **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
+| **Hide analog clock** | Settings → Full Mode | Give the calendar the full width (full mode) |
 | **CRT scanlines** | Settings → Mini Mode | Retro CRT overlay effect (mini mode) |
 
 > 💡 Esc or Enter closes the Settings overlay from anywhere.

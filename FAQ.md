@@ -22,10 +22,10 @@ Yes. CyberClock works fully offline. Only auto-update checks require internet.
 ## Clock
 
 ### Can I switch between 12H and 24H format?
-Yes. Go to Settings → Appearance → Time format.
+Yes. Full Mode's digital clock is set in Settings → Full Mode → Digital Clock Format; the mini bar has its own copy in Settings → Mini Mode → Clock Format.
 
 ### Can I hide the seconds display?
-Yes. Toggle "Show seconds" in Settings → Appearance.
+Yes. Toggle "Show seconds" in Settings → Full Mode (digital clock) or Settings → Mini Mode (mini bar). The expanded clock always shows seconds.
 
 ### What is the CRT scanlines effect?
 A retro CRT monitor overlay that simulates the look of old cathode ray tube displays. Toggle in Settings → Mini Mode.

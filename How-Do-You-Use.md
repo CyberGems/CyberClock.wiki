@@ -82,9 +82,9 @@ Learn more: [Calendar](Calendar)
 
 You just installed it and want it to look right for you.
 
-1. Open **Settings**, Appearance tab.
+1. Open **Settings**, Full Mode tab.
 2. Try a dial design: **Classic** for clean, **HUD** for techy, **Gem Crown** for colorful.
-3. Pick an accent tint, choose **12H or 24H**, and add your name under General, Welcome to get a greeting like "Good evening, Alex".
+3. Pick an accent tint on General, choose **12H or 24H** under Digital Clock Format, and add your name under General, Welcome to get a greeting like "Good evening, Alex".
 
 Tip: if you prefer a calendar-first layout, enable **Hide analog clock** and the calendar takes the full width.
 

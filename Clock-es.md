@@ -28,7 +28,7 @@ CyberClock ofrece visualización de hora analógica y digital con animaciones su
 | **Punto central** | Tapa decorativa del centro |
 
 ### Ocultar el reloj analógico
-El reloj analógico puede ocultarse en el modo completo (**Configuración → Apariencia**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Los mismos interruptores están en el menú **Más opciones** de la barra de título, bajo *Ampliar reloj digital / Ocultar reloj análogo / Ocultar calendario*, junto a los grip laterales de la vista Inicio. El reloj análogo y el calendario no pueden ocultarse a la vez: ocultar uno cuando el otro está oculto lo vuelve a mostrar. Esto afecta solo a la vista Inicio del modo completo.
+El reloj analógico puede ocultarse en el modo completo (**Configuración → Modo Full**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Los mismos interruptores están en el menú **Más opciones** de la barra de título, bajo *Ampliar reloj digital / Ocultar reloj análogo / Ocultar calendario*, junto a los grip laterales de la vista Inicio. El reloj análogo y el calendario no pueden ocultarse a la vez: ocultar uno cuando el otro está oculto lo vuelve a mostrar. Esto afecta solo a la vista Inicio del modo completo.
 
 ---
 
@@ -80,7 +80,7 @@ Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al
 | **Formato de hora** | Configuración → Modo Full | 12H / 24H para la pantalla digital |
 | **Mostrar segundos** | Configuración → Modo Full | Activa o desactiva los segundos de la pantalla digital (el reloj ampliado los muestra siempre) |
 | **Texto de la marca** | Configuración → Modo Full | Marca personalizada con restauración en línea |
-| **Ocultar reloj analógico** | Configuración → Apariencia | Da al calendario todo el ancho (modo completo) |
+| **Ocultar reloj analógico** | Configuración → Modo Full | Da al calendario todo el ancho (modo completo) |
 | **Líneas de exploración CRT** | Configuración → Modo Mini | Efecto retro de superposición CRT (Modo Mini) |
 
 > 💡 Escape o Intro cierra el panel de Configuración desde cualquier lugar.

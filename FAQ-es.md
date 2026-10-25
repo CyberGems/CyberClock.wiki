@@ -22,10 +22,10 @@ Sí. CyberClock funciona totalmente sin conexión. Solo las comprobaciones de ac
 ## Reloj
 
 ### ¿Puedo alternar entre el formato 12H y 24H?
-Sí. Ve a Configuración → Apariencia → Formato de hora.
+Sí. El reloj digital del Modo Full se configura en Configuración → Modo Full → Formato de reloj digital; la barra mini tiene su propia copia en Configuración → Modo Mini → Formato del reloj.
 
 ### ¿Puedo ocultar los segundos?
-Sí. Activa o desactiva «Mostrar Segundos» en Configuración → Apariencia.
+Sí. Activa o desactiva «Mostrar Segundos» en Configuración → Modo Full (reloj digital) o Configuración → Modo Mini (barra mini). El reloj ampliado muestra siempre los segundos.
 
 ### ¿Qué es el efecto de líneas de exploración CRT?
 Una superposición retro de monitor CRT que simula el aspecto de las viejas pantallas de tubo de rayos catódicos. Se activa en Configuración → Modo Mini.

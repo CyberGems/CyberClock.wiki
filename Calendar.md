@@ -13,7 +13,7 @@ CyberClock includes a full-featured calendar with month view, day notes, statist
 - Weekend days styled differently
 - Navigation between months (previous / next / today)
 
-When the analog clock is hidden (**Settings → Appearance**), the calendar dashboard takes the full width of the Home view.
+When the analog clock is hidden (**Settings → Full Mode**), the calendar dashboard takes the full width of the Home view.
 
 ---
 

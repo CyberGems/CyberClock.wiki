@@ -13,7 +13,7 @@ CyberClock incluye un calendario completo con vista mensual, notas por día, est
 - Días de finales de semana con estilo diferente
 - Navegación entre meses (anterior / siguiente / hoy)
 
-Cuando el reloj analógico está oculto (**Configuración → Apariencia**), el panel del calendario ocupa todo el ancho de la vista Inicio.
+Cuando el reloj analógico está oculto (**Configuración → Modo Full**), el panel del calendario ocupa todo el ancho de la vista Inicio.
 
 ---
 
