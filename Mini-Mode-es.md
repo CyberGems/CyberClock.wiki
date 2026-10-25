@@ -128,7 +128,7 @@ Haz clic derecho en el reloj mini. El menú abre con **Modo Mini · CyberClock**
 | **Acerca de...** | Abre la ventana Acerca de |
 | **Salir** | Cierra CyberClock |
 
-La disposición, la galería de diseños, el zoom y Mostrar Fecha están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado si Mostrar Fecha está apagado. Con Mostrar Fecha apagado, la barra se acorta y la fecha vuelve al pasar el cursor.
+La disposición, la galería de diseños, el zoom, Mostrar Fecha y Avance del Día están en la pestaña Personalizar. Los interruptores dejan el menú abierto. Compacto (2 Filas) queda bloqueado si Mostrar Fecha está apagado. Con Mostrar Fecha apagado, la barra se acorta y la fecha vuelve al pasar el cursor.
 
 ---
 

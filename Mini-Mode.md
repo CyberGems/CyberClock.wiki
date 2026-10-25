@@ -128,7 +128,7 @@ Right-click the mini clock. The menu opens with **Mini Mode · CyberClock**:
 | **About...** | Open the About window |
 | **Exit** | Close CyberClock |
 
-Layout, the skin gallery, zoom, and Show Date live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Show Date is off. With Show Date off, the bar shortens and the date returns on hover.
+Layout, the skin gallery, zoom, Show Date, and Day Progress live on the Customize tab. Switches there leave the menu open. Compact (2 Rows) is locked while Show Date is off. With Show Date off, the bar shortens and the date returns on hover.
 
 ---
 
