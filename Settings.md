@@ -11,6 +11,7 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Language** | English, Spanish or system default |
+| **Accent Tint** | 10 presets (Ice, Cyan, Azure, Mint, Sage, Gold, Amber, Coral, Rose, Violet) applied live across every window |
 | **Your name** | Optional name used in the time-aware welcome greeting beside the CyberClock brand in Full Mode |
 | **On window close** | What happens when closing: Minimize to tray, Switch to Mini Mode, Exit, or Ask every time |
 | **Start with Windows** | Launch at sign-in (kept in sync with the real registry entry) |
@@ -70,7 +71,6 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Accent Tint** | 10 presets (Ice, Cyan, Azure, Mint, Sage, Gold, Amber, Coral, Rose, Violet) applied live across every window |
 | **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Time Format** | 12H / 24H |
 | **Show Seconds** | Toggle seconds display |

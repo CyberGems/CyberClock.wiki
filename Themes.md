@@ -29,4 +29,4 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 
 - Tints are derived from a single seed color by the accent tint engine (`src/shared/tint.js`), then applied through CSS custom properties: every surface, border, glow and toggle follows the accent automatically.
 - Settings saved with the old 5-skin theme system migrate automatically to their heir tint.
-- Pick your tint in **Settings › Appearance › Accent Tint**; the change applies live across every window (clock, mini, menus, About).
+- Pick your tint in **Settings › General › Accent Tint**; the change applies live across every window (clock, mini, menus, About).

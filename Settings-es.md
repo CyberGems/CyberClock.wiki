@@ -11,6 +11,7 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 | Opción | Descripción |
 |---|---|
 | **Idioma** | English, Español o predeterminado del sistema |
+| **Tinte de Acento** | 10 presets (Hielo, Cian, Azul, Menta, Salvia, Oro, Ámbar, Coral, Rosa, Violeta) aplicados en vivo en todas las ventanas |
 | **Tu nombre** | Nombre opcional usado en el saludo de bienvenida según la hora junto a la marca CyberClock en el modo completo |
 | **Al cerrar la ventana** | Qué ocurre al cerrar: Minimizar a la bandeja, Pasar a Modo Mini, Salir de CyberClock o Preguntar siempre |
 | **Iniciar con Windows** | Se inicia al iniciar sesión (sincronizado con la entrada real del registro) |
@@ -70,7 +71,6 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 | Opción | Descripción |
 |---|---|
-| **Tinte de Acento** | 10 presets (Hielo, Cian, Azul, Menta, Salvia, Oro, Ámbar, Coral, Rosa, Violeta) aplicados en vivo en todas las ventanas |
 | **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Formato de hora** | 12H / 24H |
 | **Mostrar segundos** | Activa o desactiva la visualización de segundos |
