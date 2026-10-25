@@ -47,7 +47,7 @@ Mini Mode offers 20 unique skins:
 | **Glass Orb** | Light frosted-glass panel with orb accents |
 | **Neon Circuit** | Dark panel with circuit details |
 | **Zen Minimal** | Quiet, reduced visual treatment |
-| **Sunset Pulse** | Sun-cycle-aware warm gradient |
+| **Sunset Pulse** | Warm dusk gradient with a glowing horizon and a sun on the rim |
 | **Frost Crystal** | Cool crystalline glass treatment |
 | **Neo Tokyo** | Neon city-inspired contrast |
 | **Obsidian** | Deep monochrome finish |
