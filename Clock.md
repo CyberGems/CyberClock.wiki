@@ -77,8 +77,8 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 
 | Setting | Where | Description |
 |---|---|---|
-| **Time format** | Settings → Appearance | 12H / 24H |
-| **Show seconds** | Settings → Appearance | Toggle seconds display |
+| **Time format** | Settings → Full Mode | 12H / 24H for the digital display |
+| **Show seconds** | Settings → Full Mode | Toggle seconds on the digital display (the expanded clock always shows seconds) |
 | **Brand text** | Settings → Full Mode | Custom wordmark with inline reset |
 | **Hide analog clock** | Settings → Appearance | Give the calendar the full width (full mode) |
 | **CRT scanlines** | Settings → Mini Mode | Retro CRT overlay effect (mini mode) |

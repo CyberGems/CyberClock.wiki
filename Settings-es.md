@@ -71,8 +71,6 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 
 | Opción | Descripción |
 |---|---|
-| **Formato de hora** | 12H / 24H |
-| **Mostrar segundos** | Activa o desactiva la visualización de segundos |
 | **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
 
 ---
@@ -92,6 +90,7 @@ La configuración de CyberClock vive en una ventana organizada en ocho pestañas
 | Opción | Descripción |
 |---|---|
 | **Tamaño del Texto** | Escala el texto de la interfaz del Modo Full, ajustes incluidos (Pequeño, Normal, Grande); los dígitos del reloj no cambian |
+| **Formato de reloj digital** | Formato de hora (12H/24H) y segundos de la pantalla digital de la ventana completa; el reloj ampliado muestra siempre los segundos |
 | **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
 | **Texto de la marca** | Marca personalizada en la esfera analógica |
 | **Monitor automático** | El modo completo se abre en el monitor donde está el ratón (estilo CyberLauncher) |
@@ -105,7 +104,8 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 
 | Opción | Descripción |
 |---|---|
-| **Modo de Diseño** | 15 skins únicas |
+| **Formato del reloj** | Formato de hora (12H/24H) y segundos de la barra mini, independiente del reloj digital de la ventana completa |
+| **Modo de Diseño** | 20 skins únicas |
 | **Disposición** | Slim (1 Fila) o Compacto (2 Filas). La barra crece para caber la hora y la fecha |
 | **Herramientas flotantes** | Nuevo Temporizador, Nuevo Cronómetro, Nuevo Calendario, Nuevo Reloj Análogo y Nueva Relajación heredan la skin, el tinte, el idioma y el zoom seleccionados |
 | **Zoom** | De 0.5x a 4x |

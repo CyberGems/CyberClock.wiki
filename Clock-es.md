@@ -77,8 +77,8 @@ Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al
 
 | Opción | Dónde | Descripción |
 |---|---|---|
-| **Formato de hora** | Configuración → Apariencia | 12H / 24H |
-| **Mostrar segundos** | Configuración → Apariencia | Activa o desactiva los segundos |
+| **Formato de hora** | Configuración → Modo Full | 12H / 24H para la pantalla digital |
+| **Mostrar segundos** | Configuración → Modo Full | Activa o desactiva los segundos de la pantalla digital (el reloj ampliado los muestra siempre) |
 | **Texto de la marca** | Configuración → Modo Full | Marca personalizada con restauración en línea |
 | **Ocultar reloj analógico** | Configuración → Apariencia | Da al calendario todo el ancho (modo completo) |
 | **Líneas de exploración CRT** | Configuración → Modo Mini | Efecto retro de superposición CRT (Modo Mini) |

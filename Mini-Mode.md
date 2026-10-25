@@ -15,7 +15,7 @@ Mini Mode provides:
 - 20 unique visual skins
 - Visual skin gallery picker with signature styling and dual 1-row / 2-row preview modes
 - Native popover window displaying calendar notes and active alarms, with inline note creation, editing, and deletion
-- Show Seconds toggle for real-time second tracking
+- Clock format (12H/24H) and Show Seconds for the mini bar, in Settings or the context menu
 - Individual per-widget zoom controls (0.5×–4×)
 - Multi-monitor fullscreen auto-hide during games or immersive apps
 - Transparency controls

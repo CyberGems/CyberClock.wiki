@@ -15,7 +15,7 @@ El Modo Mini ofrece:
 - 20 skins visuales únicas
 - Selector con galería visual de skins, diseño distintivo y modos de vista previa en 1 fila y 2 filas
 - Ventana emergente nativa con visualización de notas del calendario y alarmas activas, con creación, edición y eliminación de notas directamente en el escritorio
-- Interruptor Mostrar Segundos para seguimiento en tiempo real
+- Formato del reloj (12H/24H) y Mostrar Segundos para la barra mini, en Configuración o el menú contextual
 - Zoom individual por widget (0.5×–4×) para escalar cada herramienta flotante por separado
 - Ocultación automática en pantalla completa multi-monitor durante juegos o aplicaciones inmersivas
 - Controles de transparencia

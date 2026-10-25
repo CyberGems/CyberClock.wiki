@@ -71,8 +71,6 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Time Format** | 12H / 24H |
-| **Show Seconds** | Toggle seconds display |
 | **Hide Analog Clock** | Full mode shows the calendar dashboard only |
 
 ---
@@ -92,6 +90,7 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Text Size** | Scales interface text in Full Mode, Settings included (Small, Normal, Large); clock digits stay fixed |
+| **Digital Clock Format** | Time format (12H/24H) and seconds for the full window's digital display; the expanded clock always shows seconds |
 | **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Brand Text** | Brand wordmark on the analog face |
 | **Automatic Monitor** | Full mode opens on the monitor where the mouse is (CyberLauncher style) |
@@ -105,7 +104,8 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 
 | Setting | Description |
 |---|---|
-| **Design Mode** | 15 unique skins |
+| **Clock Format** | Time format (12H/24H) and seconds for the mini bar, independent of the full window's digital clock |
+| **Design Mode** | 20 unique skins |
 | **Layout** | Slim (1 Row) or Compact (2 Rows). The bar grows to fit the time and date |
 | **Floating Tools** | New Timer, New Stopwatch, New Calendar, New Analog Clock, and New Relax inherit the selected skin, tint, language, and zoom |
 | **Zoom** | 0.5x to 4x |
