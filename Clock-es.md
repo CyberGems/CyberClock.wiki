@@ -28,7 +28,7 @@ CyberClock ofrece visualización de hora analógica y digital con animaciones su
 | **Punto central** | Tapa decorativa del centro |
 
 ### Ocultar el reloj analógico
-El reloj analógico puede ocultarse en el modo completo (**Configuración → Apariencia**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Esto afecta solo a la vista Inicio del modo completo.
+El reloj analógico puede ocultarse en el modo completo (**Configuración → Apariencia**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Los mismos interruptores están en el menú **Más opciones** de la barra de título, bajo *Ampliar reloj / Ocultar reloj / Ocultar calendario*, junto a los grip laterales de la vista Inicio. Esto afecta solo a la vista Inicio del modo completo.
 
 ---
 
