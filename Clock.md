@@ -28,7 +28,7 @@ CyberClock provides both analog and digital time display with smooth animations,
 | **Center dot** | Decorative center cap |
 
 ### Hiding the Analog Clock
-The analog clock can be hidden in full mode (**Settings → Appearance**): the calendar dashboard then takes the full width of the Home view. The same toggles live in the titlebar **More menu** under *Expand clock / Hide clock / Hide calendar*, next to the side grips on the Home view edges. This affects the full-mode Home view only.
+The analog clock can be hidden in full mode (**Settings → Appearance**): the calendar dashboard then takes the full width of the Home view. The same toggles live in the titlebar **More menu** under *Expand digital clock / Hide analog clock / Hide calendar*, next to the side grips on the Home view edges. The analog clock and the calendar cannot be hidden at the same time: hiding one while the other is hidden brings it back. This affects the full-mode Home view only.
 
 ---
 
