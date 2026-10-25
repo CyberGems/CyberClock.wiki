@@ -91,6 +91,7 @@ CyberClock's settings live in a modal organized into eight tabs: **General**, **
 
 | Setting | Description |
 |---|---|
+| **Text Size** | Scales labels and text in the full window (Small, Normal, Large); clock digits stay fixed |
 | **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
 | **Brand Text** | Brand wordmark on the analog face |
 | **Automatic Monitor** | Full mode opens on the monitor where the mouse is (CyberLauncher style) |
