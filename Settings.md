@@ -19,12 +19,6 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | **Show / Hide Clock** | Global hotkey that toggles the clock (default Alt+Shift+C); click the field to record your own, clear it to disable |
 | **Mute all sounds** | Silence alarms, chimes and relax audio |
 
-### Other sections
-| Setting | Description |
-|---|---|
-| **Relaxation Volume** | Default volume for relax playback |
-| **Auto Scheduler** | Schedule automatic relax sessions (time, repeat, track, duration) |
-
 ---
 
 ## Time

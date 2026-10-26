@@ -30,7 +30,7 @@ CyberClock incluye un módulo de relajación con síntesis procedural de sonido 
 | Control | Acción |
 |---|---|
 | **Reproducir/Pausa** | Alterna la reproducción: una pausa real, el audio, el tiempo de sesión, la pauta de respiración y los consejos se congelan y reanudan exactamente donde se quedaron |
-| **Volumen** | Ajusta el volumen de relajación (Configuración → General → Volumen de Relajación) |
+| **Volumen** | Ajusta el volumen de relajación en vivo; es el volumen de la reproducción y de las sesiones programadas |
 | **Tarjetas de paisaje sonoro** | Haz clic en una tarjeta para reproducirla en solitario |
 | **Ctrl+Clic en una tarjeta** | Mezcla ese paisaje como capa sobre el que suena (Lluvia + Chimenea, Océano + Espacio Exterior…); las tarjetas en capas se resaltan |
 | **Flujo Zen (aleatorio)** | Reproducción aleatoria de las 6 pistas con un clic |
@@ -72,7 +72,7 @@ Si el audio del sistema está silenciado, la vista de Relajación muestra un ban
 
 ## Programador automático
 
-Programa la reproducción automática en **Configuración → General → Programador automático**:
+El panel colapsable **Programador automático** de la vista de Relajación programa sesiones de relajación automáticas. Colapsado, su cabecera muestra la próxima ejecución; al expandirlo, las tarjetas de pista se compactan sin cambiar la altura de la vista:
 
 | Opción | Descripción |
 |---|---|

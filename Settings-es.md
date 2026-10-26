@@ -19,12 +19,6 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | **Mostrar u ocultar el reloj** | Atajo global que alterna el reloj (predeterminado Alt+Shift+C); haz clic en el campo para grabar el tuyo, bórralo para desactivarlo |
 | **Silenciar todos los sonidos** | Silencia alarmas, campanadas y audio de relajación |
 
-### Otras secciones
-| Opción | Descripción |
-|---|---|
-| **Volumen de Relajación** | Volumen predeterminado para la reproducción de relajación |
-| **Programador automático** | Programa sesiones de relajación automáticas (hora, repetición, pista, duración) |
-
 ---
 
 ## Hora

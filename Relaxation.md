@@ -30,7 +30,7 @@ CyberClock includes a relaxation module with procedural ambient sound synthesis,
 | Control | Action |
 |---|---|
 | **Play/Pause** | Toggle playback — a true pause: audio, session timer, breathing pacer and tips freeze in place and resume exactly where they left off |
-| **Volume** | Adjust relax volume (Settings → General → Relax Volume) |
+| **Volume** | Adjust relax volume live; it is the volume used by playback and scheduled sessions |
 | **Soundscape cards** | Click a card to play it solo |
 | **Ctrl+Click a card** | Blend that soundscape as a layer over the playing one (Rain + Fireplace, Ocean + Space…) — layered cards get a highlight |
 | **Zen Flow (Shuffle)** | One-click shuffled playback through all 6 tracks |
@@ -72,7 +72,7 @@ If the system audio is muted, the Relax view shows a quiet banner with a one-cli
 
 ## Scheduler
 
-Schedule automatic playback in **Settings → General → Auto Scheduler**:
+The Relax view's collapsible **Auto Scheduler** panel schedules automatic relaxation sessions. Collapsed, its header shows the next run; expanding it squeezes the track cards instead of changing the view's height:
 
 | Setting | Description |
 |---|---|
