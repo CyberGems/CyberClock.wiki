@@ -162,6 +162,7 @@ A left click on the tray icon brings the clock forward. It never hides it. An un
 - Program files
 - Start Menu shortcuts
 - Auto-start entry
+- The remembered install folder (kept in the registry to restore on reinstall)
 
 ### What Is Kept
 - Settings (in `%APPDATA%\CyberClock`)

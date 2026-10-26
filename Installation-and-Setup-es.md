@@ -162,6 +162,7 @@ Un clic izquierdo en el icono de la bandeja trae el reloj delante. No lo oculta.
 - Archivos del programa
 - Accesos directos del Menú Inicio
 - Entrada de inicio automático
+- La carpeta de instalación recordada (guardada en el registro para restaurarla al reinstalar)
 
 ### Qué se conserva
 - La configuración (en `%APPDATA%\CyberClock`)
