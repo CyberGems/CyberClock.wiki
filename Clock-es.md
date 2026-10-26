@@ -54,7 +54,7 @@ Haz clic en el reloj o la fecha de la barra de título en el modo completo para 
 - **Línea de próxima alarma** cuando hay una alarma programada
 - **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica; haz clic para editar el nombre en **Configuración → Modo Full**, igual que en el reloj analógico
 
-Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver. Respeta el formato de hora, el acento del tema y el idioma activos.
+Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver. El estado también se recuerda entre reinicios: si cierras CyberClock con el reloj ampliado, el modo completo vuelve directamente a él. Respeta el formato de hora, el acento del tema y el idioma activos.
 
 ---
 

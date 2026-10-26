@@ -54,7 +54,7 @@ Click the titlebar clock or date in full mode to fill the whole screen with the 
 - **Next alarm line** when an upcoming alarm is configured
 - **Brand text** with the same letter glow sweep as the analog dial; click it to edit the name in **Settings → Full Mode**, just like the analog clock
 
-Return to the panel with **Esc**, the corner back-arrow button, or a click on the background; clicking the clock itself keeps it open. A **Mini Mode button** sits next to it, so you can shrink to mini without leaving the clock, and the expanded clock is still open when you come back. It follows the active time format, theme accent, and language.
+Return to the panel with **Esc**, the corner back-arrow button, or a click on the background; clicking the clock itself keeps it open. A **Mini Mode button** sits next to it, so you can shrink to mini without leaving the clock, and the expanded clock is still open when you come back. The state is also remembered across restarts: if you close CyberClock with the clock expanded, full mode opens back on it. It follows the active time format, theme accent, and language.
 
 ---
 
