@@ -18,7 +18,7 @@ You want to work in focused blocks and take real breaks.
 
 Tip: if you want the countdown visible while you work in another app, right click the tray icon and choose **New Timer**. It floats on top with its own window.
 
-Learn more: [Timer](Timer), [Floating tools](Mini-Mode#floating-timer-and-stopwatch)
+Learn more: [Timer](Timer), [Floating tools](Mini-Mode#floating-desktop-widgets-suite)
 
 ---
 
