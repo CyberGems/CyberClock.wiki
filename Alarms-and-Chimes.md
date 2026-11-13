@@ -71,18 +71,18 @@ A one-time alarm turns itself off after it rings. While it is ringing, full mode
 
 ## Voice Time Announcer (Talking Clock)
 
-CyberClock speaks the current time once through your speakers or headphones, using Windows speech (**Settings → Voice → Hourly announcements**).
+CyberClock speaks the current time once through your speakers or headphones, using Windows speech (**Settings → Time → Hourly announcements**).
 
 ### Features & Options
 | Setting | Description |
 |---|---|
-| **Enable Voice Announcement** | Turns on speech time announcements (intelligently deconflicts with standard hourly chimes) |
+| **Enable Voice Announcement** | Turns on spoken announcements and switches off hourly chimes |
 | **Interval** | Every hour (:00), Every 30 minutes (:00, :30), or Every 15 minutes (:00, :15, :30, :45) |
 | **Voice** | Choose System Default, Female Voice, Male Voice, or pick any specific installed Windows voice |
 | **Add voices…** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
 | **Refresh List** | Re-scans and updates the voices dropdown immediately without restarting the app |
 | **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Military / 24h** (*"Current time: 23 15 hours"* / *"Hora actual: 23 15 horas"*), or **Concise** (*"10:15"*) |
-| **Soft chime before speaking** | Plays a gentle chime right before speaking for a pleasant station or sci-fi broadcast cue |
+| **Soft chime before speaking** | Plays a short cue at 70% of the voice volume, then gives it a brief pause before speech |
 | **Silence during this schedule** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |
-| **Read alarms aloud** | Speaks the alarm name and message when it rings (**Settings → Voice → Alarm voices**, off by default); each alarm can override it from its editor |
-| **Voice Volume** and **Test** | Adjust voice volume independently and test the configured announcer in real time |
+| **Read alarms aloud** | Speaks the alarm name and message when it rings (**Settings → Alarms → Alarm voices**, off by default); each alarm can override it from its editor |
+| **Voice Volume** and **Test** | In **Voice**, choose the voice and style, adjust voice volume and test the announcer |

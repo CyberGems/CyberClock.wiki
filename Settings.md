@@ -95,7 +95,7 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Clock Format** | Time format (12H/24H) and seconds for the mini bar, independent of the full window's digital clock |
 | **Design Mode** | 20 unique skins |
 | **Layout** | Slim (1 Row) or Compact (2 Rows). The bar grows to fit the time and date |
-| **Floating Tools** | New Timer, New Stopwatch, New Calendar, New Analog Clock, and New Relax inherit the selected skin, tint, language, and zoom |
+| **Floating Tools** | New Timer, New Stopwatch, New Calendar, New Analog Clock, and the Relax widget inherit the selected skin, tint, language, and zoom |
 | **Zoom** | 0.5x to 4x |
 | **Transparency** | Background and content opacity |
 | **Always on Top** | Float above other windows |

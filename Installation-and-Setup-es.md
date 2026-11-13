@@ -133,7 +133,7 @@ Un clic izquierdo en el icono de la bandeja trae el reloj delante. No lo oculta.
 | **Nuevo Cronómetro** | Abre un cronómetro flotante |
 | **Nuevo Calendario** | Abre un calendario flotante |
 | **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
-| **Nueva Relajación** | Abre una sesión de relajación flotante |
+| **Abrir widget de Relax** | Abre el widget cuando está cerrado |
 | **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
 | **Configuración...** | Abre la configuración |
 | **Zoom** | Zoom del reloj mini, en su propio grupo |

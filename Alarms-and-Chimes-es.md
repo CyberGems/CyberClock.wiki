@@ -71,18 +71,18 @@ Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo c
 
 ## Locutor de hora por voz (Reloj Parlante)
 
-CyberClock dice la hora una sola vez por tus altavoces o auriculares, con la voz de Windows (**Configuración → Voz → Locución de hora**).
+CyberClock dice la hora una sola vez por tus altavoces o auriculares, con la voz de Windows (**Configuración → Hora → Locución de hora**).
 
 ### Funciones y opciones
 | Opción | Descripción |
 |---|---|
-| **Activar locución de hora** | Enciende los anuncios de hora por voz (coordina inteligentemente con las campanadas horarias estándar) |
+| **Activar locución de hora** | Activa la locución de hora y desactiva las campanadas horarias |
 | **Intervalo** | Cada hora (:00), Cada 30 minutos (:00, :30) o Cada 15 minutos (:00, :15, :30, :45) |
 | **Voz** | Elige Predeterminada del sistema, Voz femenina o Voz masculina, o selecciona cualquier voz específica de Windows instalada |
 | **Agregar voces…** | Acceso directo a la configuración de voces de Windows para descargar paquetes de voz en español, inglés u otros idiomas |
 | **Actualizar lista** | Vuelve a escanear y actualiza el desplegable de voces al instante sin reiniciar la app |
 | **Estilo de locución** | **Natural** (*«Son las 11:15 de la noche»*), **Militar / 24h** (*«Hora actual: 23 15 horas»*) o **Conciso** (*«11:15»*) |
-| **Timbre suave antes de hablar** | Reproduce una campanada suave justo antes de hablar, como una cortesía de estación o transmisión de ciencia ficción |
+| **Timbre suave antes de hablar** | Reproduce un timbre al 70 % del volumen de la voz y deja una pausa breve antes de hablar |
 | **Silenciar en este horario** | Define una ventana de silencio donde se suspenden los anuncios de voz (p. ej. de 22:00 a 07:00) |
-| **Leer las alarmas en voz alta** | Dice el nombre y el mensaje de la alarma al sonar (**Configuración → Voz → Voz en alarmas**, apagado por defecto); cada alarma puede anularlo desde su editor |
-| **Volumen de la voz y Probar** | Ajusta el volumen de la voz de forma independiente y prueba el locutor configurado en tiempo real |
+| **Leer las alarmas en voz alta** | Dice el nombre y el mensaje de la alarma al sonar (**Configuración → Alarmas → Voz en alarmas**, apagado por defecto); cada alarma puede anularlo desde su editor |
+| **Volumen de la voz y Probar** | En **Voz**, elige la voz y el estilo, ajusta su volumen y prueba la locución |

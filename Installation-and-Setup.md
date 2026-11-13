@@ -133,7 +133,7 @@ A left click on the tray icon brings the clock forward. It never hides it. An un
 | **New Stopwatch** | Open a floating stopwatch |
 | **New Calendar** | Open a floating calendar |
 | **New Analog Clock** | Open a floating analog clock |
-| **New Relax** | Open a floating relaxation session |
+| **Open Relax widget** | Opens the widget when it is closed |
 | **New Alarm** | Open the alarm designer in Full Mode |
 | **Settings...** | Open settings |
 | **Zoom** | Mini clock zoom, in its own group |

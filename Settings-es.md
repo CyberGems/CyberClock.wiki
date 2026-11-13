@@ -95,7 +95,7 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Formato del reloj** | Formato de hora (12H/24H) y segundos de la barra mini, independiente del reloj digital de la ventana completa |
 | **Modo de Diseño** | 20 skins únicas |
 | **Disposición** | Slim (1 Fila) o Compacto (2 Filas). La barra crece para caber la hora y la fecha |
-| **Herramientas flotantes** | Nuevo Temporizador, Nuevo Cronómetro, Nuevo Calendario, Nuevo Reloj Análogo y Nueva Relajación heredan la skin, el tinte, el idioma y el zoom seleccionados |
+| **Herramientas flotantes** | Nuevo Temporizador, Nuevo Cronómetro, Nuevo Calendario, Nuevo Reloj Análogo y el widget de Relax heredan la skin, el tinte, el idioma y el zoom seleccionados |
 | **Zoom** | De 0.5x a 4x |
 | **Transparencia** | Opacidad del fondo y del contenido |
 | **Siempre Visible** | Flota sobre otras ventanas |

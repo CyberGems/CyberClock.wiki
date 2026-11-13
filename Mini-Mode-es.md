@@ -15,7 +15,7 @@ El Modo Mini ofrece:
 - 20 skins visuales únicas
 - Selector con galería visual de skins, diseño distintivo y modos de vista previa en 1 fila y 2 filas
 - Ventana emergente nativa con visualización de notas del calendario y alarmas activas, con creación, edición y eliminación de notas directamente en el escritorio
-- Formato del reloj (12H/24H) y Mostrar Segundos para la barra mini, en Configuración o el menú contextual
+- Formato del reloj (12H/24H), **Mostrar Segundos** y **Activar Animaciones**. Segundos y animaciones vienen activados. El LED marca los segundos y las skins reducen el trabajo en reposo
 - Zoom individual por widget (0.5×–4×) para escalar cada herramienta flotante por separado
 - Ocultación automática en pantalla completa multi-monitor durante juegos o aplicaciones inmersivas
 - Controles de transparencia
@@ -60,7 +60,7 @@ El Modo Mini ofrece 20 skins únicas:
 | **Nebulosa Profunda** | Aura galáctica violeta y magenta |
 | **Terminal Esmeralda** | Terminal CRT retro de fósforo verde |
 | **Cyber Rubí** | Interfaz cyber de láser carmesí intenso |
-| **Aurora Solar** | Degradado luminoso ámbar dorado de fulguración solar |
+| **Esfera de Cobre** | Esfera en tonos cobrizos |
 
 ---
 
@@ -70,7 +70,7 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 
 - **Nuevo Temporizador**, **Nuevo Cronómetro**, **Nuevo Calendario** y **Nuevo Reloj Análogo**: cada uno abre su propia ventana de escritorio.
 - **Nueva Alarma**: abre el diseñador de alarmas en Modo Completo. El mismo ítem está en el menú de cada widget.
-- **Nueva Relajación**: abre una sesión de relajación flotante. Su menú puede abrir la Relajación completa.
+- **Abrir widget de Relax** abre los controles de la sesión compartida.
 - **Controles flotantes**: botón rápido ⋮ Más con avisos en pantalla y paneles de acción contextuales. Los avisos se pueden apagar en Configuración → General → Comportamiento.
 - **Bloqueo de posición independiente**: bloquea o desbloquea las posiciones de cada widget abierto de forma individual sin bloquear los demás.
 - **Persistencia entre reinicios**: los widgets flotantes abiertos se recuerdan y se restauran con precisión en sus posiciones exactas de pantalla tras los reinicios.
@@ -122,7 +122,7 @@ Haz clic derecho en el reloj mini. El menú abre con **Modo Mini · CyberClock**
 | **Nuevo Cronómetro** | Abre un cronómetro flotante |
 | **Nuevo Calendario** | Abre un calendario flotante |
 | **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
-| **Nueva Relajación** | Abre una sesión de relajación flotante |
+| **Abrir widget de Relax** | Abre el widget cuando está cerrado |
 | **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
 | **Configuración** | Abre la configuración |
 | **Acerca de...** | Abre la ventana Acerca de |

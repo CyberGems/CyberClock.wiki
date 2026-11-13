@@ -15,7 +15,7 @@ Mini Mode provides:
 - 20 unique visual skins
 - Visual skin gallery picker with signature styling and dual 1-row / 2-row preview modes
 - Native popover window displaying calendar notes and active alarms, with inline note creation, editing, and deletion
-- Clock format (12H/24H) and Show Seconds for the mini bar, in Settings or the context menu
+- Clock format (12H/24H), **Show Seconds** and **Enable Animations**. Seconds and animations are on by default. The LED marks the seconds and the skins do less work at idle
 - Individual per-widget zoom controls (0.5×–4×)
 - Multi-monitor fullscreen auto-hide during games or immersive apps
 - Transparency controls
@@ -60,7 +60,7 @@ Mini Mode offers 20 unique skins:
 | **Deep Nebula** | Violet and magenta galactic aura |
 | **Emerald Terminal** | Retro phosphorus green CRT terminal |
 | **Cyber Ruby** | Intense crimson laser cyber interface |
-| **Solar Aurora** | Luminous solar-flare golden amber gradient |
+| **Copper Dial** | Copper-toned dial treatment |
 
 ---
 
@@ -70,7 +70,7 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 
 - **New Timer**, **New Stopwatch**, **New Calendar**, and **New Analog Clock**: each opens its own desktop window.
 - **New Alarm**: opens the alarm designer in Full Mode. The same item is on every widget menu.
-- **New Relax**: opens a floating relaxation session. Its menu can open full Relax.
+- **Open Relax widget** opens the shared session controls.
 - **Floating Controls**: Quick ⋮ More button with on-screen ticker tips and contextual action panels. The ticker can be turned off in Settings → General → Behavior.
 - **Independent Position Locking**: Lock or unlock positions individually for any open widget without locking others.
 - **Persistence Across Restarts**: Open floating widgets are remembered and accurately restored to their exact screen positions across reboots.
@@ -122,7 +122,7 @@ Right-click the mini clock. The menu opens with **Mini Mode · CyberClock**:
 | **New Stopwatch** | Open a floating stopwatch |
 | **New Calendar** | Open a floating calendar |
 | **New Analog Clock** | Open a floating analog clock |
-| **New Relax** | Open a floating relaxation session |
+| **Open Relax widget** | Opens the widget when it is closed |
 | **New Alarm** | Open the alarm designer in Full Mode |
 | **Settings** | Open settings |
 | **About...** | Open the About window |

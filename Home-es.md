@@ -24,7 +24,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 | **Temporizador** | Cuenta regresiva en el modo completo con 9 preajustes, más temporizadores flotantes persistentes de varias ranuras con skins independientes |
 | **Cronómetro** | Medición de precisión, registro de vueltas, delta frente al promedio, exportación al portapapeles y cronómetros flotantes persistentes |
 | **Herramientas flotantes** | Widgets de temporizador, cronómetro, calendario, reloj analógico y relajación independientes que se recuerdan entre reinicios |
-| **Relajación** | 6 paisajes sonoros ambientales, mezcla en capas, pausa real, pautas de respiración y un widget de sesión flotante con 10 diseños |
+| **Relajación** | 6 paisajes sonoros grabados, mezclas con nombre y volúmenes por capa, y un widget de control con 10 diseños |
 | **Modo Mini** | Barra de reloj compacta siempre visible con 20 skins, galería visual de skins y zoom |
 | **Alarmas** | Vista Alarmas: una vez, todos los días, entre semana, fines de semana o días seleccionados, con veinte sonidos sintetizados, más campanadas de cuarto, media y hora en punto |
 | **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
@@ -50,7 +50,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 - [Calendario](Calendar): vista mensual, notas por día, estadísticas, fase lunar
 - [Temporizador](Timer): cuenta regresiva en el modo completo, temporizador flotante, preajustes, estado de advertencia
 - [Cronómetro](Stopwatch): cronómetro en el modo completo y flotante, vueltas, estadísticas, exportación al portapapeles
-- [Relajación](Relaxation): sonidos ambientales, mezcla, respiración, programador
+- [Relax](Relaxation-es). Paisajes sonoros, mezclas guardadas, controles del widget y programador
 - [Alarmas y campanadas](Alarms-and-Chimes): campanadas, ventana de horario, alarmas personalizadas
 
 ### Modos y personalización

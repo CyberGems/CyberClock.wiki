@@ -40,11 +40,11 @@ Más información: [Modo Mini](Mini-Mode)
 
 Quieres relajarte, leer o dormirte con un sonido ambiental tranquilo.
 
-1. Abre la vista **Relajación**.
-2. Prueba **Lluvia** y luego haz Ctrl+Clic en **Chimenea** para mezclar ambas capas.
+1. Abre **Relax**.
+2. Pulsa **Lluvia** y luego el **+** de **Chimenea** para añadirla a la mezcla.
 3. Pon el temporizador de Parada Automática a **30m** para que el audio se desvanezca suavemente solo.
 
-Consejo: prueba el círculo de respiración con **Caja (4-4-4-4)** un par de minutos: inhala, mantén, exhala, mantén.
+Guarda la combinación en **Mezclas guardadas** para recuperar las mismas capas y volúmenes desde Relax o su widget.
 
 Más información: [Relajación](Relaxation)
 

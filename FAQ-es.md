@@ -76,8 +76,8 @@ Mejor vuelta, peor vuelta, promedio de vuelta y delta frente al promedio.
 ### ¿Qué paisajes sonoros hay disponibles?
 Noche, Bosque, Espacio Exterior, Océano, Lluvia y Chimenea.
 
-### ¿Qué pautas de respiración se admiten?
-Respiración en caja (4-4-4-4) y respiración 4-7-8.
+### ¿Puedo guardar varias mezclas?
+Sí. En **Mezclas guardadas** puedes ponerles nombre y guardar sus capas y volúmenes. Usa el icono de lista en Relax o su widget.
 
 ### ¿Los sonidos están predgrabados?
 No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y con variación infinita.

@@ -76,8 +76,8 @@ Best lap, worst lap, average lap, and delta vs average.
 ### What soundscapes are available?
 Night, Forest, Outer Space, Ocean, Rain, and Fireplace.
 
-### What breathing patterns are supported?
-Box Breathing (4-4-4-4) and 4-7-8 Breathing.
+### Can I save several mixes?
+Yes. **Saved mixes** stores named combinations of soundscapes and their layer volumes. Use the list icon in Relax or its widget.
 
 ### Are the sounds pre-recorded?
 No. Sounds are procedurally synthesized using the Web Audio API, no loops, infinite variation.

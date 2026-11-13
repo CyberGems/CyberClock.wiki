@@ -41,10 +41,10 @@ Learn more: [Mini Mode](Mini-Mode)
 You want to relax, read, or fall asleep with calm background sound.
 
 1. Open the **Relax** view.
-2. Try **Rain**, then Ctrl+Click **Fireplace** to blend both layers together.
+2. Click **Rain**, then use **+** on **Fireplace** to add it to the mix.
 3. Set the auto-stop timer to **30m** so the audio fades out gently by itself.
 
-Tip: try the breathing circle with **Box (4-4-4-4)** for a couple of minutes: inhale, hold, exhale, hold.
+Save the combination in **Saved mixes** to recall the same layers and volumes from Relax or its widget.
 
 Learn more: [Relaxation](Relaxation)
 
