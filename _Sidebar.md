@@ -1,6 +1,35 @@
 ## CyberClock Wiki
 
-**English** · [Español](Home-es)
+[English](Home) · [Español](Home-es)
+
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+**Empieza aquí**
+- [¿Cómo se usa CyberClock?](How-Do-You-Use-es)
+
+**Funciones principales**
+- [Reloj](Clock-es)
+- [Calendario](Calendar-es)
+- [Temporizador](Timer-es)
+- [Cronómetro](Stopwatch-es)
+- [Relax](Relaxation-es)
+- [Alarmas y campanadas](Alarms-and-Chimes-es)
+
+**Modos y personalización**
+- [Modo Mini](Mini-Mode-es)
+- [Temas](Themes-es)
+
+**Configuración**
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
+- [Preguntas frecuentes](FAQ-es)
+</details>
 
 ### [Home](Home)
 
