@@ -5,7 +5,6 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberClock?](How-Do-You-Use-es)
 
 **Funciones principales**
@@ -31,7 +30,6 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberClock?](How-Do-You-Use)
 
 **Core Features**
