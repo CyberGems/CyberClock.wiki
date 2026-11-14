@@ -105,7 +105,7 @@ CyberClock can launch automatically when you sign in:
 
 ### How It Works
 1. CyberClock checks GitHub Releases on startup
-2. When an update is available, a notification appears
+2. When an update is available, Mini Mode shows localized **View & Update** and **Dismiss** actions in its popover. Full Mode anchors the notice in the lower-right corner
 3. Download with progress indicator
 4. Installer launches when complete
 

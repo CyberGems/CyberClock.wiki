@@ -24,6 +24,12 @@ Mini Mode provides:
 
 ---
 
+## Memory use
+
+Mini Mode opens the calendar and alarm popover, context menu, system tray menu, and About window when needed. Their memory is released after dismissal. The hidden Full Mode window can also be released when idle. It loads in the background for scheduled Relax sessions or while the Relax widget needs it. Alarms and spoken time announcements continue in Mini Mode.
+
+---
+
 ## Activating Mini Mode
 
 ### Methods

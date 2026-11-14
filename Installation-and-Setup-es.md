@@ -105,7 +105,7 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 
 ### Cómo funcionan
 1. CyberClock comprueba GitHub Releases al iniciar
-2. Cuando hay una actualización disponible, aparece una notificación
+2. Cuando hay una actualización disponible, el panel del Modo Mini muestra las acciones localizadas **Ver y actualizar** y **Descartar**. En Modo Completo, el aviso queda anclado en la esquina inferior derecha
 3. Descarga con indicador de progreso
 4. El instalador se lanza al completarse
 

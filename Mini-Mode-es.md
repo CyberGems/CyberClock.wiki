@@ -24,6 +24,12 @@ El Modo Mini ofrece:
 
 ---
 
+## Uso de memoria
+
+El Modo Mini abre bajo demanda el panel de calendario y alarmas, el menú contextual, el menú de la bandeja y la ventana Acerca de CyberClock. Al cerrarlos, libera su memoria. La ventana oculta del Modo Completo también se libera cuando queda inactiva y vuelve a cargarse en segundo plano para las sesiones programadas de Relax o cuando el widget de Relax la necesita. Las alarmas y la locución de hora siguen funcionando en Modo Mini.
+
+---
+
 ## Activar el Modo Mini
 
 ### Métodos
