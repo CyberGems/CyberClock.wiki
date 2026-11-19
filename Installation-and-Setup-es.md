@@ -117,28 +117,7 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 
 ## Bandeja del sistema
 
-### Funciones de la bandeja
-- Minimizar a la bandeja
-- Menú emergente HTML personalizado
-- Acceso rápido a todos los módulos
-
-### Menú de la bandeja
-Un clic izquierdo en el icono de la bandeja trae el reloj delante. No lo oculta. Un Modo Mini sin Bloquear Posición que esté en otro monitor se acerca a ese icono. El clic derecho abre el menú:
-| Acción | Descripción |
-|---|---|
-| **En pantalla · Modo Completo** (o Modo Mini, u Oculto) | Solo información. Dice si el reloj está en pantalla y en qué modo |
-| **Modo Completo** y **Modo Mini** | Los dos siguen en la lista. El actual queda marcado. Elegir el otro cambia de modo |
-| **Ocultar Reloj / Mostrar Reloj** | Oculta o muestra el reloj. El mismo atajo que Alt+Shift+C |
-| **Nuevo Temporizador** | Abre un temporizador flotante |
-| **Nuevo Cronómetro** | Abre un cronómetro flotante |
-| **Nuevo Calendario** | Abre un calendario flotante |
-| **Nuevo Reloj Análogo** | Abre un reloj analógico flotante |
-| **Abrir widget de Relax** | Abre el widget cuando está cerrado |
-| **Nueva Alarma** | Abre el diseñador de alarmas en Modo Completo |
-| **Configuración...** | Abre la configuración |
-| **Zoom** | Zoom del reloj mini, en su propio grupo |
-| **Clic a través** | Los clics atraviesan el reloj mini y los widgets flotantes |
-| **Salir** | Cierra CyberClock |
+Consulta [Bandeja del sistema](System-Tray-es) para el comportamiento del icono, el menú completo y cada uno de sus submenús.
 
 ---
 

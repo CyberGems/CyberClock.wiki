@@ -117,28 +117,7 @@ CyberClock can launch automatically when you sign in:
 
 ## System Tray
 
-### Tray Features
-- Minimize to tray
-- Custom HTML popup menu
-- Quick access to all modules
-
-### Tray Menu
-A left click on the tray icon brings the clock forward. It never hides it. An unlocked Mini Mode clock that is on another monitor moves next to that icon. Right-click the icon for the menu:
-| Action | Description |
-|---|---|
-| **On screen · Full Mode** (or Mini Mode, or Hidden) | Status only. It says whether the clock is on screen and which mode it is in |
-| **Full Mode** and **Mini Mode** | Both stay listed. The current one is marked. Choosing the other switches mode |
-| **Hide Clock / Show Clock** | Hides or shows the clock. The same shortcut as Alt+Shift+C |
-| **New Timer** | Open a floating timer |
-| **New Stopwatch** | Open a floating stopwatch |
-| **New Calendar** | Open a floating calendar |
-| **New Analog Clock** | Open a floating analog clock |
-| **Open Relax widget** | Opens the widget when it is closed |
-| **New Alarm** | Open the alarm designer in Full Mode |
-| **Settings...** | Open settings |
-| **Zoom** | Mini clock zoom, in its own group |
-| **Click-through** | Mouse clicks pass through the mini clock and floating widgets |
-| **Exit** | Close CyberClock |
+See [System Tray](System-Tray) for the tray icon behaviour, the full menu and each of its submenus.
 
 ---
 

@@ -21,6 +21,7 @@
 
 **Configuración**
 - [Configuración](Settings-es)
+- [Bandeja del sistema](System-Tray-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
@@ -46,6 +47,7 @@
 
 **Configuration**
 - [Settings](Settings)
+- [System Tray](System-Tray)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
 
