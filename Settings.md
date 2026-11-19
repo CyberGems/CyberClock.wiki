@@ -109,16 +109,10 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 
 ## Backup & Data
 
+Export, import, automatic backups, retention and restore are documented in [Backup](Backup).
+
 | Setting | Description |
 |---|---|
-| **Backups** | Export or restore all alarms, notes, timers and preferences in standard JSON format |
-| **Export backup** | Create a downloadable JSON file with all current configuration and notes |
-| **Import backup** | Restore settings and notes from a previous JSON backup file (replaces your current settings) |
-| **Automatic Backups** | A rotating snapshot of your settings is taken on every launch (3 by default), and a safety snapshot before every import or restore |
-| **Keep** | How many automatic backups to keep: 3, 5 or 10 (oldest are pruned) |
-| **Destination folder** | Automatic backups live in the app data folder by default; pick any folder and reset back anytime |
-| **Back up now** | Create an automatic backup on demand |
-| **Restore** | Replace the current settings with a listed automatic backup; a safety snapshot is taken first, so a restore can be undone |
 | **Local Storage** | CyberClock stores all settings and custom sounds locally on your computer with no cloud syncing |
 | **Application data folder** | Open folder shortcut to local settings files, backups, and custom sound assets |
 | **Factory Reset** | Restore all application settings, theme and preferences to default factory values |

@@ -109,16 +109,10 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 
 ## Respaldo y Datos
 
+La exportación, la importación, las copias automáticas, la retención y la restauración están documentadas en [Copias de seguridad](Backup-es).
+
 | Opción | Descripción |
 |---|---|
-| **Copias de Seguridad** | Exporta o restaura todas tus alarmas, notas, temporizadores y preferencias en formato JSON estándar |
-| **Exportar copia de seguridad** | Genera un archivo JSON descargable con toda la configuración y notas actuales |
-| **Importar copia de seguridad** | Restaura ajustes y notas desde un archivo de copia JSON previo (reemplaza tu configuración actual) |
-| **Copias de Seguridad Automáticas** | Se toma una instantánea rotatoria de tus ajustes en cada inicio (3 por defecto) y una instantánea de seguridad antes de cada importación o restauración |
-| **Conservar** | Cuántas copias automáticas conservar: 3, 5 o 10 (las más antiguas se eliminan) |
-| **Carpeta de destino** | Las copias automáticas viven en la carpeta de datos de la app por defecto; elige cualquier carpeta y restablécela cuando quieras |
-| **Crear copia ahora** | Crea una copia automática bajo demanda |
-| **Restaurar** | Reemplaza los ajustes actuales con una copia automática de la lista; antes se toma una instantánea de seguridad, así que la restauración puede deshacerse |
 | **Almacenamiento Local** | CyberClock almacena toda la configuración y los sonidos personalizados localmente en tu equipo, sin sincronización en la nube |
 | **Carpeta de datos de la aplicación** | Acceso directo (botón **Abrir carpeta**) a los archivos de configuración local, copias y sonidos personalizados |
 | **Restablecer Ajustes** | Restaura toda la aplicación, el tema y las preferencias a sus valores de fábrica (botón **Restablecer a valores de fábrica**) |
