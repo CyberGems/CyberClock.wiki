@@ -14,7 +14,7 @@ Referencia completa de todos los atajos de teclado de CyberClock.
 
 - Funciona en todo el sistema, incluso cuando el reloj está oculto en la bandeja.
 - Cámbialo en **Configuración › General › Mostrar u ocultar el reloj**: haz clic en el campo y presiona tu propia combinación (las teclas solas se ignoran para que la escritura nunca sea secuestrada).
-- Borra el campo con Retroceso, el botón **X**, o déjalo vacío para desactivar el atajo por completo.
+- Borra el campo con Retroceso, el botón **X**, o déjalo vacío para desactivar el atajo por completo; el botón de flecha circular restaura la combinación predeterminada.
 - Si la combinación no es válida o ya está ocupada por otra app, CyberClock la rechaza y conserva la anterior.
 
 ---
@@ -24,8 +24,7 @@ Referencia completa de todos los atajos de teclado de CyberClock.
 | Atajo | Acción |
 |---|---|
 | **Espacio** (vista Relajación) | Reproduce o pausa el paisaje sonoro |
-| **Intro** o **Espacio** | Abre el día del calendario enfocado |
-| **Ctrl+Intro** (editor de notas) | Guarda la nota del día abierta |
+| **Intro** (editor de notas) | Guarda la nota del día abierta; **Mayús+Intro** inserta un salto de línea |
 | **Escape** | Cierra el panel de Configuración, los diálogos y los editores |
 
 ---

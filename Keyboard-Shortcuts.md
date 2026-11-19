@@ -14,7 +14,7 @@ Complete reference for all CyberClock keyboard shortcuts.
 
 - Works system-wide, even when the clock is hidden to the tray.
 - Change it in **Settings › General › Show / Hide Clock**: click the field and press your own combination (bare keys are ignored so typing is never hijacked).
-- Clear the field with Backspace, the **X** button, or leave it empty to disable the hotkey entirely.
+- Clear the field with Backspace, the **X** button, or leave it empty to disable the hotkey entirely; the circular-arrow button restores the default combination.
 - If the combination is invalid or already taken by another app, CyberClock rejects it and keeps the previous one.
 
 ---
@@ -24,8 +24,7 @@ Complete reference for all CyberClock keyboard shortcuts.
 | Shortcut | Action |
 |---|---|
 | **Space** (Relax view) | Play / pause the soundscape |
-| **Enter** or **Space** | Open the focused calendar day |
-| **Ctrl+Enter** (note editor) | Save the open day note |
+| **Enter** (note editor) | Save the open day note; **Shift+Enter** inserts a line break |
 | **Escape** | Close the settings panel, dialogs and editors |
 
 ---
