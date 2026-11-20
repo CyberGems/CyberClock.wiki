@@ -28,7 +28,11 @@ CyberClock ofrece visualización de hora analógica y digital con animaciones su
 | **Punto central** | Tapa decorativa del centro |
 
 ### Ocultar el reloj analógico
-El reloj analógico puede ocultarse en el modo completo (**Configuración → Modo Full**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio. Los mismos interruptores están en el menú **Más opciones** de la barra de título, bajo *Ampliar reloj digital / Ocultar reloj análogo / Ocultar calendario*, junto a los grip laterales de la vista Inicio. El reloj análogo y el calendario no pueden ocultarse a la vez: ocultar uno cuando el otro está oculto lo vuelve a mostrar. Esto afecta solo a la vista Inicio del modo completo.
+El reloj analógico puede ocultarse en el modo completo (**Configuración → Modo Full**): el panel del calendario ocupa entonces todo el ancho de la vista Inicio.
+
+- Los mismos interruptores están en el menú **Más opciones** de la barra de título, bajo *Ampliar reloj digital / Ocultar reloj análogo / Ocultar calendario*, junto a los grip laterales de la vista Inicio.
+- El reloj análogo y el calendario no pueden ocultarse a la vez: ocultar uno cuando el otro está oculto lo vuelve a mostrar.
+- Esto afecta solo a la vista Inicio del modo completo.
 
 ---
 
@@ -54,7 +58,11 @@ Haz clic en el reloj o la fecha de la barra de título en el modo completo para 
 - **Línea de próxima alarma** cuando hay una alarma programada
 - **Texto de la marca** con el mismo barrido de brillo por letras que la esfera analógica; haz clic para editar el nombre en **Configuración → Modo Full**, igual que en el reloj analógico
 
-Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto. Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver. El estado también se recuerda entre reinicios: si cierras CyberClock con el reloj ampliado, el modo completo vuelve directamente a él. Respeta el formato de hora, el acento del tema y el idioma activos.
+Vuelve al panel con **Esc**, el botón de flecha de la esquina o un clic en el fondo; hacer clic sobre el reloj mismo lo mantiene abierto.
+
+- Un **botón de Modo Mini** se sitúa a su lado, así puedes pasar al mini sin salir del reloj, y el reloj ampliado sigue abierto al volver.
+- El estado se recuerda entre reinicios: si cierras CyberClock con el reloj ampliado, el modo completo vuelve directamente a él.
+- Respeta el formato de hora, el acento del tema y el idioma activos.
 
 ---
 
