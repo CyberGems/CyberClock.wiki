@@ -23,6 +23,12 @@ Referencia completa de todos los atajos de teclado de CyberClock.
 
 | Atajo | Acción |
 |---|---|
+| **F1** | Abre Acerca de CyberClock |
+| **Ctrl+,** | Abre o cierra Configuración |
+| **Alt+M** | Abre el menú Más de la barra de título |
+| **Alt+C** | Cambia al Modo Mini |
+| **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar, ocultar en la bandeja o cambiar al Modo Mini |
+| **Win+Abajo** | Minimiza la ventana (gesto de Windows) |
 | **Espacio** (vista Relajación) | Reproduce o pausa el paisaje sonoro |
 | **Intro** (editor de notas) | Guarda la nota del día abierta; **Mayús+Intro** inserta un salto de línea |
 | **Escape** | Cierra el panel de Configuración, los diálogos y los editores |

@@ -23,6 +23,12 @@ Complete reference for all CyberClock keyboard shortcuts.
 
 | Shortcut | Action |
 |---|---|
+| **F1** | Open About CyberClock |
+| **Ctrl+,** | Open or close Settings |
+| **Alt+M** | Open the title-bar More menu |
+| **Alt+C** | Switch to Mini Mode |
+| **Alt+F4** | Close the app, even when the X is set to minimize, hide to the tray or switch to Mini Mode |
+| **Win+Down** | Minimize the window (Windows gesture) |
 | **Space** (Relax view) | Play / pause the soundscape |
 | **Enter** (note editor) | Save the open day note; **Shift+Enter** inserts a line break |
 | **Escape** | Close the settings panel, dialogs and editors |
