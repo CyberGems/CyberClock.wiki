@@ -12,7 +12,7 @@ CyberClock sigue funcionando desde el área de notificación. El icono de la ban
 - **Clic derecho**: abre el menú de la bandeja.
 - Un reloj en Modo Mini desbloqueado que esté en otro monitor se mueve junto al icono cuando lo traes al frente.
 
-La cabecera del menú muestra el logo de CyberClock, el nombre de la app y la versión instalada. Al hacer clic en la cabecera se abre **Acerca de CyberClock**. Cuando hay una versión disponible, aparece un pequeño LED junto a la versión y la información emergente de la cabecera cambia al aviso de actualización.
+La cabecera del menú muestra el logo de CyberClock, el nombre de la app y la versión instalada. Al hacer clic en la cabecera se abre **Acerca de CyberClock**. Cuando hay una actualización pendiente, haz clic en el pequeño LED junto a la versión para abrir el aviso flotante en **Modo Completo**.
 
 ---
 

@@ -101,17 +101,20 @@ CyberClock puede iniciarse automáticamente al iniciar sesión:
 
 ---
 
-## Actualizaciones automáticas
+## Avisos de actualización
 
 ### Cómo funcionan
-1. CyberClock comprueba GitHub Releases al iniciar
-2. Cuando hay una actualización disponible, el panel del Modo Mini muestra las acciones localizadas **Ver y actualizar** y **Descartar**. En Modo Completo, el aviso queda anclado en la esquina inferior derecha
-3. Descarga con indicador de progreso
-4. El instalador se lanza al completarse
+
+Con **Avisos de actualización** activado, CyberClock consulta GitHub Releases al iniciar. En **Modo Mini**, selecciona **Abrir aviso de actualización** en el recordatorio para abrir el aviso en **Modo Completo**. El aviso muestra una vista previa de las notas de la versión en los tres pasos.
+
+1. En el aviso de actualización disponible, elige **Ver en GitHub**, **Omitir versión**, **Más tarde** o **Actualizar ahora**. La edición portable ofrece **Descargar ZIP portable**.
+2. Consulta el progreso, elige **Descargar en segundo plano** o selecciona **Cancelar descarga**.
+3. Cuando la descarga esté lista, elige **Más tarde** o **Reiniciar para actualizar**.
 
 ### Actualización manual
-1. Ve a **Configuración** → Acerca de… → **Buscar actualizaciones**
-2. O bien: descarga el instalador más reciente desde releases
+
+1. Abre **Acerca de CyberClock** y elige **Buscar ahora**, o selecciona **Buscar actualizaciones...** en el menú de la bandeja. Acerca de muestra el resultado y abre el aviso cuando hay una actualización disponible.
+2. También puedes descargar un instalador desde [GitHub Releases](https://github.com/CyberGems/CyberClock/releases/latest).
 
 ---
 

@@ -65,7 +65,7 @@ The full per-app statement, including the list of automatic connections and how 
 ### Configuration
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start, auto-update
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start, update notifications
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

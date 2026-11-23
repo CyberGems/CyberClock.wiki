@@ -101,17 +101,20 @@ CyberClock can launch automatically when you sign in:
 
 ---
 
-## Auto-Update
+## Update Notifications
 
 ### How It Works
-1. CyberClock checks GitHub Releases on startup
-2. When an update is available, Mini Mode shows localized **View & Update** and **Dismiss** actions in its popover. Full Mode anchors the notice in the lower-right corner
-3. Download with progress indicator
-4. Installer launches when complete
+
+When **Update notifications** is enabled, CyberClock checks GitHub Releases at startup. In **Mini Mode**, select **Open update notice** in the reminder to open the notice in **Full Mode**. The notice previews the release notes in all three steps.
+
+1. In the available update notice, choose **View on GitHub**, **Skip version**, **Later**, or **Update now**. The portable edition offers **Download portable ZIP**.
+2. Watch the progress, choose **Download in background**, or select **Cancel download**.
+3. When the download is ready, choose **Later** or **Restart to update**.
 
 ### Manual Update
-1. Go to Settings → About → **Check for Updates**
-2. Or: Download the latest installer from releases
+
+1. Open **About CyberClock** and choose **Check Now**, or select **Check for Update...** in the tray menu. About shows the result and opens the notice when an update is available.
+2. You can also download an installer from [GitHub Releases](https://github.com/CyberGems/CyberClock/releases/latest).
 
 ---
 

@@ -12,7 +12,7 @@ CyberClock keeps working from the notification area. The tray icon opens a custo
 - **Right click** opens the tray menu.
 - An unlocked Mini Mode clock that lives on another monitor moves next to the icon when you bring it forward.
 
-The menu header shows the CyberClock logo, the app name and the installed version. Clicking the header opens **About CyberClock**. When a release is available, a small LED appears beside the version and the header tooltip changes to the update notice.
+The menu header shows the CyberClock logo, the app name and the installed version. Clicking the header opens **About CyberClock**. When an update is pending, click the small LED beside the version to open the floating notice in **Full Mode**.
 
 ---
 

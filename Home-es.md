@@ -65,7 +65,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 ### Configuración
 - [Configuración](Settings): todas las opciones configurables
 - [Atajos de teclado](Keyboard-Shortcuts): referencia completa de atajos
-- [Instalación y configuración](Installation-and-Setup): instalar, compilar, inicio automático, actualizaciones automáticas
+- [Instalación y configuración](Installation-and-Setup-es): instalar, compilar, inicio automático, avisos de actualización
 
 ### Referencia
 - [Preguntas frecuentes](FAQ): preguntas frecuentes
