@@ -6,6 +6,8 @@ Complete reference for all CyberClock keyboard shortcuts.
 
 ---
 
+**Shortcuts use one modifier.** The clock's hotkey works from any app, which is why it is the one place with a two-modifier combination; the keys you use inside the window take a single modifier plus a key.
+
 ## Global Shortcut
 
 | Shortcut | Action |

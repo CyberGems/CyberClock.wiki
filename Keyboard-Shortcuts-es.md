@@ -6,6 +6,8 @@ Referencia completa de todos los atajos de teclado de CyberClock.
 
 ---
 
+**Los atajos usan un modificador.** El atajo del reloj funciona desde cualquier aplicación, y por eso es el único sitio con una combinación de dos modificadores; las teclas que usas dentro de la ventana llevan un solo modificador más una tecla.
+
 ## Atajo global
 
 | Atajo | Acción |
