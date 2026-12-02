@@ -10,7 +10,7 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 
 | Opción | Descripción |
 |---|---|
-| **Idioma** | English, Español o predeterminado del sistema |
+| **Idioma** | English, Español, Deutsch, Français, Italiano, Português (Brasil) o predeterminado del sistema |
 | **Tinte de Acento** | 10 presets (Hielo, Cian, Azul, Menta, Salvia, Oro, Ámbar, Coral, Rosa, Violeta) aplicados en vivo en todas las ventanas |
 | **Tu nombre** | Nombre opcional usado en el saludo de bienvenida según la hora junto a la marca CyberClock en el modo completo |
 | **Al cerrar la ventana** | Qué ocurre al cerrar: Minimizar a la bandeja, Pasar a Modo Mini, Salir de CyberClock o Preguntar siempre |

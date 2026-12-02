@@ -10,7 +10,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 
 | Setting | Description |
 |---|---|
-| **Language** | English, Spanish or system default |
+| **Language** | English, Español, Deutsch, Français, Italiano, Português (Brasil) or system default |
 | **Accent Tint** | 10 presets (Ice, Cyan, Azure, Mint, Sage, Gold, Amber, Coral, Rose, Violet) applied live across every window |
 | **Your name** | Optional name used in the time-aware welcome greeting beside the CyberClock brand in Full Mode |
 | **On window close** | What happens when closing: Minimize to tray, Switch to Mini Mode, Exit, or Ask every time |

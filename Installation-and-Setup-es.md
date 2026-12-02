@@ -31,7 +31,8 @@ Esta guía cubre la instalación de CyberClock, la compilación desde el código
 - Crea accesos directos en el Menú Inicio
 - Crea un acceso directo en el escritorio (opcional)
 - Ofrece iniciar con Windows (última pantalla del asistente, junto a las opciones de acceso directo en el escritorio y de ejecutar)
-- Sigue el idioma del sistema (inglés o español)
+- Sigue el idioma del sistema (inglés, español, alemán, francés, italiano o portugués de Brasil)
+- Muestra su propia etiqueta de casilla en los seis idiomas del instalador; el alemán, el francés, el italiano y el portugués de Brasil aún no tienen revisor nativo, así que su redacción está sin verificar
 
 ### Paquete portable
 - Descarga el ZIP portable desde el [último release](https://github.com/CyberGems/CyberClock/releases/latest)
