@@ -12,8 +12,8 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 
 | Tinte | Descripción |
 |---|---|
-| **Hielo** *(predeterminado)* | Hielo pálido sobre azul marino profundo |
-| **Cian** | Cian tropical tranquilo |
+| **Hielo** | Hielo pálido sobre azul marino profundo |
+| **Cian** *(predeterminado)* | Cian tropical tranquilo |
 | **Azul** | Azul aciano apagado |
 | **Menta** | Verde hierbabuena suave |
 | **Salvia** | Verde salvia suave |

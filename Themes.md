@@ -12,8 +12,8 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 
 | Tint | Description |
 |---|---|
-| **Ice** *(default)* | Pale ice over deep navy |
-| **Cyan** | Quiet tropical cyan |
+| **Ice** | Pale ice over deep navy |
+| **Cyan** *(default)* | Quiet tropical cyan |
 | **Azure** | Muted cornflower blue |
 | **Mint** | Soft spearmint green |
 | **Sage** | Gentle sage green |

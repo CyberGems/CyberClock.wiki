@@ -83,7 +83,7 @@ Más información: [Calendario](Calendar)
 Acabas de instalarlo y quieres que se vea como a ti te gusta.
 
 1. Abre **Configuración**, pestaña Modo Full.
-2. Prueba un estilo de esfera: **Clásica** para un look limpio, **HUD** para uno tecnológico, **Corona de Gemas** para uno colorido.
+2. Prueba un estilo de esfera: **Clásica** para un look limpio, **HUD** para uno tecnológico, **Corona de Gemas** para lucir el tinte de acento.
 3. Elige un tinte de acento en General, selecciona **12H o 24H** en Formato de reloj digital y añade tu nombre en General → Toque personal para recibir un saludo como «Buenas noches, Alex».
 
 Consejo: si prefieres una disposición con el calendario primero, activa **Ocultar Reloj Analógico** y el calendario ocupará todo el ancho.

@@ -31,7 +31,7 @@ Esta guía cubre la instalación de CyberClock, la compilación desde el código
 - Crea accesos directos en el Menú Inicio
 - Crea un acceso directo en el escritorio (opcional)
 - Ofrece iniciar con Windows (última pantalla del asistente, junto a las opciones de acceso directo en el escritorio y de ejecutar)
-- Sigue el idioma del sistema (inglés, español, alemán, francés, italiano o portugués de Brasil)
+- Muestra un selector de idioma en cada ejecución (inglés, español, alemán, francés, italiano o portugués de Brasil)
 - Muestra su propia etiqueta de casilla en los seis idiomas del instalador
 
 ### Paquete portable

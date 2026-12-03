@@ -77,7 +77,7 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 |---|---|
 | **Tamaño del Texto** | Escala el texto de la interfaz del Modo Full, ajustes incluidos (Pequeño, Normal, Grande); los dígitos del reloj no cambian |
 | **Formato de reloj digital** | Formato de hora (12H/24H) y segundos de la pantalla digital de la ventana completa; el reloj ampliado muestra siempre los segundos |
-| **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera multicolor Corona de Gemas |
+| **Estilo de la esfera** | Elige entre 10 diseños de reloj analógico, incluida la esfera Corona de Gemas con el tinte de acento |
 | **Texto de la marca** | Marca personalizada en la esfera analógica |
 | **Ocultar Reloj Analógico** | El modo completo muestra solo el panel del calendario |
 | **Ocultar Calendario** | El modo completo muestra solo el reloj; no pueden ocultarse ambos a la vez |

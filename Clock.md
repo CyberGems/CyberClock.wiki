@@ -9,8 +9,8 @@ CyberClock provides both analog and digital time display with smooth animations,
 ## Analog Clock
 
 ### Dial Designs
-- Choose from 10 analog dial designs: Classic, Minimal, Segments, HUD, Quantum, Chrono, Hex Matrix, Reactor Core, Circuit PCB, and Gem Crown.
-- **Gem Crown** adds a multicolor faceted bezel, gemstone hour markers, prismatic accents, and an animated sparkle sweep.
+- Choose from 10 analog dial designs: Segments, Minimal, Classic, HUD, Quantum, Chrono, Hex Matrix, Reactor Core, Circuit PCB, and Gem Crown.
+- **Gem Crown** adds a faceted bezel lit with the selected accent tint, gemstone hour markers, and an animated sparkle sweep.
 
 ### Rendering
 - Canvas-rendered for smooth animation

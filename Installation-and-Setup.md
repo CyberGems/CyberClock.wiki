@@ -31,7 +31,7 @@ This guide covers installing CyberClock, building from source, and keeping it up
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
 - Offers to start with Windows (last screen of the wizard, next to the Desktop shortcut and Run options)
-- Follows the system language (English, Spanish, German, French, Italian or Brazilian Portuguese)
+- Shows a language selector on every run (English, Spanish, German, French, Italian or Brazilian Portuguese)
 - Shows its own checkbox label in all six installer languages
 
 ### Portable Package

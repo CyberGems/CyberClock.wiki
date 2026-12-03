@@ -9,8 +9,8 @@ CyberClock ofrece visualización de hora analógica y digital con animaciones su
 ## Reloj analógico
 
 ### Diseños de esfera
-- Elige entre 10 diseños de esfera analógica: Clásica, Minimalista, Segmentos, HUD, Cuántica, Cronógrafo, Matriz Hex, Núcleo Reactor, Circuito PCB y Corona de Gemas.
-- **Corona de Gemas** añade un bisel facetado multicolor, índices de gema, acentos prismáticos y un barrido de brillos animado.
+- Elige entre 10 diseños de esfera analógica: Segmentos, Minimalista, Clásica, HUD, Cuántica, Cronógrafo, Matriz Hex, Núcleo Reactor, Circuito PCB y Corona de Gemas.
+- **Corona de Gemas** añade un bisel facetado iluminado con el tinte de acento elegido, índices de gema y un barrido de brillos animado.
 
 ### Renderizado
 - Renderizado en canvas para una animación suave

@@ -77,7 +77,7 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 |---|---|
 | **Text Size** | Scales interface text in Full Mode, Settings included (Small, Normal, Large); clock digits stay fixed |
 | **Digital Clock Format** | Time format (12H/24H) and seconds for the full window's digital display; the expanded clock always shows seconds |
-| **Dial Style** | Choose among 10 analog clock designs, including the multicolor Gem Crown dial |
+| **Dial Style** | Choose among 10 analog clock designs, including the accent-tinted Gem Crown dial |
 | **Brand Text** | Brand wordmark on the analog face |
 | **Hide Analog Clock** | Full mode shows the calendar dashboard only |
 | **Hide Calendar** | Full mode shows the clock only; both cannot be hidden at once |
