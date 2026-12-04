@@ -6,6 +6,7 @@
 ### [Inicio](Home-es)
 
 - [¿Cómo se usa CyberClock?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Reloj](Clock-es)
@@ -33,6 +34,7 @@
 ### [Home](Home)
 
 - [How Do You Use CyberClock?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Clock](Clock)
