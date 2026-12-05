@@ -15,7 +15,7 @@ CyberClock guarda toda la configuración y los sonidos personalizados localmente
 
 | Opción | Valores / Predeterminado |
 |---|---|
-| **Copias de Seguridad Automáticas** | Se toma una instantánea rotatoria de tus ajustes en cada inicio (3 por defecto) y una instantánea de seguridad antes de cada importación o restauración |
+| **Copias de Seguridad Automáticas** | Se toma una instantánea rotatoria de tus ajustes en cada inicio (3 por defecto) y una instantánea de seguridad antes de cada importación o restauración. Si tienes sonidos de alarma personalizados es un `.zip` que los incluye; si no, sigue siendo un `.json` |
 | **Conservar** | Cuántas copias automáticas conservar: 3, 5 o 10; las más antiguas se eliminan |
 | **Carpeta de destino** | Las copias automáticas viven en la carpeta de datos de la app por defecto; elige cualquier carpeta y restablécela cuando quieras |
 | **Crear copia ahora** | Crea una copia automática bajo demanda |
