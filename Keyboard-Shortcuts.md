@@ -31,6 +31,7 @@ Complete reference for all CyberClock keyboard shortcuts.
 | **Alt+C** | Switch to Mini Mode |
 | **Alt+F4** | Close the app, even when the X is set to minimize, hide to the tray or switch to Mini Mode |
 | **Win+Down** | Minimize the window (Windows gesture) |
+| **Enter** or **Space** (calendar day) | Open the focused day; the arrow keys move between days |
 | **Space** (Relax view) | Play / pause the soundscape, unless focus is in a button or field |
 | **Ctrl+Enter** (Relax track card) | Play or add that soundscape |
 | **Enter** (note editor) | Save the open day note; **Shift+Enter** inserts a line break |
