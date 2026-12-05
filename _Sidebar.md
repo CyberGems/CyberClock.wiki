@@ -1,14 +1,14 @@
-## CyberClock Wiki
+# CyberClock Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
 - [¿Cómo se usa CyberClock?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Funciones principales**
+# Funciones principales
 - [Reloj](Clock-es)
 - [Calendario](Calendar-es)
 - [Temporizador](Timer-es)
@@ -16,27 +16,27 @@
 - [Relax](Relaxation-es)
 - [Alarmas y campanadas](Alarms-and-Chimes-es)
 
-**Modos y personalización**
+# Modos y personalización
 - [Modo Mini](Mini-Mode-es)
 - [Temas](Themes-es)
 
-**Configuración**
+# Configuración
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Referencia**
+# Referencia
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
 - [How Do You Use CyberClock?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Core Features**
+# Core Features
 - [Clock](Clock)
 - [Calendar](Calendar)
 - [Timer](Timer)
@@ -44,18 +44,18 @@
 - [Relaxation](Relaxation)
 - [Alarms & Chimes](Alarms-and-Chimes)
 
-**Modes & Customization**
+# Modes & Customization
 - [Mini Mode](Mini-Mode)
 - [Themes](Themes)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
 
-**Reference**
+# Reference
 - [FAQ](FAQ)
 
 ---
