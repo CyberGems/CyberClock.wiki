@@ -8,8 +8,8 @@ CyberClock guarda toda la configuración y los sonidos personalizados localmente
 
 | Acción | Comportamiento |
 |---|---|
-| **Exportar copia de seguridad** | Genera un archivo JSON descargable con toda la configuración y notas actuales |
-| **Importar copia de seguridad** | Restaura ajustes y notas desde un archivo JSON previo; reemplaza tu configuración actual |
+| **Exportar copia de seguridad** | Genera un `.zip` descargable con toda la configuración, las notas y tus sonidos de alarma personalizados. Las exportaciones JSON antiguas se siguen importando |
+| **Importar copia de seguridad** | Restaura ajustes, notas y sonidos personalizados desde un `.zip` o un archivo JSON anterior; reemplaza tu configuración actual |
 
 ## Copias automáticas
 

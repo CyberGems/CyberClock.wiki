@@ -8,8 +8,8 @@ CyberClock stores all settings and custom sounds locally, with no cloud sync, so
 
 | Action | Behavior |
 |---|---|
-| **Export backup** | Creates a downloadable JSON file with all current configuration and notes |
-| **Import backup** | Restores settings and notes from a previous JSON backup file; it replaces your current settings |
+| **Export backup** | Creates a downloadable `.zip` with all configuration, notes and your custom alarm sounds. Older JSON exports still import |
+| **Import backup** | Restores settings, notes and custom sounds from a `.zip` or an older JSON file; it replaces your current settings |
 
 ## Automatic backups
 
