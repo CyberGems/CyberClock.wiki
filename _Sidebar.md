@@ -60,4 +60,6 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberClock/releases) · [Donate](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberClock)
+<a href="https://cybergems.org/donate"><img src="https://img.shields.io/badge/Donate_%C2%B7_Donar-EA4AAA?style=for-the-badge" alt="Donate / Donar" /></a>
+
+[Changelog](https://github.com/CyberGems/CyberClock/releases) · [Donate](https://cybergems.org/donate) · [GitHub](https://github.com/CyberGems/CyberClock)
