@@ -69,7 +69,7 @@ Más información: [Temporizador](Timer), [Cronómetro](Stopwatch)
 Quieres notas y recordatorios sin una app de calendario pesada.
 
 1. Abre el **Calendario** en la vista Inicio.
-2. Haz clic en cualquier día para añadir una nota, por ejemplo «Dentista a las 10:00» o «Cumpleaños de Marta». Pulsa **Ctrl+Intro** para guardar.
+2. Haz clic en cualquier día para añadir una nota, por ejemplo «Dentista a las 10:00» o «Cumpleaños de Marta». Pulsa **Intro** para guardar, o **Mayús+Intro** para un salto de línea.
 3. Revisa la agenda junto al calendario para ver lo que se viene.
 
 Consejo: los iconos de fase lunar aparecen en cada día, útil si te gustan los paseos nocturnos o las planes al aire libre.

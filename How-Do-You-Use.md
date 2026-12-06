@@ -69,7 +69,7 @@ Learn more: [Timer](Timer), [Stopwatch](Stopwatch)
 You want notes and reminders without a heavy calendar app.
 
 1. Open the **Calendar** on the Home view.
-2. Click any day to add a note, for example "Dentist at 10:00" or "Marta birthday". Press **Ctrl+Enter** to save.
+2. Click any day to add a note, for example "Dentist at 10:00" or "Marta birthday". Press **Enter** to save, or **Shift+Enter** for a line break.
 3. Check the agenda next to the calendar to see what is coming up.
 
 Tip: moon phase icons appear on each day, handy if you like evening walks or outdoor plans.

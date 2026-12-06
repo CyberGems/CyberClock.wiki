@@ -23,7 +23,7 @@ Cuando el reloj analógico está oculto (**Configuración → Modo Full**), el p
 1. Selecciona un día en el calendario
 2. Abre el editor de notas en ventana
 3. Escribe el contenido de la nota
-4. Guarda: Ctrl+Intro guarda, Escape cierra la ventana
+4. Guarda: Intro guarda, Mayús+Intro añade un salto de línea, Escape cierra la ventana
 
 ### Funciones de las notas
 | Función | Descripción |

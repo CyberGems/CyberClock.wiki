@@ -23,7 +23,7 @@ When the analog clock is hidden (**Settings → Full Mode**), the calendar dashb
 1. Select a day in the calendar
 2. Open the note editor modal
 3. Enter the note content
-4. Save — Ctrl+Enter saves, Esc closes the modal
+4. Save — Enter saves, Shift+Enter adds a line break, Esc closes the modal
 
 ### Note Features
 | Feature | Description |
