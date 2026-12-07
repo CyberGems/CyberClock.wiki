@@ -50,7 +50,7 @@ La vista **Alarmas** (modo completo) es la lista. Al abrir una alarma, el nombre
 | **Programación** | Una vez, todos los días, entre semana, fines de semana o días seleccionados |
 | **Hora / fecha** | La hora, con la fecha al lado cuando la alarma es de una vez |
 | **Mensaje** | Texto que aparece al sonar |
-| **Sonido** | Sin sonido, una de catorce alarmas sintetizadas, o tu propio archivo MP3, WAV, OGG, M4A, FLAC o AAC |
+| **Sonido** | Sin sonido, uno de veinte tonos sintetizados, o tu propio archivo MP3 o WAV |
 | **Repetición** | Fila única con indicadores LED cyber (una vez, contador o continuo) |
 | **Pausa** | Preajustes desplegables de pausa con temática cyber (0s, 1s, 2s…30s) entre repeticiones |
 | **Posponer** | De 3 min a 12 h: 3, 5, 10, 15, 20, 30 y 45 min, luego 1, 2, 3, 4, 6, 8 y 12 h. Elige la demora en el desplegable junto al botón |
@@ -64,7 +64,7 @@ Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo c
 
 ### Sonido propio
 1. Abre la alarma en la vista **Alarmas**
-2. Elige **Usar un sonido propio** y selecciona un archivo MP3, WAV, OGG, M4A, FLAC o AAC
+2. Elige **Usar un sonido propio** y selecciona un archivo MP3 o WAV
 3. El archivo se copia a la carpeta de datos de la app y suena en lugar de la lista de tonos. **Probar** reproduce solo ese archivo
 
 ---

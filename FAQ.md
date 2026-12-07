@@ -90,7 +90,7 @@ Yes. Six recorded soundscapes ship with the app and play through the Web Audio A
 Yes. The **Alarms** view holds as many alarms as you need: once, every day, weekdays, weekends, or selected days, with a message, a sound, and a repeat count.
 
 ### Can I use my own sound files?
-Yes. In the alarm designer, choose **Use your own sound** and pick an MP3, WAV, OGG, M4A, FLAC or AAC file. Hourly chimes still accept their own file from **Settings → Time → Hourly Chimes**.
+Yes. In the alarm designer, choose **Use your own sound** and pick an MP3 or WAV file. Hourly chimes still accept their own file from **Settings → Time → Hourly Chimes**.
 
 ### How do I silence chimes at night?
 Set a schedule window in Settings → Time with start/end times.

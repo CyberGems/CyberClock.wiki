@@ -90,7 +90,7 @@ Sí. La app incluye seis paisajes sonoros grabados que se reproducen con la Web 
 Sí. La vista **Alarmas** admite tantas alarmas como quieras: una vez, todos los días, entre semana, fines de semana o días seleccionados, con mensaje, sonido y repeticiones.
 
 ### ¿Puedo usar mis propios archivos de sonido?
-Sí. En el diseñador de alarmas, elige **Usar un sonido propio** y selecciona un archivo MP3, WAV, OGG, M4A, FLAC o AAC. Las campanadas horarias siguen aceptando su propio archivo en **Configuración → Hora → Campanadas horarias**.
+Sí. En el diseñador de alarmas, elige **Usar un sonido propio** y selecciona un archivo MP3 o WAV. Las campanadas horarias siguen aceptando su propio archivo en **Configuración → Hora → Campanadas horarias**.
 
 ### ¿Cómo silencio las campanadas por la noche?
 Define una ventana de horario en Configuración → Hora con horas de inicio y fin.
