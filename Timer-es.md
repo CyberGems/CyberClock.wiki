@@ -14,7 +14,7 @@ CyberClock incluye un temporizador de cuenta regresiva en el modo completo con p
 | **Pantalla grande** | Cuenta regresiva fácil de leer |
 | **Milisegundos** | Medición de precisión |
 | **Barra de progreso** | Tiempo restante visual |
-| **Estado de advertencia** | La pantalla se vuelve ámbar cuando queda poco tiempo |
+| **Estado de advertencia** | La pantalla se vuelve roja en los últimos 10 segundos |
 | **Dígitos en reposo** | Los dígitos a cero permanecen atenuados (sin resplandor) hasta que se arma un tiempo o comienza la cuenta; se leen como marcador de posición, no como información |
 
 ### Formato de pantalla

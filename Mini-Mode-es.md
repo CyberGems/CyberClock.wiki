@@ -16,7 +16,7 @@ El Modo Mini ofrece:
 - Selector con galería visual de skins, diseño distintivo y modos de vista previa en 1 fila y 2 filas
 - Ventana emergente nativa con visualización de notas del calendario y alarmas activas, con creación, edición y eliminación de notas directamente en el escritorio
 - Formato del reloj (12H/24H), **Mostrar Segundos** y **Activar Animaciones**. Segundos y animaciones vienen activados. El LED marca los segundos y las skins reducen el trabajo en reposo
-- Zoom individual por widget (0.5×–4×) para escalar cada herramienta flotante por separado
+- Zoom individual por widget (75 %, 100 %, 125 %, 150 %, 200 %) para escalar cada herramienta flotante por separado
 - Ocultación automática en pantalla completa multi-monitor durante juegos o aplicaciones inmersivas
 - Controles de transparencia
 - Línea opcional Avance del Día en el borde inferior. Al pasar el cursor muestra el porcentaje del día que ha pasado
@@ -35,8 +35,8 @@ El Modo Mini abre bajo demanda el panel de calendario y alarmas, el menú contex
 ### Métodos
 | Método | Descripción |
 |---|---|
-| **Menú** | Ver → Modo Mini |
 | **Icono de la bandeja** | Clic derecho → Modo Mini |
+| **Menú del reloj mini** | Clic derecho en el reloj mini → alternar Modo Completo |
 | **Configuración** | Activar el Modo Mini al iniciar |
 
 ---
@@ -106,8 +106,8 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 - Recuerda la posición y el estado de bloqueo entre sesiones
 
 ### Desvanecido automático (atenuación por inactividad)
-- Atenuación opcional tras unos segundos de inactividad
-- Objetivos de desvanecimiento predefinidos: **70%**, **50%**, **30%** o **15%** de opacidad
+- Atenuación opcional que empieza 5 o 10 segundos después de la última interacción
+- Objetivos de desvanecimiento predefinidos: **70%**, **50%**, **30%** o **20%** de opacidad
 - Restaura el brillo completo del 100% al instante al pasar el cursor sobre el widget
 
 ### Multi-monitor y ajuste

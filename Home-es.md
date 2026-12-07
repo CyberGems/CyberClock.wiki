@@ -10,7 +10,7 @@
 
 Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 
-> ¿Eres nuevo? Empieza con [¿Cómo se usa CyberClock?](How-Do-You-Use) para ver ejemplos sencillos del día a día.
+> ¿Eres nuevo? Empieza con [¿Cómo se usa CyberClock?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
 
 ---
 
@@ -20,14 +20,14 @@ Aquí puedes aprender las funciones y el uso detallado de CyberClock.
 |---|---|
 | **Reloj analógico** | Renderizado en canvas con animaciones suaves, 10 diseños seleccionables incluida la Corona de Gemas, y ocultable en el modo completo |
 | **Pantalla digital** | Fuente Space Grotesk, dígitos de ancho fijo, conmutador 12H/24H |
-| **Calendario** | Vista mensual con agenda, notas por día, estadísticas, fase lunar y calendario flotante independiente |
+| **Calendario** | Vista mensual con agenda, notas por día, un resumen de fecha con la fase lunar y calendario flotante independiente |
 | **Temporizador** | Cuenta regresiva en el modo completo con 9 preajustes, más temporizadores flotantes persistentes de varias ranuras con skins independientes |
 | **Cronómetro** | Medición de precisión, registro de vueltas, delta frente al promedio, exportación al portapapeles y cronómetros flotantes persistentes |
 | **Herramientas flotantes** | Widgets de temporizador, cronómetro, calendario, reloj analógico y relajación independientes que se recuerdan entre reinicios |
 | **Relajación** | 6 paisajes sonoros grabados, mezclas con nombre y volúmenes por capa, y un widget de control con 10 diseños |
 | **Modo Mini** | Barra de reloj compacta siempre visible con 20 skins, galería visual de skins y zoom |
-| **Alarmas** | Vista Alarmas: una vez, todos los días, entre semana, fines de semana o días seleccionados, con veinte sonidos sintetizados, más campanadas de cuarto, media y hora en punto |
-| **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores como JSON; abre la carpeta de datos; restablece a valores de fábrica |
+| **Alarmas** | Vista Alarmas: una vez, todos los días, entre semana, fines de semana o días seleccionados, con catorce alarmas sintetizadas, más campanadas de cuarto, media y hora en punto |
+| **Respaldo y Datos** | Exporta/importa toda la configuración, notas, alarmas y temporizadores en un único `.zip` que también lleva tus sonidos de alarma personalizados (las exportaciones JSON antiguas se siguen importando); abre la carpeta de datos; restablece a valores de fábrica |
 
 
 ### Política de privacidad
@@ -48,27 +48,27 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 ## Índice de documentación
 
 ### Empieza aquí
-- [¿Cómo se usa CyberClock?](How-Do-You-Use): ejemplos sencillos del día a día para usuarios nuevos
+- [¿Cómo se usa CyberClock?](How-Do-You-Use-es): ejemplos sencillos del día a día para usuarios nuevos
 
 ### Funciones principales
-- [Reloj](Clock): analógico, digital, texto de la marca, opciones de pantalla
-- [Calendario](Calendar): vista mensual, notas por día, estadísticas, fase lunar
-- [Temporizador](Timer): cuenta regresiva en el modo completo, temporizador flotante, preajustes, estado de advertencia
-- [Cronómetro](Stopwatch): cronómetro en el modo completo y flotante, vueltas, estadísticas, exportación al portapapeles
+- [Reloj](Clock-es): analógico, digital, texto de la marca, opciones de pantalla
+- [Calendario](Calendar-es): vista mensual, notas por día, resumen de fecha, fase lunar
+- [Temporizador](Timer-es): cuenta regresiva en el modo completo, temporizador flotante, preajustes, estado de advertencia
+- [Cronómetro](Stopwatch-es): cronómetro en el modo completo y flotante, vueltas, estadísticas, exportación al portapapeles
 - [Relax](Relaxation-es). Paisajes sonoros, mezclas guardadas, controles del widget y programador
-- [Alarmas y campanadas](Alarms-and-Chimes): campanadas, ventana de horario, alarmas personalizadas
+- [Alarmas y campanadas](Alarms-and-Chimes-es): campanadas, ventana de horario, alarmas personalizadas
 
 ### Modos y personalización
-- [Modo Mini](Mini-Mode): barra de reloj compacta, 20 skins, zoom, clic a través, herramientas flotantes
-- [Temas](Themes): 10 tintes de acento, personalización
+- [Modo Mini](Mini-Mode-es): barra de reloj compacta, 20 skins, zoom, clic a través, herramientas flotantes
+- [Temas](Themes-es): 10 tintes de acento, personalización
 
 ### Configuración
-- [Configuración](Settings): todas las opciones configurables
-- [Atajos de teclado](Keyboard-Shortcuts): referencia completa de atajos
+- [Configuración](Settings-es): todas las opciones configurables
+- [Atajos de teclado](Keyboard-Shortcuts-es): referencia completa de atajos
 - [Instalación y configuración](Installation-and-Setup-es): instalar, compilar, inicio automático, avisos de actualización
 
 ### Referencia
-- [Preguntas frecuentes](FAQ): preguntas frecuentes
+- [Preguntas frecuentes](FAQ-es): preguntas frecuentes
 - [Notas de la versión](https://github.com/CyberGems/CyberClock/releases): historial de versiones
 
 ---

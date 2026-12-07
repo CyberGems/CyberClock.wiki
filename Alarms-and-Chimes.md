@@ -9,7 +9,7 @@ CyberClock includes hourly chimes and an Alarms view for as many alarms as you n
 ## Chimes
 
 ### Chime Intervals
-Each interval is independent and has its own enabled flag, sound selector, and instant test button. Overall chime loudness is controlled by a dedicated Chimes Volume slider in **Settings → Time → Hourly Chimes**, preserving your alarm volume:
+One interval is active at a time. Choosing Top of the hour, Half hour or Quarter hour switches the others off, and each interval keeps its own sound selector, instant test button and custom file. Overall chime loudness is controlled by a dedicated Chimes Volume slider in **Settings → Time → Hourly Chimes**, preserving your alarm volume:
 
 | Interval | Fires at |
 |---|---|
@@ -34,7 +34,7 @@ Limit when chimes play (**Settings → Time → Hourly Chimes**):
 
 | Setting | Description |
 |---|---|
-| **Play sound from … to … only** | Chimes only play inside this window; enable the row with its toggle |
+| **Limit chimes to this schedule** | Chimes only play inside this window; enable the row with its toggle |
 
 > 💡 Useful for silencing chimes at night.
 
@@ -50,10 +50,10 @@ The **Alarms** view (full mode) is the list. Open an alarm to edit its name in t
 | **Schedule** | Once, every day, weekdays, weekends, or selected days |
 | **Time / date** | Clock time, with the date beside it when the alarm runs once |
 | **Message** | Text shown when it rings |
-| **Sound** | No sound, one of twenty synthesized tones, or your own MP3 or WAV |
+| **Sound** | No sound, one of fourteen synthesized alarms, or your own MP3, WAV, OGG, M4A, FLAC or AAC file |
 | **Repeat** | A single row with cyber LED radio indicators (once, count, or continuous) |
-| **Pause** | Themed pause presets dropdown (30s, 1m, 2m…) between repeats |
-| **Snooze** | 5, 10, 15, or 30 minutes. The button shows the delay |
+| **Pause** | Themed pause presets dropdown (0s, 1s, 2s…30s) between repeats |
+| **Snooze** | 3 min to 12 h: 3, 5, 10, 15, 20, 30 and 45 min, then 1, 2, 3, 4, 6, 8 and 12 h. Pick the delay in the dropdown next to the button |
 | **Delete after the alarm** | Removes the alarm when you dismiss the notice. Snooze keeps it |
 
 A one-time alarm turns itself off after it rings. While it is ringing, full mode is taken over by the notice, and Mini Mode shows its own. Snooze keeps the alarm enabled and the next-alarm card counts down to that time. Dismissing on either window closes the notice on both.
@@ -64,7 +64,7 @@ A one-time alarm turns itself off after it rings. While it is ringing, full mode
 
 ### Your own sound
 1. Open the alarm in the **Alarms** view
-2. Choose **Use your own sound** and pick an MP3 or WAV
+2. Choose **Use your own sound** and pick an MP3, WAV, OGG, M4A, FLAC or AAC file
 3. The file is copied into the app data folder and plays instead of the tone list. **Test** plays that file only
 
 ---
@@ -80,7 +80,7 @@ CyberClock speaks the current time once through your speakers or headphones, usi
 | **Interval** | Every hour (:00), Every 30 minutes (:00, :30), or Every 15 minutes (:00, :15, :30, :45) |
 | **Voice** | Choose System Default, Female Voice, Male Voice, or pick any specific installed Windows voice |
 | **Add voices…** | Direct shortcut to Windows Speech Settings to download Spanish, English, or other language voice packs |
-| **Refresh List** | Re-scans and updates the voices dropdown immediately without restarting the app |
+| **Refresh voices** | Re-scans installed Windows voices without restarting the app |
 | **Announcement Style** | **Natural** (*"It's 10:15"* / *"Son las 10:15"*), **Military / 24h** (*"Current time: 23 15 hours"* / *"Hora actual: 23 15 horas"*), or **Concise** (*"10:15"*) |
 | **Soft chime before speaking** | Plays a short cue at 70% of the voice volume, then gives it a brief pause before speech |
 | **Silence during this schedule** | Set a custom silence window where voice announcements are suspended (e.g. 22:00 to 07:00) |

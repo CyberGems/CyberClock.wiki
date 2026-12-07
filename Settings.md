@@ -33,8 +33,8 @@ CyberClock's settings live in a modal organized into seven tabs: **General**, **
 | Setting | Description |
 |---|---|
 | **Chimes Volume** | Dedicated volume slider for hourly chimes with live test preview |
-| **Play sound from … to … only** | Restrict chimes to a time window with start and end times (toggle to enable) |
-| **Top of the hour / Half hour / Quarter hour** | Individual enable switches, built-in or custom sounds, Test and Custom… file buttons for :00, :30, and :15 |
+| **Limit chimes to this schedule** | Restrict chimes to a time window with start and end times (toggle to enable) |
+| **Top of the hour / Half hour / Quarter hour** | One interval is active at a time: the switch is a radio group. Each interval keeps its own built-in or custom sound, Test and Custom… file buttons for :00, :30, and :15 |
 
 ---
 
@@ -96,14 +96,14 @@ Full mode fills the selected display's work area and stays locked there: taskbar
 | **Design Mode** | 20 unique skins |
 | **Layout** | Slim (1 Row) or Compact (2 Rows). The bar grows to fit the time and date |
 | **Floating Tools** | New Timer, New Stopwatch, New Calendar, New Analog Clock, and the Relax widget inherit the selected skin, tint, language, and zoom |
-| **Zoom** | 0.5x to 4x |
+| **Zoom** | 75%, 100%, 125%, 150%, 200% |
 | **Transparency** | Background and content opacity |
 | **Always on Top** | Float above other windows |
 | **Lock Position** | Prevent dragging |
 | **Show Date** | On by default. Off hides the date and shortens the bar; both return on hover. Compact (2 Rows) is unavailable while this is off |
 | **Day Progress** | Optional line on the bottom edge of the mini bar. Hover shows the percentage of the day that has passed |
 | **Click-through** | Mouse events pass through the mini clock and floating widgets |
-| **Disable Animations** | Stop all mini-mode motion |
+| **Enable Animations** | Mini-mode motion and decorative effects; on by default |
 
 ---
 

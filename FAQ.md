@@ -38,7 +38,7 @@ Yes. Select a day in the calendar and click to add a note.
 The agenda displays upcoming events, scheduled items, and notes for specific days.
 
 ### Does the calendar show moon phases?
-Yes. Moon phase icons are displayed for each day.
+Yes. The date summary beside the calendar shows tonight's moon phase, computed locally.
 
 ---
 
@@ -61,7 +61,7 @@ No. The 30s, 1m, 5m, 10m, and 15m presets add time to the armed total. Press Sta
 ## Stopwatch
 
 ### How do I record laps?
-Press the Lap button or use the L key while the stopwatch is running.
+Press the Lap button while the stopwatch is running.
 
 ### Can I export lap data?
 Yes. Click "Copy to clipboard" to copy the lap table for pasting into other apps.
@@ -80,7 +80,7 @@ Night, Forest, Outer Space, Ocean, Rain, and Fireplace.
 Yes. **Saved mixes** stores named combinations of soundscapes and their layer volumes. Use the list icon in Relax or its widget.
 
 ### Are the sounds pre-recorded?
-No. Sounds are procedurally synthesized using the Web Audio API, no loops, infinite variation.
+Yes. Six recorded soundscapes ship with the app and play through the Web Audio API. If a file is unavailable, procedural synthesis stands in for it.
 
 ---
 
@@ -90,7 +90,7 @@ No. Sounds are procedurally synthesized using the Web Audio API, no loops, infin
 Yes. The **Alarms** view holds as many alarms as you need: once, every day, weekdays, weekends, or selected days, with a message, a sound, and a repeat count.
 
 ### Can I use my own sound files?
-Yes. In the alarm designer, choose **Use your own sound** and pick an MP3 or WAV. Hourly chimes still accept their own file from **Settings → Time → Hourly Chimes**.
+Yes. In the alarm designer, choose **Use your own sound** and pick an MP3, WAV, OGG, M4A, FLAC or AAC file. Hourly chimes still accept their own file from **Settings → Time → Hourly Chimes**.
 
 ### How do I silence chimes at night?
 Set a schedule window in Settings → Time with start/end times.
@@ -103,7 +103,7 @@ Set a schedule window in Settings → Time with start/end times.
 A compact always-on-top clock bar whose dimensions vary by skin and zoom, staying visible over other windows.
 
 ### How many skins are available?
-15 unique skins including Titanium Mech, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
+20 unique skins including Titanium Mech, Holo Display, Glass Orb, Sunset Pulse, and Quantum.
 
 ### Can I personalize the welcome greeting?
 Yes. Enter your name under Settings → General → Welcome. CyberClock uses it in the time-aware greeting shown beside the brand when Full Mode opens.
@@ -155,7 +155,7 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberClock/issues)
 4. Describe your changes in the PR description
 
 ### How can I help with translations?
-UI strings are in `src/shared/i18n.js`. Submit a PR with your translation.
+UI strings live in `src/shared/locales/<language>.json`, one catalog per language. Change only the translated value, keep one language per pull request, and run `npm run i18n:check` before opening it.
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) on the main README.

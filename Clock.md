@@ -77,7 +77,7 @@ Full Mode can show a time-aware welcome message beside the CyberClock brand when
 A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 - Edit it in **Settings → Full Mode → Brand Text**
 - An inline **reset icon** restores the default wordmark 
-- Shown in full mode and in the mini mode skins that display it
+- Shown on the analog dial and in the expanded clock
 
 ---
 
@@ -90,4 +90,4 @@ A custom wordmark replaces the default **CYBERGEMS** text next to the clock:
 | **Brand text** | Settings → Full Mode | Custom wordmark with inline reset |
 | **Hide analog clock** | Settings → Full Mode | Give the calendar the full width (full mode) |
 
-> 💡 Esc or Enter closes the Settings overlay from anywhere.
+> 💡 Esc closes the Settings overlay from anywhere.

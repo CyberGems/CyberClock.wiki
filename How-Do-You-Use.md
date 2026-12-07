@@ -26,7 +26,7 @@ Learn more: [Timer](Timer), [Floating tools](Mini-Mode#floating-desktop-widgets-
 
 You want a small clock that stays on screen while you work.
 
-1. Switch to **Mini Mode** from the View menu or the tray icon.
+1. Switch to **Mini Mode** from the tray menu or the mini clock menu.
 2. Right click the mini clock, try a quiet skin such as **Zen Minimal** or **Obsidian**.
 3. Right click again and enable **Lock position** so it never moves by accident.
 
@@ -72,7 +72,7 @@ You want notes and reminders without a heavy calendar app.
 2. Click any day to add a note, for example "Dentist at 10:00" or "Marta birthday". Press **Enter** to save, or **Shift+Enter** for a line break.
 3. Check the agenda next to the calendar to see what is coming up.
 
-Tip: moon phase icons appear on each day, handy if you like evening walks or outdoor plans.
+Tip: the date summary beside the calendar shows today's moon phase, handy if you like evening walks or outdoor plans.
 
 Learn more: [Calendar](Calendar)
 

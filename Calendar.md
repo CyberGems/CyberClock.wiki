@@ -2,7 +2,7 @@
 
 # Calendar
 
-CyberClock includes a full-featured calendar with month view, day notes, statistics, and moon phase.
+CyberClock includes a full-featured calendar with month view, day notes and a date summary with the moon phase.
 
 ---
 
@@ -10,7 +10,6 @@ CyberClock includes a full-featured calendar with month view, day notes, statist
 
 - Traditional month grid layout
 - Current day highlighted
-- Weekend days styled differently
 - Navigation between months (previous / next / today)
 
 When the analog clock is hidden (**Settings → Full Mode**), the calendar dashboard takes the full width of the Home view.
@@ -34,23 +33,6 @@ When the analog clock is hidden (**Settings → Full Mode**), the calendar dashb
 
 ---
 
-## Statistics
-
-The calendar tracks activity statistics:
-
-| Statistic | Description |
-|---|---|
-| **Notes count** | Notes created over the period |
-| **Streaks** | Consecutive days with activity |
-
----
-
-## Moon Phase
-
-Moon phase icons are displayed per day (new moon through full moon, all 8 phases) — useful for planning outdoor activities or just for the aesthetics.
-
----
-
 ## Date Intelligence
 
 Alongside the calendar, the app shows:
@@ -58,5 +40,7 @@ Alongside the calendar, the app shows:
 | Datum | Description |
 |---|---|
 | **Day of year** | Which day of the year it is |
-| **ISO week** | ISO-8601 week number |
-| **Days remaining** | Days left in the year |
+| **Week** | ISO-8601 week number |
+| **Days left in year** | Remaining days this year |
+| **Left in month** | Remaining days this month |
+| **Moon phase** | Tonight's phase, computed locally (one of 8) |

@@ -12,7 +12,7 @@ This guide covers installing CyberClock, building from source, and keeping it up
 |---|---|
 | **OS** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **Runtime** | None (Tauri bundles all dependencies) |
+| **Runtime** | Microsoft Edge WebView2 (the installer downloads it when missing) |
 | **Disk space** | ~100 MB |
 | **RAM** | 2 GB |
 
@@ -38,7 +38,7 @@ This guide covers installing CyberClock, building from source, and keeping it up
 - Download the portable ZIP from the [latest release](https://github.com/CyberGems/CyberClock/releases/latest)
 - Extract it to any folder and run `CyberClock.exe`
 - Settings and imported alarm sounds are stored in the `data/` folder beside the executable
-- Portable copies do not create shortcuts or auto-start entries; update them by downloading the next portable ZIP
+- Portable copies create no shortcuts, but Start with Windows works: the Run entry points at the portable executable. Update them by downloading the next portable ZIP.
 
 ### Windows SmartScreen
 
@@ -57,8 +57,8 @@ To continue:
 | Tool | Version |
 |---|---|
 | **Node.js** | Latest LTS |
-| **Rust** | 1.77+ |
-| **Tauri CLI** | Latest |
+| **Rust** | 1.90+ |
+| **Tauri CLI** | Installed by `npm install` |
 
 ### Setup
 
@@ -93,7 +93,7 @@ src-tauri/target/release/bundle/nsis/
 CyberClock can launch automatically when you sign in:
 
 ### Enable/Disable
-- **Settings** → General → **Auto-start with Windows**
+- **Settings** → General → **Start with Windows**
 - Or: Windows Settings → Apps → Startup → Toggle CyberClock
 
 ### Start in Mini Mode
@@ -130,8 +130,10 @@ See [System Tray](System-Tray) for the tray icon behaviour, the full menu and ea
 ### Default Locations
 | Data | Location |
 |---|---|
-| **Settings** | `%APPDATA%\CyberClock\` |
+| **Settings** | `%APPDATA%\com.cybergems.cyberclock\` |
+| **WebView2 cache** | `%LOCALAPPDATA%\com.cybergems.cyberclock\EBWebView\` |
 | **Sounds** | `assets/sounds/` (bundled) |
+| **Portable build** | `data/` beside `CyberClock.exe` |
 
 ---
 
@@ -148,6 +150,8 @@ See [System Tray](System-Tray) for the tray icon behaviour, the full menu and ea
 - The remembered install folder (kept in the registry to restore on reinstall)
 
 ### What Is Kept
-- Settings (in `%APPDATA%\CyberClock`)
+- Settings (in `%APPDATA%\com.cybergems.cyberclock`)
 
-> ⚠️ To remove all data, manually delete `%APPDATA%\CyberClock` after uninstalling.
+The uninstaller offers a **Delete the application data** checkbox on its confirmation page. Check it to remove settings, alarm sounds and backups along with the app; silent runs accept `/DELETEAPPDATA`. It removes `%APPDATA%\com.cybergems.cyberclock` and `%LOCALAPPDATA%\com.cybergems.cyberclock`.
+
+> ⚠️ If you skipped the checkbox, delete `%APPDATA%\com.cybergems.cyberclock` manually after uninstalling.

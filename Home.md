@@ -20,14 +20,14 @@ Here you can learn about the functions and detailed usage of CyberClock.
 |---|---|
 | **Analog Clock** | Canvas-rendered with smooth animations, 10 selectable designs including Gem Crown, and hideable in full mode |
 | **Digital Display** | Space Grotesk font, fixed-width digits, 12H/24H toggle |
-| **Calendar** | Month view with agenda, day notes, statistics, moon phase, and standalone floating calendar |
+| **Calendar** | Month view with agenda, day notes, a date summary with the moon phase, and standalone floating calendar |
 | **Timer** | Full-mode countdown with 9 presets, plus persistent multi-slot floating timers with independent skins |
 | **Stopwatch** | Precision timing, lap tracking, delta vs average, clipboard export, and persistent floating stopwatches |
 | **Floating Tools** | Independent timer, stopwatch, calendar, analog clock, and relax widgets remembered across restarts |
 | **Relaxation** | 6 recorded soundscapes, named mixes with individual layer volumes, and a remote widget with 10 designs |
 | **Mini Mode** | Compact always-on-top clock bar with 20 skins, visual skin gallery, and zoom |
-| **Alarms** | Alarms view: once, every day, weekdays, weekends, or selected days, with twenty synthesized sounds, plus quarter/half/full-hour chimes |
-| **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as JSON; open the data folder; factory reset |
+| **Alarms** | Alarms view: once, every day, weekdays, weekends, or selected days, with fourteen synthesized alarms, plus quarter/half/full-hour chimes |
+| **Backup &amp; Data** | Export/import all settings, notes, alarms and timers as a single `.zip` that also carries your custom alarm sounds (older JSON exports still import); open the data folder; factory reset |
 
 
 ### Privacy policy
@@ -52,7 +52,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 ### Core Features
 - [Clock](Clock) — Analog, digital, brand text, display options
-- [Calendar](Calendar) — Month view, day notes, statistics, moon phase
+- [Calendar](Calendar) — Month view, day notes, date summary, moon phase
 - [Timer](Timer) — Full-mode countdown, floating timer, presets, warning state
 - [Stopwatch](Stopwatch) — Full-mode and floating stopwatch, laps, statistics, clipboard export
 - [Relax](Relaxation) — Soundscapes, saved mixes, widget controls, scheduler

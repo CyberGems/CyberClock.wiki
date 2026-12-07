@@ -69,7 +69,7 @@ Cada ventana flotante conserva su propio estado, así que un temporizador puede 
 | **Fijar icono a la barra de tareas...** | Abre el aviso de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
 | **Propiedades de fecha y hora...** | Abre la configuración de fecha y hora de Windows. |
 | **Documentación en línea** | Abre el wiki de CyberClock. |
-| **Preguntas frecuentes** | Abre las FAQ del wiki. |
+| **Preguntas frecuentes** | Abre la página de preguntas frecuentes del wiki de CyberClock. |
 | **Registro de cambios** | Abre la lista de versiones. |
 | **Sitio web** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |

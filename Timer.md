@@ -14,7 +14,7 @@ CyberClock includes a full-mode countdown timer with a large display, presets, a
 | **Large display** | Easy-to-read countdown |
 | **Milliseconds** | Precision timing |
 | **Progress bar** | Visual time remaining |
-| **Warning state** | Display turns amber as time runs low |
+| **Warning state** | Display turns red for the last 10 seconds |
 | **Resting digits** | Untouched all-zero digits rest dimmed (no glow) until a time is armed or the count starts — they read as placeholder, not information |
 
 ### Display Format

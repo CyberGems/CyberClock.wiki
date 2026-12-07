@@ -38,7 +38,7 @@ Sí. Selecciona un día en el calendario y haz clic para añadir una nota.
 La agenda muestra los eventos próximos, los elementos programados y las notas de días concretos.
 
 ### ¿El calendario muestra las fases lunares?
-Sí. Se muestran iconos de fase lunar para cada día.
+Sí. El resumen de fecha junto al calendario muestra la fase lunar de hoy, calculada en local.
 
 ---
 
@@ -61,7 +61,7 @@ No. Los preajustes de 30s, 1m, 5m, 10m y 15m suman tiempo al total armado. Pulsa
 ## Cronómetro
 
 ### ¿Cómo registro vueltas?
-Pulsa el botón VUELTA o usa la tecla L mientras el cronómetro está en marcha.
+Pulsa el botón VUELTA mientras el cronómetro está en marcha.
 
 ### ¿Puedo exportar los datos de vueltas?
 Sí. Haz clic en «Copiar» para copiar la tabla de vueltas y pegarla en otras apps.
@@ -79,8 +79,8 @@ Noche, Bosque, Espacio Exterior, Océano, Lluvia y Chimenea.
 ### ¿Puedo guardar varias mezclas?
 Sí. En **Mezclas guardadas** puedes ponerles nombre y guardar sus capas y volúmenes. Usa el icono de lista en Relax o su widget.
 
-### ¿Los sonidos están predgrabados?
-No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y con variación infinita.
+### ¿Los sonidos están pregrabados?
+Sí. La app incluye seis paisajes sonoros grabados que se reproducen con la Web Audio API. Si falta un archivo, la síntesis procedural lo sustituye.
 
 ---
 
@@ -90,7 +90,7 @@ No. Los sonidos se sintetizan proceduralmente con la Web Audio API, sin bucles y
 Sí. La vista **Alarmas** admite tantas alarmas como quieras: una vez, todos los días, entre semana, fines de semana o días seleccionados, con mensaje, sonido y repeticiones.
 
 ### ¿Puedo usar mis propios archivos de sonido?
-Sí. En el diseñador de alarmas, elige **Usar un sonido propio** y selecciona un MP3 o WAV. Las campanadas horarias siguen aceptando su propio archivo en **Configuración → Hora → Campanadas horarias**.
+Sí. En el diseñador de alarmas, elige **Usar un sonido propio** y selecciona un archivo MP3, WAV, OGG, M4A, FLAC o AAC. Las campanadas horarias siguen aceptando su propio archivo en **Configuración → Hora → Campanadas horarias**.
 
 ### ¿Cómo silencio las campanadas por la noche?
 Define una ventana de horario en Configuración → Hora con horas de inicio y fin.
@@ -103,7 +103,7 @@ Define una ventana de horario en Configuración → Hora con horas de inicio y f
 Una barra de reloj compacta siempre visible cuyas dimensiones varían según la skin y el zoom, que permanece visible sobre otras ventanas.
 
 ### ¿Cuántas skins hay disponibles?
-15 skins únicas, incluidas Titanium Mech, Holo Display, Glass Orb, Sunset Pulse y Quantum.
+20 skins únicas, incluidas Titanium Mech, Holo Display, Glass Orb, Sunset Pulse y Quantum.
 
 ### ¿Puedo personalizar el saludo de bienvenida?
 Sí. Escribe tu nombre en Configuración → General → Toque personal. CyberClock lo usa en el saludo según la hora que se muestra junto a la marca cuando se abre el modo completo.
@@ -116,7 +116,7 @@ Sí. Clic derecho en el Modo Mini → Bloquear Posición.
 ## Solución de problemas
 
 ### Windows muestra un aviso de SmartScreen al instalar
-Es esperado en los releases nuevos hasta que Windows construya suficiente reputación para el archivo; consulta [Instalación y configuración](Installation-and-Setup#windows-smartscreen): haz clic en **Más información** y luego en **Ejecutar de todos modos**.
+Es esperado en los releases nuevos hasta que Windows construya suficiente reputación para el archivo; consulta [Instalación y configuración](Installation-and-Setup-es#windows-smartscreen): haz clic en **Más información** y luego en **Ejecutar de todos modos**.
 
 ### CyberClock no inicia
 - Asegúrate de que las dependencias de Tauri están instaladas
@@ -155,7 +155,7 @@ Abre un issue en [GitHub Issues](https://github.com/CyberGems/CyberClock/issues)
 4. Describe tus cambios en la descripción del PR
 
 ### ¿Cómo puedo ayudar con las traducciones?
-Las cadenas de la interfaz están en `src/shared/i18n.js`. Envía un PR con tu traducción.
+Las cadenas de la interfaz están en `src/shared/locales/<idioma>.json`, un catálogo por idioma. Cambia solo el valor traducido, usa un pull request por idioma y ejecuta `npm run i18n:check` antes de abrirlo.
 
 ### ¿Cómo dono?
 Consulta la [sección de donaciones](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate) del README principal.

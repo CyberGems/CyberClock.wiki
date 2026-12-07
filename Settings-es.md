@@ -33,8 +33,8 @@ La configuración de CyberClock vive en una ventana organizada en siete pestaña
 | Opción | Descripción |
 |---|---|
 | **Volumen de campanadas** | Deslizador de volumen dedicado para las campanadas horarias con vista previa de prueba en vivo |
-| **Reproducir sonido de … a … solamente** | Restringe las campanadas a una ventana horaria con hora de inicio y fin (se activa con el interruptor de la fila) |
-| **En punto / Media hora / Cuarto de hora** | Interruptores de activación individuales, sonidos integrados o personalizados, botón Probar y botón Personalizado… para :00, :30 y :15 |
+| **Limitar las campanadas a este horario** | Restringe las campanadas a una ventana horaria con hora de inicio y fin (se activa con el interruptor de la fila) |
+| **En punto / Media hora / Cuarto de hora** | Solo hay un intervalo activo a la vez: el interruptor es un grupo de opciones. Cada intervalo conserva su sonido integrado o personalizado, su botón Probar y su botón Personalizado… para :00, :30 y :15 |
 
 ---
 
@@ -96,14 +96,14 @@ El modo completo llena el área de trabajo de la pantalla seleccionada y queda f
 | **Modo de Diseño** | 20 skins únicas |
 | **Disposición** | Slim (1 Fila) o Compacto (2 Filas). La barra crece para caber la hora y la fecha |
 | **Herramientas flotantes** | Nuevo Temporizador, Nuevo Cronómetro, Nuevo Calendario, Nuevo Reloj Análogo y el widget de Relax heredan la skin, el tinte, el idioma y el zoom seleccionados |
-| **Zoom** | De 0.5x a 4x |
+| **Zoom** | 75 %, 100 %, 125 %, 150 %, 200 % |
 | **Transparencia** | Opacidad del fondo y del contenido |
 | **Siempre Visible** | Flota sobre otras ventanas |
 | **Bloquear Posición** | Evita el arrastre |
 | **Mostrar Fecha** | Activado por defecto. Apagado, oculta la fecha y acorta la barra; ambas vuelven al pasar el cursor. Compacto (2 Filas) no está disponible mientras esto está apagado |
 | **Avance del Día** | Línea opcional en el borde inferior de la barra mini. Al pasar el cursor muestra el porcentaje del día que ha pasado |
 | **Clic a través** | Los eventos del ratón atraviesan el reloj mini y los widgets flotantes |
-| **Desactivar Animaciones** | Detiene todo el movimiento del Modo Mini |
+| **Activar Animaciones** | Movimiento y efectos decorativos del Modo Mini; activado por defecto |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Calendario
 
-CyberClock incluye un calendario completo con vista mensual, notas por día, estadísticas y fase lunar.
+CyberClock incluye un calendario completo con vista mensual, notas por día y un resumen de fecha con la fase lunar.
 
 ---
 
@@ -10,7 +10,6 @@ CyberClock incluye un calendario completo con vista mensual, notas por día, est
 
 - Diseño de rejilla mensual tradicional
 - Día actual resaltado
-- Días de finales de semana con estilo diferente
 - Navegación entre meses (anterior / siguiente / hoy)
 
 Cuando el reloj analógico está oculto (**Configuración → Modo Full**), el panel del calendario ocupa todo el ancho de la vista Inicio.
@@ -34,23 +33,6 @@ Cuando el reloj analógico está oculto (**Configuración → Modo Full**), el p
 
 ---
 
-## Estadísticas
-
-El calendario registra estadísticas de actividad:
-
-| Estadística | Descripción |
-|---|---|
-| **Recuento de notas** | Notas creadas durante el periodo |
-| **Rachas** | Días consecutivos con actividad |
-
----
-
-## Fase lunar
-
-Se muestran iconos de fase lunar por día (de luna nueva a luna llena, las 8 fases), útil para planificar actividades al aire libre o simplemente por la estética.
-
----
-
 ## Inteligencia de fechas
 
 Junto al calendario, la app muestra:
@@ -58,5 +40,7 @@ Junto al calendario, la app muestra:
 | Dato | Descripción |
 |---|---|
 | **Día del año** | Qué día del año es |
-| **Semana ISO** | Número de semana ISO-8601 |
-| **Días restantes** | Días que quedan de año |
+| **Semana** | Número de semana ISO-8601 |
+| **Días restantes del año** | Días que quedan este año |
+| **Restantes del mes** | Días que quedan este mes |
+| **Fase lunar** | La fase de hoy, calculada en local (una de 8) |

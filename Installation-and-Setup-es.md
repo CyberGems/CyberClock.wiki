@@ -12,7 +12,7 @@ Esta guía cubre la instalación de CyberClock, la compilación desde el código
 |---|---|
 | **SO** | Windows 10 (64 bits) o posterior |
 | **Arquitectura** | x64 |
-| **Runtime** | Ninguno (Tauri incluye todas las dependencias) |
+| **Runtime** | Microsoft Edge WebView2 (el instalador lo descarga si falta) |
 | **Espacio en disco** | ~100 MB |
 | **RAM** | 2 GB |
 
@@ -38,7 +38,7 @@ Esta guía cubre la instalación de CyberClock, la compilación desde el código
 - Descarga el ZIP portable desde el [último release](https://github.com/CyberGems/CyberClock/releases/latest)
 - Extráelo a cualquier carpeta y ejecuta `CyberClock.exe`
 - La configuración y los sonidos de alarma importados se guardan en la carpeta `data/` junto al ejecutable
-- Las copias portables no crean accesos directos ni entradas de inicio automático; actualízalas descargando el siguiente ZIP portable
+- Las copias portables no crean accesos directos, pero Iniciar con Windows sí funciona: la entrada del registro apunta al ejecutable portable. Actualízalas descargando el siguiente ZIP portable.
 
 ### Windows SmartScreen
 
@@ -57,8 +57,8 @@ Para continuar:
 | Herramienta | Versión |
 |---|---|
 | **Node.js** | Última LTS |
-| **Rust** | 1.77+ |
-| **Tauri CLI** | Última |
+| **Rust** | 1.90+ |
+| **Tauri CLI** | La instala `npm install` |
 
 ### Preparación
 
@@ -130,8 +130,10 @@ Consulta [Bandeja del sistema](System-Tray-es) para el comportamiento del icono,
 ### Ubicaciones predeterminadas
 | Dato | Ubicación |
 |---|---|
-| **Configuración** | `%APPDATA%\CyberClock\` |
+| **Configuración** | `%APPDATA%\com.cybergems.cyberclock\` |
+| **Caché de WebView2** | `%LOCALAPPDATA%\com.cybergems.cyberclock\EBWebView\` |
 | **Sonidos** | `assets/sounds/` (incluidos) |
+| **Edición portable** | `data/` junto a `CyberClock.exe` |
 
 ---
 
@@ -148,6 +150,8 @@ Consulta [Bandeja del sistema](System-Tray-es) para el comportamiento del icono,
 - La carpeta de instalación recordada (guardada en el registro para restaurarla al reinstalar)
 
 ### Qué se conserva
-- La configuración (en `%APPDATA%\CyberClock`)
+- La configuración (en `%APPDATA%\com.cybergems.cyberclock`)
 
-> ⚠️ Para eliminar todos los datos, borra manualmente `%APPDATA%\CyberClock` después de desinstalar.
+El desinstalador ofrece la casilla **Eliminar los datos de aplicación** en su página de confirmación. Márcala para borrar también la configuración, los sonidos de alarma y las copias; las ejecuciones silenciosas aceptan `/DELETEAPPDATA`. Elimina `%APPDATA%\com.cybergems.cyberclock` y `%LOCALAPPDATA%\com.cybergems.cyberclock`.
+
+> ⚠️ Si no marcaste la casilla, borra `%APPDATA%\com.cybergems.cyberclock` a mano después de desinstalar.

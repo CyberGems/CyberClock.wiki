@@ -18,7 +18,7 @@ Quieres trabajar en bloques enfocados y tomar descansos reales.
 
 Consejo: si quieres ver la cuenta regresiva mientras trabajas en otra app, haz clic derecho en el icono de la bandeja y elige **Nuevo Temporizador**. Flota encima con su propia ventana.
 
-Más información: [Temporizador](Timer), [Herramientas flotantes](Mini-Mode)
+Más información: [Temporizador](Timer-es), [Herramientas flotantes](Mini-Mode-es)
 
 ---
 
@@ -26,13 +26,13 @@ Más información: [Temporizador](Timer), [Herramientas flotantes](Mini-Mode)
 
 Quieres un reloj pequeño que permanezca en pantalla mientras trabajas.
 
-1. Cambia al **Modo Mini** desde el menú Ver o el icono de la bandeja.
+1. Cambia al **Modo Mini** desde el menú de la bandeja o desde el menú del reloj mini.
 2. Haz clic derecho en el reloj mini y prueba una skin tranquila como **Minimalista Zen** u **Obsidiana**.
 3. Haz clic derecho de nuevo y activa **Bloquear Posición** para que nunca se mueva por accidente.
 
 Consejo: el Modo Mini queda siempre visible de forma predeterminada, así que funciona genial en una esquina de la pantalla mientras navegas o programas.
 
-Más información: [Modo Mini](Mini-Mode)
+Más información: [Modo Mini](Mini-Mode-es)
 
 ---
 
@@ -46,7 +46,7 @@ Quieres relajarte, leer o dormirte con un sonido ambiental tranquilo.
 
 Guarda la combinación en **Mezclas guardadas** para recuperar las mismas capas y volúmenes desde Relax o su widget.
 
-Más información: [Relajación](Relaxation)
+Más información: [Relajación](Relaxation-es)
 
 ---
 
@@ -60,7 +60,7 @@ Necesitas una cuenta regresiva rápida o un cronómetro sencillo sin abrir la ap
 
 Consejo: cada ventana flotante es independiente, así que puedes tener un temporizador de pasta y un cronómetro de ejercicio al mismo tiempo.
 
-Más información: [Temporizador](Timer), [Cronómetro](Stopwatch)
+Más información: [Temporizador](Timer-es), [Cronómetro](Stopwatch-es)
 
 ---
 
@@ -72,9 +72,9 @@ Quieres notas y recordatorios sin una app de calendario pesada.
 2. Haz clic en cualquier día para añadir una nota, por ejemplo «Dentista a las 10:00» o «Cumpleaños de Marta». Pulsa **Intro** para guardar, o **Mayús+Intro** para un salto de línea.
 3. Revisa la agenda junto al calendario para ver lo que se viene.
 
-Consejo: los iconos de fase lunar aparecen en cada día, útil si te gustan los paseos nocturnos o las planes al aire libre.
+Consejo: el resumen de fecha junto al calendario muestra la fase lunar de hoy, útil si te gustan los paseos nocturnos o los planes al aire libre.
 
-Más información: [Calendario](Calendar)
+Más información: [Calendario](Calendar-es)
 
 ---
 
@@ -88,7 +88,7 @@ Acabas de instalarlo y quieres que se vea como a ti te gusta.
 
 Consejo: si prefieres una disposición con el calendario primero, activa **Ocultar Reloj Analógico** y el calendario ocupará todo el ancho.
 
-Más información: [Reloj](Clock), [Temas](Themes), [Configuración](Settings)
+Más información: [Reloj](Clock-es), [Temas](Themes-es), [Configuración](Settings-es)
 
 ---
 
@@ -96,6 +96,6 @@ Más información: [Reloj](Clock), [Temas](Themes), [Configuración](Settings)
 
 Cuando alguna de estas acciones te resulte natural, explora el resto a tu ritmo:
 
-- [Reloj](Clock), [Calendario](Calendar), [Temporizador](Timer), [Cronómetro](Stopwatch)
-- [Relajación](Relaxation), [Alarmas y campanadas](Alarms-and-Chimes)
-- [Modo Mini](Mini-Mode), [Temas](Themes), [Configuración](Settings), [Preguntas frecuentes](FAQ)
+- [Reloj](Clock-es), [Calendario](Calendar-es), [Temporizador](Timer-es), [Cronómetro](Stopwatch-es)
+- [Relajación](Relaxation-es), [Alarmas y campanadas](Alarms-and-Chimes-es)
+- [Modo Mini](Mini-Mode-es), [Temas](Themes-es), [Configuración](Settings-es), [Preguntas frecuentes](FAQ-es)

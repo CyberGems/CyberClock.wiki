@@ -16,7 +16,7 @@ Mini Mode provides:
 - Visual skin gallery picker with signature styling and dual 1-row / 2-row preview modes
 - Native popover window displaying calendar notes and active alarms, with inline note creation, editing, and deletion
 - Clock format (12H/24H), **Show Seconds** and **Enable Animations**. Seconds and animations are on by default. The LED marks the seconds and the skins do less work at idle
-- Individual per-widget zoom controls (0.5×–4×)
+- Individual per-widget zoom controls (75%, 100%, 125%, 150%, 200%)
 - Multi-monitor fullscreen auto-hide during games or immersive apps
 - Transparency controls
 - Optional Day Progress line on the bottom edge. Hover shows the percentage of the day that has passed
@@ -35,8 +35,8 @@ Mini Mode opens the calendar and alarm popover, context menu, system tray menu, 
 ### Methods
 | Method | Description |
 |---|---|
-| **Menu** | View → Mini Mode |
 | **Tray icon** | Right-click → Mini Mode |
+| **Mini clock menu** | Right-click the mini clock → Full Mode toggle |
 | **Settings** | Enable Mini Mode on startup |
 
 ---
@@ -106,8 +106,8 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 - Remembers position and locked state across sessions
 
 ### Auto-Fade (Inactivity Dimming)
-- Optional idle dimming after a few seconds of inactivity
-- Preset fading targets: **70%**, **50%**, **30%**, or **15%** opacity
+- Optional idle dimming that starts 5 or 10 seconds after the last interaction
+- Preset fading targets: **70%**, **50%**, **30%**, or **20%** opacity
 - Restores full 100% brightness instantly when hovering over the widget
 
 ### Multi-Monitor & Clamping

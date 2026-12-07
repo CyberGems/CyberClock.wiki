@@ -69,7 +69,7 @@ Every floating window keeps its own state, so a timer can stay visible while the
 | **Pin icon to taskbar...** | Opens the tray pin tip with a shortcut to the Windows taskbar-icon settings. |
 | **Date and time properties...** | Opens the Windows date and time settings. |
 | **Online Documentation** | Opens the CyberClock wiki. |
-| **FAQ** | Opens the wiki FAQ. |
+| **FAQ** | Opens the CyberClock wiki FAQ page. |
 | **Changelog** | Opens the release list. |
 | **Website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |

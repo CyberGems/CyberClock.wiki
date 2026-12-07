@@ -28,5 +28,5 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 ## Cómo funciona
 
 - Los tintes se derivan de un color semilla único mediante el motor de tinte de acento (`src/shared/tint.js`) y luego se aplican mediante propiedades CSS personalizadas: cada superficie, borde, resplandor y conmutador sigue el acento automáticamente.
-- Las configuraciones guardadas con el antiguo sistema de temas de 5 skins migran automáticamente a su tinte heredero.
+- Las configuraciones guardadas con el antiguo sistema de temas de 5 skins migran automáticamente a su tinte sucesor.
 - Elige tu tinte en **Configuración › General › Tinte de Acento**; el cambio se aplica en vivo en todas las ventanas (reloj, mini, menús, Acerca de).

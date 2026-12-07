@@ -9,7 +9,7 @@ CyberClock incluye campanadas horarias y una vista de Alarmas para tantas alarma
 ## Campanadas
 
 ### Intervalos de campanada
-Cada intervalo es independiente y tiene su propio indicador de activación, selector de sonido y botón de prueba instantánea. El volumen general de las campanadas se controla con un deslizador dedicado, Volumen de campanadas, en **Configuración → Hora → Campanadas horarias**, que conserva tu volumen de alarma:
+Solo hay un intervalo activo a la vez. Elegir En punto, Media hora o Cuarto de hora desactiva los demás, y cada intervalo conserva su selector de sonido, su botón de prueba instantánea y su archivo personalizado. El volumen general de las campanadas se controla con un deslizador dedicado, Volumen de campanadas, en **Configuración → Hora → Campanadas horarias**, que conserva tu volumen de alarma:
 
 | Intervalo | Suena en |
 |---|---|
@@ -34,7 +34,7 @@ Limita cuándo suenan las campanadas (**Configuración → Hora → Campanadas h
 
 | Opción | Descripción |
 |---|---|
-| **Reproducir sonido de … a … solamente** | Las campanadas solo suenan dentro de esta ventana; actívalo con el interruptor de la fila |
+| **Limitar las campanadas a este horario** | Las campanadas solo suenan dentro de esta ventana; actívalo con el interruptor de la fila |
 
 > 💡 Útil para silenciar las campanadas por la noche.
 
@@ -50,10 +50,10 @@ La vista **Alarmas** (modo completo) es la lista. Al abrir una alarma, el nombre
 | **Programación** | Una vez, todos los días, entre semana, fines de semana o días seleccionados |
 | **Hora / fecha** | La hora, con la fecha al lado cuando la alarma es de una vez |
 | **Mensaje** | Texto que aparece al sonar |
-| **Sonido** | Sin sonido, uno de veinte tonos sintetizados, o tu propio MP3 o WAV |
+| **Sonido** | Sin sonido, una de catorce alarmas sintetizadas, o tu propio archivo MP3, WAV, OGG, M4A, FLAC o AAC |
 | **Repetición** | Fila única con indicadores LED cyber (una vez, contador o continuo) |
-| **Pausa** | Preajustes desplegables de pausa con temática cyber (30s, 1m, 2m…) entre repeticiones |
-| **Posponer** | 5, 10, 15 o 30 minutos. El botón muestra la demora |
+| **Pausa** | Preajustes desplegables de pausa con temática cyber (0s, 1s, 2s…30s) entre repeticiones |
+| **Posponer** | De 3 min a 12 h: 3, 5, 10, 15, 20, 30 y 45 min, luego 1, 2, 3, 4, 6, 8 y 12 h. Elige la demora en el desplegable junto al botón |
 | **Eliminar después de la alarma** | Quita la alarma al cerrar el aviso. Posponer la conserva |
 
 Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo completo lo ocupa el aviso, y el Modo Mini muestra el suyo. Posponer mantiene la alarma activa y la tarjeta de la próxima alarma cuenta hasta ese momento. Cerrar el aviso en cualquiera de las dos ventanas lo cierra en ambas.
@@ -64,7 +64,7 @@ Una alarma de una vez se apaga sola después de sonar. Mientras suena, el modo c
 
 ### Sonido propio
 1. Abre la alarma en la vista **Alarmas**
-2. Elige **Usar un sonido propio** y selecciona un MP3 o WAV
+2. Elige **Usar un sonido propio** y selecciona un archivo MP3, WAV, OGG, M4A, FLAC o AAC
 3. El archivo se copia a la carpeta de datos de la app y suena en lugar de la lista de tonos. **Probar** reproduce solo ese archivo
 
 ---
@@ -80,7 +80,7 @@ CyberClock dice la hora una sola vez por tus altavoces o auriculares, con la voz
 | **Intervalo** | Cada hora (:00), Cada 30 minutos (:00, :30) o Cada 15 minutos (:00, :15, :30, :45) |
 | **Voz** | Elige Predeterminada del sistema, Voz femenina o Voz masculina, o selecciona cualquier voz específica de Windows instalada |
 | **Agregar voces…** | Acceso directo a la configuración de voces de Windows para descargar paquetes de voz en español, inglés u otros idiomas |
-| **Actualizar lista** | Vuelve a escanear y actualiza el desplegable de voces al instante sin reiniciar la app |
+| **Actualizar voces** | Vuelve a escanear las voces de Windows instaladas sin reiniciar la app |
 | **Estilo de locución** | **Natural** (*«Son las 11:15 de la noche»*), **Militar / 24h** (*«Hora actual: 23 15 horas»*) o **Conciso** (*«11:15»*) |
 | **Timbre suave antes de hablar** | Reproduce un timbre al 70 % del volumen de la voz y deja una pausa breve antes de hablar |
 | **Silenciar en este horario** | Define una ventana de silencio donde se suspenden los anuncios de voz (p. ej. de 22:00 a 07:00) |

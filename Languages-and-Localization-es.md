@@ -10,9 +10,9 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 
 ## Cambiar el idioma de la interfaz
 
-1. Abre **Ajustes** en CyberClock.
-2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+1. Abre **Configuración** en CyberClock.
+2. Abre la sección **Idioma** y elige el que quieras.
+3. Toda la interfaz cambia al instante; no hace falta reiniciar.
 
 El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
 

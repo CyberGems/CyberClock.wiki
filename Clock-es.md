@@ -77,7 +77,7 @@ El modo completo puede mostrar un mensaje de bienvenida según la hora junto a l
 Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al reloj:
 - Edítalo en **Configuración → Modo Full → Texto de la marca**
 - Un **icono de restaurar** en línea devuelve la marca predeterminada
-- Se muestra en el modo completo y en las skins del Modo Mini que lo muestran
+- Se muestra en la esfera analógica y en el reloj ampliado
 
 ---
 
@@ -90,4 +90,4 @@ Una marca personalizada reemplaza el texto **CYBERGEMS** predeterminado junto al
 | **Texto de la marca** | Configuración → Modo Full | Marca personalizada con restauración en línea |
 | **Ocultar reloj analógico** | Configuración → Modo Full | Da al calendario todo el ancho (modo completo) |
 
-> 💡 Escape o Intro cierra el panel de Configuración desde cualquier lugar.
+> 💡 Escape cierra el panel de Configuración desde cualquier lugar.
