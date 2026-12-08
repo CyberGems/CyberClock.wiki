@@ -107,7 +107,7 @@ Mini Mode also provides access to standalone desktop widgets from its context me
 
 ### Auto-Fade (Inactivity Dimming)
 - Optional idle dimming that starts 5 or 10 seconds after the last interaction
-- Preset fading targets: **70%**, **50%**, **30%**, or **20%** opacity
+- Preset fading targets: **70%**, **50%** and **30%** opacity after 5 or 10 seconds, or **20%** after 5 seconds
 - Restores full 100% brightness instantly when hovering over the widget
 
 ### Multi-Monitor & Clamping

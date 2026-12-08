@@ -107,7 +107,7 @@ El Modo Mini también da acceso a widgets de escritorio independientes desde su 
 
 ### Desvanecido automático (atenuación por inactividad)
 - Atenuación opcional que empieza 5 o 10 segundos después de la última interacción
-- Objetivos de desvanecimiento predefinidos: **70%**, **50%**, **30%** o **20%** de opacidad
+- Objetivos de desvanecimiento predefinidos: **70%**, **50%** y **30%** de opacidad tras 5 o 10 segundos, o **20%** tras 5 segundos
 - Restaura el brillo completo del 100% al instante al pasar el cursor sobre el widget
 
 ### Multi-monitor y ajuste
