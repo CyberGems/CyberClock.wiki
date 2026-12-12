@@ -12,7 +12,7 @@ General questions about CyberClock features, configuration, and troubleshooting.
 CyberClock is a premium cyber-neon styled desktop clock application that combines a clock, calendar, timer, stopwatch, relaxation module, and independent floating time tools into a single lightweight app.
 
 ### Is CyberClock free?
-Yes. CyberClock is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
+Yes. CyberClock is free and open source under the GPL-3.0-only license. You can help keep it free [here](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
 
 ### Does CyberClock work offline?
 Yes. CyberClock works fully offline. Only auto-update checks require internet.

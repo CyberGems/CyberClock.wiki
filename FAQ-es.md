@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la solución de pro
 CyberClock es una aplicación de reloj de escritorio con estilo cyber-neón de primera clase que combina reloj, calendario, temporizador, cronómetro, módulo de relajación y herramientas de tiempo flotantes independientes en una sola app ligera.
 
 ### ¿CyberClock es gratuito?
-Sí. CyberClock es gratuito y de código abierto bajo la licencia GPLv3. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
+Sí. CyberClock es gratuito y de código abierto bajo la licencia GPL-3.0-only. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberClock#%EF%B8%8F-donate).
 
 ### ¿CyberClock funciona sin conexión?
 Sí. CyberClock funciona totalmente sin conexión. Solo las comprobaciones de actualización automática requieren internet.
