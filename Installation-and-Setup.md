@@ -10,13 +10,13 @@ This guide covers installing CyberClock, building from source, and keeping it up
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (64-bit) or later |
+| **Operating system** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **Runtime** | Microsoft Edge WebView2 (the installer downloads it when missing) |
+| **Processor** | Dual-core 1 GHz or equivalent |
+| **Memory** | 2 GB |
 | **Disk space** | ~100 MB |
-| **RAM** | 2 GB |
-
----
+| **Runtime** | WebView2 Evergreen Runtime (installer bootstraps it) |
+| **Privileges** | Standard user |
 
 ## Installation Methods
 
