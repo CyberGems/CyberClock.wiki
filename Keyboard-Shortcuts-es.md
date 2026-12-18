@@ -21,10 +21,17 @@ Referencia completa de todos los atajos de teclado de CyberClock.
 
 ---
 
+## Hoja de atajos de teclado
+
+La hoja de atajos enumera por grupos todos los atajos de CyberClock, incluido el atajo global actual de mostrar u ocultar. Ábrela con **Ctrl+/** o desde **Más → Ayuda → Atajos de teclado** en la barra de título, o desde el menú Ayuda de la bandeja.
+
+La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
+
 ## En la ventana principal
 
 | Atajo | Acción |
 |---|---|
+| **Ctrl+/** | Abrir la hoja de atajos de teclado |
 | **F1** | Abre Acerca de CyberClock |
 | **Ctrl+,** | Abre o cierra Configuración |
 | **Alt+M** | Abre el menú Más de la barra de título |

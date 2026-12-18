@@ -21,10 +21,17 @@ Complete reference for all CyberClock keyboard shortcuts.
 
 ---
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every CyberClock shortcut by group, including the current global show/hide hotkey. Open it with **Ctrl+/**, from **More → Help → Keyboard shortcuts** in the title bar, or from the tray Help menu.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
+
 ## In the Main Window
 
 | Shortcut | Action |
 |---|---|
+| **Ctrl+/** | Open the keyboard shortcuts sheet |
 | **F1** | Open About CyberClock |
 | **Ctrl+,** | Open or close Settings |
 | **Alt+M** | Open the title-bar More menu |
