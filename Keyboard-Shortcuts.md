@@ -27,6 +27,8 @@ The shortcuts sheet lists every CyberClock shortcut by group, including the curr
 
 The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
 
+![Keyboard shortcuts sheet with grouped shortcuts, current hotkey and search field](images/wiki-shortcuts-modal-en.png)
+
 ## In the Main Window
 
 | Shortcut | Action |
