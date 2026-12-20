@@ -39,6 +39,7 @@ La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la cons
 | **Alt+M** | Abre el menú Más de la barra de título |
 | **Alt+C** | Cambia al Modo Mini |
 | **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar, ocultar en la bandeja o cambiar al Modo Mini |
+| **Mayús+F10** o **Menú** (elemento enfocado) | Abre el menú contextual del elemento enfocado; los campos editables abren su menú de Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar |
 | **Win+Abajo** | Minimiza la ventana (gesto de Windows) |
 | **Intro** o **Espacio** (día del calendario) | Abre el día enfocado; las flechas se mueven entre días |
 | **Espacio** (vista Relajación) | Reproduce o pausa el paisaje sonoro, salvo que el foco esté en un botón o campo |
@@ -59,6 +60,8 @@ La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la cons
 
 ## Modo Mini
 
-El reloj mini no tiene atajos de teclado fijos: todo está disponible desde su menú contextual y desde el menú de la bandeja.
+El reloj mini no tiene atajos fijos propios. Pulsa **Mayús+F10** o la tecla **Menú** para abrir el mismo menú contextual que con el clic derecho en el elemento enfocado; después usa las flechas, **Inicio**, **Fin**, **Intro** o **Espacio** para moverte y **Esc** para cerrarlo y recuperar el foco.
+
+Los widgets flotantes de temporizador, cronómetro, reloj analógico, calendario y Relajación usan las mismas teclas para abrir sus menús contextuales. Todo lo demás está disponible desde esos menús y desde el menú de la bandeja.
 
 ---

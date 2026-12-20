@@ -39,6 +39,7 @@ The sheet supports search, filters entries as you type, and clears the query bef
 | **Alt+M** | Open the title-bar More menu |
 | **Alt+C** | Switch to Mini Mode |
 | **Alt+F4** | Close the app, even when the X is set to minimize, hide to the tray or switch to Mini Mode |
+| **Shift+F10** or **Menu** (focused element) | Open the context menu for the focused element; editable fields open their Undo, Redo, Cut, Copy, Paste, Select all and Delete menu |
 | **Win+Down** | Minimize the window (Windows gesture) |
 | **Enter** or **Space** (calendar day) | Open the focused day; the arrow keys move between days |
 | **Space** (Relax view) | Play / pause the soundscape, unless focus is in a button or field |
@@ -59,6 +60,8 @@ The sheet supports search, filters entries as you type, and clears the query bef
 
 ## Mini Mode
 
-The mini clock has no fixed keyboard shortcuts: everything is available from its right-click menu and the tray menu.
+The mini clock has no fixed shortcuts of its own. Press **Shift+F10** or the **Menu** key to open the same context menu as right click for the focused element, then use the arrow keys, **Home**, **End**, **Enter** or **Space** to navigate, and **Escape** to close it and return focus.
+
+Floating timer, stopwatch, analog clock, calendar and Relax widgets use the same keys to open their context menus. Everything else is available from those menus and the tray menu.
 
 ---
