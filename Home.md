@@ -60,7 +60,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 ### Modes & Customization
 - [Mini Mode](Mini-Mode) — Compact clock bar, 20 skins, zoom, click-through, floating tools
-- [Themes](Themes) — 10 accent tints, customization
+- [Themes](Themes) — 11 accent tints, customization
 
 ### Configuration
 - [Settings](Settings) — All configurable options

@@ -8,7 +8,7 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 
 ## Tintes de acento disponibles
 
-10 presets, todos normalizados a una banda compartida de luminosidad/saturación para que ningún acento pueda lavar la interfaz:
+11 presets, todos normalizados a una banda compartida y serena de luminosidad/saturación para que ningún acento pueda lavar la interfaz; Plata se mantiene totalmente neutro:
 
 | Tinte | Descripción |
 |---|---|
@@ -22,11 +22,13 @@ CyberClock usa una paleta estructural única y sobria (superficies de azul marin
 | **Coral** | Coral apagado |
 | **Rosa** | Rosa empolvado |
 | **Violeta** | Lavanda empolvada |
+| **Plata** | Gris plateado neutro monocromo |
 
 ---
 
 ## Cómo funciona
 
-- Los tintes se derivan de un color semilla único mediante el motor de tinte de acento (`src/shared/tint.js`) y luego se aplican mediante propiedades CSS personalizadas: cada superficie, borde, resplandor y conmutador sigue el acento automáticamente.
+- Los tintes se derivan de un color semilla único mediante el motor de tinte de acento (`src/shared/tint.js`) y luego se aplican mediante propiedades CSS personalizadas: cada superficie, borde, resplandor y conmutador sigue el acento automáticamente. Plata mantiene saturación cero y deja las superficies de los paneles sin teñir.
+- La marca CyberGems conserva su color fijo con independencia del tinte seleccionado.
 - Las configuraciones guardadas con el antiguo sistema de temas de 5 skins migran automáticamente a su tinte sucesor.
 - Elige tu tinte en **Configuración › General › Tinte de Acento**; el cambio se aplica en vivo en todas las ventanas (reloj, mini, menús, Acerca de).

@@ -60,7 +60,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 
 ### Modos y personalización
 - [Modo Mini](Mini-Mode-es): barra de reloj compacta, 20 skins, zoom, clic a través, herramientas flotantes
-- [Temas](Themes-es): 10 tintes de acento, personalización
+- [Temas](Themes-es): 11 tintes de acento, personalización
 
 ### Configuración
 - [Configuración](Settings-es): todas las opciones configurables

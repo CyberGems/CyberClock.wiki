@@ -8,7 +8,7 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 
 ## Available Accent Tints
 
-10 presets, all normalized to a shared luminance/saturation band so no accent can wash out the interface:
+11 presets, normalized to a shared quiet luminance/saturation band so no accent can wash out the interface; Silver stays fully neutral:
 
 | Tint | Description |
 |---|---|
@@ -22,11 +22,13 @@ CyberClock uses a single sober structural palette (deep navy surfaces, neutral t
 | **Coral** | Muted coral |
 | **Rose** | Dusty pink |
 | **Violet** | Powdery lavender |
+| **Silver** | Neutral silver-gray monochrome |
 
 ---
 
 ## How It Works
 
-- Tints are derived from a single seed color by the accent tint engine (`src/shared/tint.js`), then applied through CSS custom properties: every surface, border, glow and toggle follows the accent automatically.
+- Tints are derived from a single seed color by the accent tint engine (`src/shared/tint.js`), then applied through CSS custom properties: every surface, border, glow and toggle follows the accent automatically. Silver keeps zero saturation and leaves the panel surfaces untinted.
+- The CyberGems brand wordmark keeps its fixed color regardless of the selected tint.
 - Settings saved with the old 5-skin theme system migrate automatically to their successor tint.
 - Pick your tint in **Settings › General › Accent Tint**; the change applies live across every window (clock, mini, menus, About).
