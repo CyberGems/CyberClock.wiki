@@ -51,6 +51,18 @@ To continue:
 
 ---
 
+## First run
+
+On the first launch, CyberClock opens a three-step welcome guide:
+
+1. **Welcome**: choose the interface language and accent tint
+2. **Clock & display**: choose the 24-hour or 12-hour (AM/PM) time format and whether CyberClock opens as the full window or the compact Mini desktop widget
+3. **Ready**: quick tips for showing or hiding the clock (`Alt+Shift+C`), pinning widgets and using the tray menu
+
+Use **Skip** or `Esc` to close the guide early. Your choices save as you make them, and the guide does not appear automatically again. To reopen it, use **Settings → General → Welcome guide → Show welcome guide**.
+
+---
+
 ## Building from Source
 
 ### Prerequisites
