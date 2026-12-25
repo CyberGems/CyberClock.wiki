@@ -54,13 +54,13 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio, CyberClock abre una guía de bienvenida de tres pasos:
+En el primer inicio, CyberClock abre la configuración rápida de tres pasos:
 
 1. **Bienvenida**: elige el idioma de la interfaz y el color de acento
 2. **Reloj y vista**: elige el formato de 24 horas o de 12 horas (AM/PM) y si CyberClock se abre como ventana completa o como widget compacto Mini
 3. **Listo**: consejos rápidos para mostrar u ocultar el reloj (`Alt+Shift+C`), fijar widgets y usar el menú de la bandeja
 
-Usa **Omitir** o `Esc` para cerrar la guía antes de tiempo. Tus elecciones se guardan a medida que las haces y la guía no vuelve a aparecer automáticamente. Para volver a abrirla, usa **Configuración → General → Guía de bienvenida → Mostrar guía de bienvenida**.
+Usa **Omitir** o `Esc` para cerrar la configuración rápida antes de tiempo. Tus elecciones se guardan a medida que las haces y la configuración rápida no vuelve a aparecer automáticamente. Para volver a abrirla, usa **Configuración → General → Configuración rápida → Mostrar configuración rápida**.
 
 ---
 
